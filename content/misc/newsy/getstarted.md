@@ -7,6 +7,7 @@ tags:
   - github
   - golang
   - webassembly
+draft: false
 slug: getstarted
 date: "2026-11-19T10:59:17.693Z"
 ---

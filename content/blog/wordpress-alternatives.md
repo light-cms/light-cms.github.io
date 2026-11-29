@@ -4,7 +4,6 @@ description: "Compare WordPress alternatives by architecture, maintenance, hosti
 serial: 17
 date: 2026-10-14T13:40:00Z
 draft: false
-
 tags:
   - cms
   - wordpress
@@ -29,10 +28,10 @@ Common reasons to evaluate alternatives include:
 
 | Option type                 | Examples                                | Good fit                                       | Trade-off                                    |
 | :-------------------------- | :-------------------------------------- | :--------------------------------------------- | :------------------------------------------- |
-| Git based CMS + static site | LightCMS, Decap CMS, Pages CMS, TinaCMS | Blogs, docs, marketing sites                   | Build step; limited runtime dynamic behavior |
+| Git based CMS + static site generators | LightCMS, Decap CMS, Pages CMS, TinaCMS | Blogs, docs, marketing sites                   | Requires a build and deploy step for updates and offers limited support for dynamic content |
 | Hosted publishing platform  | Ghost                                   | Newsletters, memberships, editorial publishing | Platform/database dependency and pricing     |
 | Traditional enterprise CMS  | Drupal                                  | Complex organizational sites with dev teams    | Higher implementation and maintenance cost   |
-| Headless CMS                | Contentful, Sanity, Strapi              | Structured multi-channel content               | API/infrastructure complexity                |
+| Headless CMS                | Contentful, Sanity, Strapi              | Structured multi-channel content               | API & infrastructure complexity                |
 
 ## Choosing a WordPress alternative
 
