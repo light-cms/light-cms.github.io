@@ -78,7 +78,7 @@ create a file `CNAME` preferably with the static directory
 
 
 
-> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh)
+> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain ie. www.example.com
 
 
 
