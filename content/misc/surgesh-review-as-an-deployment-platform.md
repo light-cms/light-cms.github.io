@@ -30,7 +30,7 @@ To be honest surge’s 14 15 CDN all over the world makes your site feel equally
 
 surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise. 
 
-![null](https://i.ibb.co/RpRsbStc/image-png.png)
+![pricing](https://i.ibb.co/RpRsbStc/image-png.png)
 
 But the authority score of a site using surge’s subdomain is generally deprioritized with `.surge.sh` subdomains. 
 
@@ -78,7 +78,7 @@ create a file `CNAME` preferably with the static directory
 
 
 
-> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain ie. www.example.com
+> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain ie. [www.example.com](http://www.example.com)
 
 
 
@@ -285,4 +285,4 @@ generate `SURGE_TOKEN` via
 
 and store that like this
 
-![secret](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif)
+![secret actions](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif)
