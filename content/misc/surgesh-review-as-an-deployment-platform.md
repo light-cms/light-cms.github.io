@@ -283,6 +283,6 @@ generate `SURGE_TOKEN` via
 
 `surge token` command
 
-and store that here 
+and store that like this
 
 ![secret](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif)
