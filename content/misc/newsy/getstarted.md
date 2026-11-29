@@ -11,7 +11,7 @@ slug: getstarted
 date: "2026-11-19T10:59:17.693Z"
 ---
 
-Running an email newsletter for a static blog usually forces you to manage SMTP servers, bounce handling, and a subscriber database. [Newsy](https://newsy.lightcms.me) skips that overhead by running your newsletter inside your GitHub repository.
+Running an email newsletter for a static blog usually forces you to manage some SMTP servers a subscriber database or a sass subscription for marketting mails like mailchimp,  [Newsy](https://newsy.lightcms.me) skips that overhead by running your newsletter inside your GitHub repository.
 
 Utterances, Giscus, and Gitalk used GitHub Issues to bring comments to static sites without a backend. Newsy applies the same idea to newsletters: subscribers and post announcements live alongside your code. The trade-off is that readers need a GitHub account to subscribe.
 
@@ -24,7 +24,7 @@ Utterances, Giscus, and Gitalk used GitHub Issues to bring comments to static si
 
 If you prefer watching over reading, there is a walkthrough in the [video guide](/misc/newsy/video/).
 
-## Self-host your bot
+## Self host your bot
 
 Follow these steps to run Newsy locally and connect it to your GitHub repositories.
 
