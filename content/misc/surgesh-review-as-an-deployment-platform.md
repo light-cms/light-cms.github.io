@@ -16,6 +16,7 @@ tags:
   - website
 isCJKLanguage: false
 headless: false
+slug: surgesh-review-as-an-deployment-platform
 ---
 We have already discussed all the benefits of static site generators and how can static site help us creating a greener planet and more connected one.
 
@@ -75,9 +76,9 @@ If you still prefer this approach, you can use a workaround by redirecting the a
 
 create a file `CNAME` preferably with the static directory 
 
-```javascript
-f4bdb05de2d85f25.surge.sh
-```
+
+
+> ~~f4bdb05de2d85f25.surge.sh~~
 
 
 
