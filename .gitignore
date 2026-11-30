@@ -3,3 +3,4 @@ static/pagefind/
 node_modules/*
 .vscode/
 .parcel-cache/
+node_modules/
