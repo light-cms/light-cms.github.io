@@ -106,7 +106,7 @@ and change the configuration file of the ssg to reflect something like
 	},
 	"custom": {
 		"hey1": "You can add anything here, then reference it in your templates",
-		"hey2": "or markdown files like this: {{custom.hey1}}, {{custom.hey2}}",
+		"hey2": "or markdown files like this: {% raw %}{{custom.hey1}}, {{custom.hey2}}{% endraw %}",
 		"note": "Any JSON input through STDIN will be overlaid on top of this."
 	},
 	"callbacks": {
@@ -261,9 +261,9 @@ jobs:
           path: |
             /root/.local/share/mise/installs
             /root/.local/share/mise/cache
-          key: mise-${{ runner.os }}
+          key: mise-{% raw %}${{ runner.os }}{% endraw %}
           restore-keys: |
-            mise-${{ runner.os }}
+            mise-{% raw %}${{ runner.os }}{% endraw %}
       - name: Install dependencies
         shell: bash
         run: |
@@ -275,7 +275,7 @@ jobs:
         shell: bash
         run: mise run deploy
         env:
-          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+          SURGE_TOKEN: {% raw %}${{ secrets.SURGE_TOKEN }}{% endraw %}
 ```
 
 generate `SURGE_TOKEN` via 
