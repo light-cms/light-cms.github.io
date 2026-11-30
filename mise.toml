@@ -9,6 +9,7 @@ harper-cli = "latest"
 superhtml = "latest"
 "npm:parcel" = "latest"
 node = "26"
+"npm:surge" = "latest"
 
 
 [settings]
@@ -31,3 +32,7 @@ description = "Serve the site locally"
 [tasks.check]
 run = "zola check"
 description = "Check the site"
+
+[tasks.deploy]
+run = "surge publish ./public/"
+description = ""
