@@ -5,12 +5,13 @@ serial: 54
 date: 2026-10-16T12:40:00Z
 draft: false
 
-tags:
-  - lightcms
-  - ghost
-  - cms
-  - comparison
-  - publishing
+taxonomies:
+  tags:
+    - lightcms
+    - ghost
+    - cms
+    - comparison
+    - publishing
 ---
 
 LightCMS and Ghost both support publishing, but they are built for different outcomes. LightCMS is a Git based workflow for static site content. Ghost is a publishing platform with built-in membership, subscription, and newsletter capabilities.

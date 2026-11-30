@@ -3,12 +3,13 @@ title: "What Is a Static Site Generator?"
 description: "A static site generator compiles content and templates into static HTML, CSS, and JavaScript files before deployment."
 date: "2026-11-16T08:58:17.908Z"
 draft: false
-tags:
-  - what is a static site generator
-  - static site generator
-  - ssg explained
-  - how static sites work
-  - pre rendered html
+taxonomies:
+  tags:
+    - what is a static site generator
+    - static site generator
+    - ssg explained
+    - how static sites work
+    - pre rendered html
 slug: what-is-a-static-site-generator
 ---
 

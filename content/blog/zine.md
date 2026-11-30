@@ -5,12 +5,13 @@ description: >-
   content formats, offering fast builds and a different workflow from mainstream
   SSGs.
 draft: false
-tags:
-  - zine static site generator
-  - zine ssg
-  - zig static site generator
-  - zine ssg vs hugo
-  - fastest ssg zig
+taxonomies:
+  tags:
+    - zine static site generator
+    - zine ssg
+    - zig static site generator
+    - zine ssg vs hugo
+    - fastest ssg zig
 isCJKLanguage: false
 headless: false
 slug: zine

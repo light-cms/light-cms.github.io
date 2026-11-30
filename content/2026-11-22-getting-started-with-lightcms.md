@@ -3,11 +3,12 @@ title: Getting Started with LightCMS
 description: Connect a GitHub repository to LightCMS, edit Markdown content in a browser, and publish through your existing Git based deployment workflow.
 slug: getting-started-with-lightcms
 date: 2026-11-22T11:47:03.315Z
-tags:
-  - lightcms
-  - git
-  - github
-  - static-sites
+taxonomies:
+  tags:
+    - lightcms
+    - git
+    - github
+    - static-sites
 draft: false
 ---
 

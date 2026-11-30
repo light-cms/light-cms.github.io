@@ -5,12 +5,13 @@ serial: 50
 date: 2026-10-16T12:00:00Z
 draft: false
 
-tags:
-  - lightcms
-  - strapi
-  - cms
-  - comparison
-  - headless
+taxonomies:
+  tags:
+    - lightcms
+    - strapi
+    - cms
+    - comparison
+    - headless
 slug: lightcms-vs-strapi
 ---
 

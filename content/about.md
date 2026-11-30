@@ -3,11 +3,12 @@ title: About
 description: "Who builds LightCMS, what we write about here, and how you can contribute."
 draft: false
 weight: 0
-tags:
-  - about
-  - lightcms
-  - opensource
-  - sveltekit
+taxonomies:
+  tags:
+    - about
+    - lightcms
+    - opensource
+    - sveltekit
 isCJKLanguage: false
 headless: false
 date: "2026-11-08T21:20:01.403Z"

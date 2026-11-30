@@ -4,11 +4,12 @@ description: "Jamstack is a web architecture that serves prebuilt markup, uses A
 serial: 20
 date: 2026-10-14T14:10:00Z
 draft: false
-tags:
-  - jamstack
-  - architecture
-  - static-sites
-  - api
+taxonomies:
+  tags:
+    - jamstack
+    - architecture
+    - static-sites
+    - api
 ---
 
 Jamstack is a web architecture that combines prebuilt markup, APIs, and JavaScript. Instead of rendering every page from an application server on each request, a Jamstack site serves prebuilt files from a CDN and uses APIs or client-side JavaScript for dynamic features.

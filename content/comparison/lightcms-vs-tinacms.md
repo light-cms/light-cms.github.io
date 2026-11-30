@@ -5,11 +5,12 @@ serial: 39
 date: 2026-10-16T10:30:00Z
 draft: false
 
-tags:
-  - lightcms
-  - tinacms
-  - cms
-  - comparison
+taxonomies:
+  tags:
+    - lightcms
+    - tinacms
+    - cms
+    - comparison
 slug: lightcms-vs-tinacms
 ---
 

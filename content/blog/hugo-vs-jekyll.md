@@ -4,11 +4,12 @@ description: "Compare Hugo and Jekyll on build speed, templating, ecosystem, Git
 serial: 21
 date: 2026-10-14T14:20:00Z
 draft: false
-tags:
-  - hugo
-  - jekyll
-  - ssg
-  - static-sites
+taxonomies:
+  tags:
+    - hugo
+    - jekyll
+    - ssg
+    - static-sites
 ---
 
 Hugo and Jekyll are both mature static site generators that build websites from Markdown content. Hugo is generally chosen for fast builds and a single-binary toolchain; Jekyll is often chosen for existing Ruby workflows or simple GitHub Pages setups.

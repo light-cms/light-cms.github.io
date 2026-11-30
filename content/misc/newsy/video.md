@@ -4,11 +4,12 @@ description: "A short video walkthrough for setting up Newsy, from cloning the r
 date: 2026-09-12T01:07:00Z
 draft: false
 weight: 0
-tags:
-  - video
-  - youtube
-  - newsy
-  - newsletter
+taxonomies:
+  tags:
+    - video
+    - youtube
+    - newsy
+    - newsletter
 created: 2026-11-09T18:30:00.000Z
 ---
 

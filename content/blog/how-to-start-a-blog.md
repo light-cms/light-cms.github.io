@@ -4,11 +4,12 @@ description: "A practical guide to starting a blog with Markdown, a static site 
 serial: 12
 date: 2026-10-14T12:50:00Z
 draft: false
-tags:
-  - blogging
-  - static-sites
-  - markdown
-  - getting-started
+taxonomies:
+  tags:
+    - blogging
+    - static-sites
+    - markdown
+    - getting-started
 ---
 
 You can start a blog by writing posts in Markdown, generating a static site, and deploying it to a static host. This setup keeps content portable, keeps hosting simple, and avoids the need for a database based CMS for most personal blogs and documentation sites.

@@ -5,12 +5,13 @@ serial: 52
 date: 2026-10-16T12:20:00Z
 draft: false
 
-tags:
-  - lightcms
-  - wordpress
-  - cms
-  - comparison
-  - static-sites
+taxonomies:
+  tags:
+    - lightcms
+    - wordpress
+    - cms
+    - comparison
+    - static-sites
 slug: lightcms-vs-wordpress
 ---
 

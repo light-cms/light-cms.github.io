@@ -2,10 +2,11 @@
 title: Newsy Roadmap
 description: What Newsy the GitHub based newsletter platform.
 draft: false
-tags:
-  - newsy
-  - newsletter
-  - lightcms
+taxonomies:
+  tags:
+    - newsy
+    - newsletter
+    - lightcms
 slug: roadmap
 date: "2026-11-28T14:45:59.899Z"
 ---

@@ -4,12 +4,13 @@ description: "Compare Cloudflare Pages and GitHub Pages on bandwidth limits, pre
 serial: 19
 date: 2026-10-14T14:00:00Z
 draft: false
-tags:
-  - cloudflare
-  - github
-  - pages
-  - static-sites
-  - hosting
+taxonomies:
+  tags:
+    - cloudflare
+    - github
+    - pages
+    - static-sites
+    - hosting
 ---
 
 Cloudflare Pages and GitHub Pages can both host a static site for free, but they fit different workflows. GitHub Pages is convenient when your site already lives in GitHub and traffic is modest. Cloudflare Pages is a better fit when you need preview deployments, broader edge delivery, or fewer bandwidth concerns.

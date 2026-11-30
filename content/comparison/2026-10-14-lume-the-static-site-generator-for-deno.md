@@ -5,11 +5,12 @@ serial: 29
 date: 2026-10-14T15:40:00Z
 draft: false
 
-tags:
-  - ssg
-  - lume
-  - deno
-  - static-sites
+taxonomies:
+  tags:
+    - ssg
+    - lume
+    - deno
+    - static-sites
 ---
 
 [Lume](https://lume.land) is a static site generator built for the Deno ecosystem. It generates static HTML from content files, templates, and data, making it suitable for blogs, documentation, and other content sites that can be deployed to a CDN.

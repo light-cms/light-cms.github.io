@@ -5,11 +5,12 @@ serial: 11
 date: 2026-10-14T12:40:00Z
 draft: false
 
-tags:
-  - cms
-  - comparison
-  - git
-  - jamstack
+taxonomies:
+  tags:
+    - cms
+    - comparison
+    - git
+    - jamstack
 slug: top-git-cms
 ---
 

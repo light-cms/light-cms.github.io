@@ -3,16 +3,17 @@ title: "Top Static Site Hosting Platforms in 2026"
 description: "Compare static site hosts in 2026: GitHub Pages, Cloudflare Pages, Vercel, Netlify, Surge.sh, Wasmer Edge, and Deno Deploy on limits and trade-offs."
 date: "2026-10-14T10:00:00.000Z"
 draft: false
-tags:
-  - static-sites
-  - hosting
-  - lightcms
-  - cloudflare-pages
-  - vercel
-  - netlify
-  - opensource
-  - blogging
-  - documentation
+taxonomies:
+  tags:
+    - static-sites
+    - hosting
+    - lightcms
+    - cloudflare-pages
+    - vercel
+    - netlify
+    - opensource
+    - blogging
+    - documentation
     - surge
 slug: top-static-site-hosting
 ---

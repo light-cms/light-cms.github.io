@@ -4,10 +4,11 @@ description: "A headless CMS stores content separately from presentation and del
 serial: 26
 date: 2026-10-14T15:10:00Z
 draft: false
-tags:
-  - headless
-  - cms
-  - api
+taxonomies:
+  tags:
+    - headless
+    - cms
+    - api
 slug: headless-cms-explained
 ---
 

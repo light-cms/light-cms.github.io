@@ -6,13 +6,14 @@ description: >-
   designed for developers.
 date: "2026-11-29T20:22:37Z"
 draft: false
-tags:
-  - surge
-  - lightcms
-  - opensource
-  - surge.sh
-  - static
-  - website
+taxonomies:
+  tags:
+    - surge
+    - lightcms
+    - opensource
+    - surge.sh
+    - static
+    - website
 isCJKLanguage: false
 headless: false
 slug: surgesh-review-as-an-deployment-platform
@@ -154,7 +155,7 @@ here `./web` can be dist. If automating the entire process with mise then this w
 
 ```
 
-by the way if wanted this on a custom domain like [blog.example.com](http://blog.example.com)
+by the way if wanted this on a custom domain like `blog.example.com`
 
 put a cname record of
 

@@ -4,13 +4,14 @@ description: The GitHub App permissions Newsy asks for, and why each one is need
 author: light-cms
 created: 2026-08-22T07:28:38+00:00
 draft: false
-tags:
-  - newsy
-  - github
-  - app
-  - permissions
-  - newsletter-bot
-  - github webhooks
+taxonomies:
+  tags:
+    - newsy
+    - github
+    - app
+    - permissions
+    - newsletter-bot
+    - github webhooks
 ---
 
 Newsy needs a small set of GitHub App permissions so it can watch for content changes and post newsletter updates.

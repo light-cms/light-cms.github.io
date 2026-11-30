@@ -4,12 +4,12 @@ description: "Compare Git based CMS platforms with traditional CMS platforms on 
 serial: 10
 date: "2026-10-14T12:30:00.000Z"
 draft: false
-tags:
-  - git
-  - cms
-  - static-sites
-  - comparison
-
+taxonomies:
+  tags:
+    - git
+    - cms
+    - static-sites
+    - comparison
 slug: git-cms-vs-traditional-cms
 ---
 

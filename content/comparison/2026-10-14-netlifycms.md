@@ -5,11 +5,12 @@ serial: 13
 date: 2026-10-14T13:00:00Z
 draft: false
 
-tags:
-  - cms
-  - decap
-  - netlify-cms
-  - git
+taxonomies:
+  tags:
+    - cms
+    - decap
+    - netlify-cms
+    - git
 ---
 
 Decap CMS (formerly Netlify CMS) remains a Git based CMS option, but teams often evaluate alternatives when they need a different editing experience, simpler setup, visual editing, or specific workflow features. The alternatives below keep content in Git but differ in interface, hosting model, and operational complexity.

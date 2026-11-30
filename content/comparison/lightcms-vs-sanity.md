@@ -5,12 +5,13 @@ serial: 48
 date: 2026-10-16T11:40:00Z
 draft: false
 
-tags:
-  - lightcms
-  - sanity
-  - cms
-  - comparison
-  - headless
+taxonomies:
+  tags:
+    - lightcms
+    - sanity
+    - cms
+    - comparison
+    - headless
 slug: lightcms-vs-sanity
 ---
 

@@ -5,11 +5,12 @@ serial: 45
 date: 2026-10-16T11:10:00Z
 draft: false
 
-tags:
-  - markdown
-  - explainers
-  - static-sites
-  - cms
+taxonomies:
+  tags:
+    - markdown
+    - explainers
+    - static-sites
+    - cms
 ---
 
 Front matter is a metadata block at the top of a content file that describes the page to a static site generator. It typically contains fields such as title, description, date, tags, draft status, and template information.

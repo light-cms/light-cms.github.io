@@ -4,11 +4,12 @@ description: "A practical guide to using AI in a blogging workflow for outlining
 serial: 37
 date: 2026-10-16T10:10:00Z
 draft: false
-tags:
-  - ai
-  - writing
-  - blogging
-  - workflow
+taxonomies:
+  tags:
+    - ai
+    - writing
+    - blogging
+    - workflow
 ---
 
 AI copilot for blogging works best when you use models for bounded tasks such as outlining, rewriting, proofreading, and transcription, while keeping facts, voice, and editorial judgment under human control. Treating AI as a drafting assistant can reduce friction; treating it as the author usually produces generic, untrustworthy content.

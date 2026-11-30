@@ -6,11 +6,12 @@ description: >-
 serial: 33
 date: "2026-10-16T09:30:00.000Z"
 draft: false
-tags:
-  - lightcms
-  - voice
-  - dictation
-  - markdown
+taxonomies:
+  tags:
+    - lightcms
+    - voice
+    - dictation
+    - markdown
 slug: lightcms-voice-to-text
 ---
 

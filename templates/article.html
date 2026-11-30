@@ -2,6 +2,17 @@
 
 {% block content %}
 {%- set date_format = <translate key="date_format" default="%B %d, %Y" language_strings /> -%}
+{%- if page.ancestors | length > 1 %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+	<ol>
+		{%- for ancestor in page.ancestors %}
+		{%- set ancestor_section = get_section(path=ancestor, lang=page.lang) %}
+		<li><a href="{{ ancestor_section.permalink }}">{{ "Home" if loop.first else ancestor_section.title }}</a></li>
+		{%- endfor %}
+		<li aria-current="page">{{ page.title }}</li>
+	</ol>
+</nav>
+{%- endif %}
 <article class="article-page">
 	{%- if page?.extra?.banner %}
 	<figure class="article-banner">
@@ -40,7 +51,7 @@
 		<div class="article-taxonomies">
 			{%- for name, taxon in page.taxonomies %}
 			<ul class="tags" aria-label="{{ name | capitalize }}">
-				{%- for item in taxon %}<li><a class="tag" href="{{ get_taxonomy_url(kind=name, term=item, lang=lang) }}">{{ item }}</a></li>{% endfor %}
+				{%- for item in taxon %}<li><a class="tag" href="{{ get_taxonomy_url(kind=name, term=item, lang=page.lang) }}">{{ item }}</a></li>{% endfor %}
 			</ul>
 			{%- endfor %}
 		</div>

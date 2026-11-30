@@ -3,12 +3,12 @@ title: "What Is a Git based CMS?"
 description: "A Git based CMS stores content as files in a Git repository and turns editor actions into commits."
 date: "2026-10-16T10:50:00.000Z"
 draft: false
-tags:
-  - git
-  - cms
-  - static-sites
-  - markdown
-
+taxonomies:
+  tags:
+    - git
+    - cms
+    - static-sites
+    - markdown
 slug: Git based-cms-explained
 ---
 

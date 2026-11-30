@@ -38,7 +38,7 @@
 				{%- if page?.taxonomies %}
 					{%- for name, taxon in page.taxonomies %}
 					<ul class="tags" aria-label="{{ name | capitalize }}">
-						{%- for item in taxon %}<li><a class="tag" href="{{ get_taxonomy_url(kind=name, term=item, lang=lang) }}">{{ item }}</a></li>{% endfor %}
+						{%- for item in taxon %}<li><a class="tag" href="{{ get_taxonomy_url(kind=name, term=item, lang=page.lang) }}">{{ item }}</a></li>{% endfor %}
 					</ul>
 					{%- endfor %}
 				{%- endif %}

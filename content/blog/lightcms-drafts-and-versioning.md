@@ -4,11 +4,12 @@ description: "How Git based content workflows handle drafts, commit history, pul
 serial: 34
 date: 2026-10-16T09:40:00Z
 draft: false
-tags:
-  - lightcms
-  - git
-  - workflow
-  - collaboration
+taxonomies:
+  tags:
+    - lightcms
+    - git
+    - workflow
+    - collaboration
 ---
 
 A Git based CMS can handle drafts, revisions, and rollbacks by storing content as files in a repository and using Git history as the audit trail. The practical value is simple: you can save work without publishing it, inspect what changed, and revert a bad edit without restoring an entire database.

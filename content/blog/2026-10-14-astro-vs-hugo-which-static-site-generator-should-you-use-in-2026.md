@@ -3,12 +3,13 @@ title: "Astro vs Hugo: Which Static Site Generator to Choose?"
 description: "Compare Astro and Hugo by build speed, templating, content validation, interactivity, and maintenance trade offs."
 date: 2026-10-14T12:10:00Z
 draft: false
-tags:
-  - astro
-  - hugo
-  - static
-  - sites
-  - ssg
+taxonomies:
+  tags:
+    - astro
+    - hugo
+    - static
+    - sites
+    - ssg
 ---
 
 Astro and Hugo both generate static websites, but they optimize for different workflows. Hugo is a single Go binary built for fast builds and simple deployment. Astro is a Node.js-based framework that uses component syntax, TypeScript, and an islands architecture for interactive UI.

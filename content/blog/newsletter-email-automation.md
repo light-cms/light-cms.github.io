@@ -3,11 +3,12 @@ title: "Newsletter Automation Without a Paid subscription "
 description: "Use GitHub and Newsy to notify readers about new posts without a separate email marketing platform."
 date: "2026-09-18T01:50:00.000Z"
 draft: false
-tags:
-  - newsletter
-  - newsy
-  - github
-  - publishing
+taxonomies:
+  tags:
+    - newsletter
+    - newsy
+    - github
+    - publishing
 slug: newsletter-email-automation
 ---
 

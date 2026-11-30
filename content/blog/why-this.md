@@ -4,10 +4,11 @@ description: "Why LightCMS uses Git based Markdown and a visual editor to make s
 serial: 2
 date: 2026-09-18T00:41:00Z
 draft: false
-tags:
-  - cms
-  - philosophy
-  - lightcms
+taxonomies:
+  tags:
+    - cms
+    - philosophy
+    - lightcms
 ---
 
 We are building [LightCMS](https://lightcms.me) because publishing to a static site should not require every writer to follow a developer workflow. You can write in a browser editor, while your content stays in Git as Markdown files.

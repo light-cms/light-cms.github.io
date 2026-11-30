@@ -4,11 +4,12 @@ description: "Compare Hugo and Astro Starlight for documentation sites by setup,
 serial: 22
 date: 2026-10-14T14:30:00Z
 draft: false
-tags:
-  - hugo
-  - astro
-  - starlight
-  - documentation
+taxonomies:
+  tags:
+    - hugo
+    - astro
+    - starlight
+    - documentation
 ---
 
 Hugo and Astro Starlight can both build fast, static documentation sites from Markdown content. Hugo is a general-purpose static site generator that you adapt for docs with themes and templates. Starlight is an Astro documentation template with common docs features configured from the start.

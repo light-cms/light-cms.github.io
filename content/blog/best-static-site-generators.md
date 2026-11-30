@@ -4,11 +4,12 @@ description: "Compare Astro, Hugo, Zola, Eleventy, SvelteKit, and Jekyll by buil
 serial: 18
 date: 2026-10-14T13:50:00Z
 draft: false
-tags:
-  - ssg
-  - static-sites
-  - astro
-  - hugo
+taxonomies:
+  tags:
+    - ssg
+    - static-sites
+    - astro
+    - hugo
 ---
 
 The best static site generator depends on what you need to optimize: build speed, developer experience, template ergonomics, or long term flexibility. Astro, Hugo, Zola, Eleventy, SvelteKit, and Jekyll can all produce static sites, but they make different trade offs.

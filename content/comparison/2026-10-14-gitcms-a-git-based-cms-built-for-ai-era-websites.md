@@ -5,11 +5,12 @@ serial: 15
 date: 2026-10-14T13:20:00Z
 draft: false
 
-tags:
-  - cms
-  - gitcms
-  - ai
-  - git
+taxonomies:
+  tags:
+    - cms
+    - gitcms
+    - ai
+    - git
 ---
 
 [GitCMS](https://gitcms.dev) is a Git based CMS positioned around human and AI assisted website editing. Like other Git based CMS tools, it keeps content in a repository and uses commits as the publishing mechanism. Its differentiator is an emphasis on reviewable workflows for agent-generated changes.

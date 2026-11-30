@@ -4,15 +4,16 @@ description: "Connect a static site repository to LightCMS and configure CI/CD s
 serial: 3
 date: "2026-09-18T01:42:00.000Z"
 draft: false
-tags:
-  - repository
-  - configuration
-  - github
-  - static
-  - site
-  - generator
-  - astro
-  - hugo
+taxonomies:
+  tags:
+    - repository
+    - configuration
+    - github
+    - static
+    - site
+    - generator
+    - astro
+    - hugo
 preview: og-image.png
 slug: configuring-your-repository-cicd
 ---

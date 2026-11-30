@@ -5,11 +5,12 @@ serial: 38
 date: 2026-10-16T10:20:00Z
 draft: false
 
-tags:
-  - lightcms
-  - decap
-  - cms
-  - comparison
+taxonomies:
+  tags:
+    - lightcms
+    - decap
+    - cms
+    - comparison
 ---
 
 LightCMS and Decap CMS both store content in Git, usually as Markdown with front matter. The main difference is how they model editing: Decap CMS is configured around collections and fields in a repository config file, while LightCMS is oriented around visual document editing.

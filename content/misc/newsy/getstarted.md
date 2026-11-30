@@ -1,12 +1,13 @@
 ---
 title: "Newsy: A GitHub Powered Newsletter Platform"
 description: "Newsy is a serverless, GitHub powered newsletter platform where subscribers and issues live in your repository, without mailing lists, SMTP, or a database."
-tags:
-  - newsy
-  - newsletter
-  - github
-  - golang
-  - webassembly
+taxonomies:
+  tags:
+    - newsy
+    - newsletter
+    - github
+    - golang
+    - webassembly
 draft: false
 slug: getstarted
 date: "2026-11-19T10:59:17.693Z"

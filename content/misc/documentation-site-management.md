@@ -5,10 +5,11 @@ description: >-
   site generator, Git, and a browser based editing workflow.
 date: "2026-10-30T11:53:00Z"
 draft: false
-tags:
-  - documentation
-  - lightcms
-  - opensource
+taxonomies:
+  tags:
+    - documentation
+    - lightcms
+    - opensource
 slug: documentation-site-management
 ---
 

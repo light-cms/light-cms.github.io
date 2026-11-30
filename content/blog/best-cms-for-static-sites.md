@@ -4,15 +4,16 @@ description: Compare Git based, visual, and headless CMS options for static site
 serial: 36
 date: 2026-10-16T10:00:00Z
 draft: false
-tags:
-  - lightcms
-  - cms
-  - static-sites
-  - comparison
-  - git-cms
-  - static-sites
-  - comparison
-  - git
+taxonomies:
+  tags:
+    - lightcms
+    - cms
+    - static-sites
+    - comparison
+    - git-cms
+    - static-sites
+    - comparison
+    - git
 ---
 
 The best CMS for a static site depends on where your content lives and who needs to edit it. Git based CMS tools work well when you want Markdown files in version control; database-backed headless CMS tools work better when you need relational content, runtime APIs, or complex permissions.

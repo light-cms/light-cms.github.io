@@ -4,12 +4,13 @@ description: "Compare LightCMS vs. Contentful on storage, delivery, governance, 
 date: 2026-10-16T11:50:00Z
 draft: false
 
-tags:
-  - lightcms
-  - contentful
-  - cms
-  - comparison
-  - headless
+taxonomies:
+  tags:
+    - lightcms
+    - contentful
+    - cms
+    - comparison
+    - headless
 ---
 
 LightCMS and Contentful target different use cases. LightCMS is designed for Git based static site publishing, where content lives in a repository and is deployed as static files. Contentful is an enterprise headless CMS that delivers structured content through APIs for websites, apps, and other channels.

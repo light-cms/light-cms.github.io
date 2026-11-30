@@ -4,11 +4,12 @@ description: "Compare Astro and Next.js for content sites and web applications, 
 serial: 24
 date: 2026-10-14T14:50:00Z
 draft: false
-tags:
-  - astro
-  - nextjs
-  - react
-  - ssg
+taxonomies:
+  tags:
+    - astro
+    - nextjs
+    - react
+    - ssg
 ---
 
 Astro and Next.js can both build fast websites, but they are optimized for different jobs. Astro is designed for content heavy sites that should ship mostly HTML and minimal client-side JavaScript. Next.js is designed for React applications that need routing, server rendering, data mutations, and interactive application behavior.

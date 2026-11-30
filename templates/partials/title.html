@@ -1,0 +1,21 @@
+{#- Short, branded titles: page title first, brand last, no repeated description. -#}
+{%- set brand = config.extra.brand | default(value='LightCMS Journal') -%}
+{%- set tagline = config.description -%}
+{%- set separator = config.extra.title_separator | default(value='|') -%}
+{%- set home_url = get_url(path='/', lang=lang) ~ '/' -%}
+
+{%- if current_url is defined and current_url == home_url -%}
+	{{- brand ~ ' — ' ~ tagline -}}
+{%- elif title is defined and title -%}
+	{{- title ~ ' ' ~ separator ~ ' ' ~ brand -}}
+{%- elif page is defined and page.title -%}
+	{{- page.title ~ ' ' ~ separator ~ ' ' ~ brand -}}
+{%- elif section is defined and section.title -%}
+	{{- section.title ~ ' ' ~ separator ~ ' ' ~ brand -}}
+{%- elif term is defined and term.name -%}
+	{{- term.name | capitalize ~ ' ' ~ separator ~ ' ' ~ brand -}}
+{%- elif taxonomy is defined and taxonomy.name -%}
+	{{- taxonomy.name | capitalize ~ ' ' ~ separator ~ ' ' ~ brand -}}
+{%- else -%}
+	{{- 'Page not found ' ~ separator ~ ' ' ~ brand -}}
+{%- endif -%}

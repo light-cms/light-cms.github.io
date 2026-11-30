@@ -4,11 +4,12 @@ description: "Compare WordPress alternatives by architecture, maintenance, hosti
 serial: 17
 date: 2026-10-14T13:40:00Z
 draft: false
-tags:
-  - cms
-  - wordpress
-  - comparison
-  - git
+taxonomies:
+  tags:
+    - cms
+    - wordpress
+    - comparison
+    - git
 ---
 
 WordPress alternatives make sense when you want lower maintenance, a smaller runtime attack surface, or a publishing workflow that does not depend on a database-backed application. The right replacement depends on whether you need a content website, a publication with memberships, or a full application.

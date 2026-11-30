@@ -969,6 +969,33 @@ ul.tags a.tag:hover {
 	color: var(--clay);
 }
 
+/* Breadcrumbs */
+.breadcrumbs {
+	margin: 0 0 1.5rem;
+	max-width: var(--reading-width);
+}
+
+.breadcrumbs ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem 0.6rem;
+	margin: 0;
+	padding: 0;
+	color: var(--ink-muted);
+	font-size: 0.82rem;
+	list-style: none;
+}
+
+.breadcrumbs li + li::before {
+	content: "/";
+	margin-right: 0.6rem;
+	color: var(--control-border);
+}
+
+.breadcrumbs [aria-current="page"] {
+	color: var(--ink);
+}
+
 /* Articles */
 .article-page,
 .comments,

@@ -5,13 +5,14 @@ description: >-
   review and publishing in human hands.
 date: "2026-10-16T09:20:00.000Z"
 draft: false
-tags:
-  - lightcms
-  - ai
-  - writing
-  - workflow
-  - cms
-  - opensource
+taxonomies:
+  tags:
+    - lightcms
+    - ai
+    - writing
+    - workflow
+    - cms
+    - opensource
 slug: lightcms-ai-copilot
 ---
 

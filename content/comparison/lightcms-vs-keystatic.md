@@ -4,11 +4,12 @@ description: "Compare LightCMS and Keystatic for Git based content editing schem
 serial: 40
 date: 2026-10-16T10:40:00Z
 draft: false
-tags:
-  - lightcms
-  - keystatic
-  - cms
-  - comparison
+taxonomies:
+  tags:
+    - lightcms
+    - keystatic
+    - cms
+    - comparison
 slug: lightcms-vs-keystatic
 ---
 

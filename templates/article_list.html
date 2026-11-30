@@ -7,7 +7,7 @@
 	{%- if section.description %}<p>{{ section.description }}</p>{% endif %}
 	<div class="archive-tools">
 		{%- if config.taxonomies | length > 0 %}
-		<a href="{{ get_url(path='tags', lang=lang) }}">Browse by tag</a>
+		<a href="{{ get_url(path='tags/', lang=lang) ~ '/' }}">{{ <translate key="browse_by_tag" default="Browse by tag" language_strings /> }}</a>
 		{%- endif %}
 		{%- if section?.pages %}<span>{{ section.pages | length }} articles</span>{% endif %}
 	</div>

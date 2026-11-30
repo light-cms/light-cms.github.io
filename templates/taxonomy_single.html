@@ -3,9 +3,10 @@
 {% block content %}
 {%- set date_format = <translate key="date_format" default="%B %d, %Y" language_strings /> -%}
 <header class="page-header taxonomy-header">
-	<p><a href="{{ get_url(path=taxonomy.name, lang=lang) | lower }}">All {{ taxonomy.name }}</a></p>
+	<p><a href="{{ get_url(path=taxonomy.name ~ '/', lang=lang) ~ '/' }}">{{ <translate key="all_taxa" default="All $TAXON" language_strings /> | replace(from="$TAXON", to=taxonomy.name | capitalize) }}</a></p>
 	<h1>{{ term.name }}</h1>
-	<p>{{ term.pages | length }} posts</p>
+	<p>{{ term.pages | length }} {% if term.pages | length == 1 %}post{% else %}posts{% endif %}</p>
+	<p>{{ <translate key="taxonomy_term_intro" default="Articles tagged $TERM on $SITE." language_strings /> | replace(from="$TERM", to=term.name) | replace(from="$SITE", to=config.extra.brand | default(value=config.title)) }}</p>
 </header>
 {% include "partials/articles.html" %}
 {% endblock content %}

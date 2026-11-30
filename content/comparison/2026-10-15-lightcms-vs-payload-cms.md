@@ -5,12 +5,13 @@ serial: 42
 date: 2026-10-15T20:10:16Z
 draft: false
 
-tags:
-  - lightcms
-  - payload
-  - cms
-  - comparison
-  - headless
+taxonomies:
+  tags:
+    - lightcms
+    - payload
+    - cms
+    - comparison
+    - headless
 ---
 
 LightCMS and Payload CMS solve different problems. LightCMS is a Git based editor for static site content stored as Markdown in a repository. Payload CMS is a headless CMS that stores content in a database and exposes it through application APIs and an admin interface.

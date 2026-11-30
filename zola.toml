@@ -47,6 +47,7 @@ accent_color = "#81321c8a"
 accent_color_dark = "#e28b65"
 styles = ["css/style.css"]
 source_url = "https://github.com/light-cms/lightcms"
+site_url = "https://www.lightcms.me/"
 favicon = "favicon.png"
 og_image = "og-image.png"
 
@@ -86,6 +87,7 @@ show_powered_by = true
 
 [languages.de]
 title = "LightCMS - Git-basiertes CMS für statische Websites"
+
 description = "LightCMS ist ein Git-basiertes CMS für statische Websites."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -96,6 +98,7 @@ search = { index_format = "fuse_json" }
 
 [languages.es]
 title = "LightCMS - CMS basado en Git para sitios estáticos"
+
 description = "LightCMS es un CMS basado en Git para sitios estáticos."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -105,6 +108,7 @@ search = { index_format = "fuse_json" }
 
 [languages.fr]
 title = "LightCMS - CMS basé sur Git pour sites statiques"
+
 description = "LightCMS est un CMS basé sur Git pour les sites statiques."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -114,6 +118,7 @@ search = { index_format = "fuse_json" }
 
 [languages.pt-BR]
 title = "LightCMS - CMS baseado em Git para sites estáticos"
+
 description = "O LightCMS é um CMS baseado em Git para sites estáticos."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -123,6 +128,7 @@ search = { index_format = "fuse_json" }
 
 [languages.ru]
 title = "LightCMS - CMS на основе Git для статических сайтов"
+
 description = "LightCMS — это CMS на основе Git для статических сайтов."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
@@ -132,6 +138,7 @@ search = { index_format = "fuse_json" }
 
 [languages.zh-Hans]
 title = "LightCMS - 基于 Git 的静态网站 CMS"
+
 description = "LightCMS 是一个基于 Git 的静态网站 CMS。"
 generate_feeds = true
 feed_filenames = ["atom.xml"]

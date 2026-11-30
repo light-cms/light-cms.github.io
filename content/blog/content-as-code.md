@@ -3,11 +3,12 @@ title: Content as Code Version Control for Writing Teams
 description: How storing documents as plain text in Git brings software engineering discipline to writing, review, and publishing.
 date: 2026-11-04T19:22:00Z
 draft: false
-tags:
-  - content
-  - frontmatter
-  - git
-  - markdown
+taxonomies:
+  tags:
+    - content
+    - frontmatter
+    - git
+    - markdown
 isCJKLanguage: false
 headless: false
 preview: /og-image.png

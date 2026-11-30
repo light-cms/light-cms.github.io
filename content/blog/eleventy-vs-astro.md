@@ -4,11 +4,12 @@ description: "Compare Eleventy and Astro on templating, JavaScript output, conte
 serial: 27
 date: 2026-10-14T15:20:00Z
 draft: false
-tags:
-  - eleventy
-  - astro
-  - ssg
-  - static-sites
+taxonomies:
+  tags:
+    - eleventy
+    - astro
+    - ssg
+    - static-sites
 ---
 
 Eleventy and Astro both can generate static sites with little or no client-side JavaScript by default. The difference is scope: Eleventy is a flexible static site generator centered on templates and content files, while Astro is a component-oriented framework that can add interactive islands when needed.

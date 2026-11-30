@@ -6,12 +6,13 @@ description:
 serial: 41
 date: "2026-10-15T20:09:55.000Z"
 draft: false
-tags:
-  - lightcms vs pages cms
-  - pages cms alternatives
-  - pages cms review
-  - github cms comparison
-  - best cms for markdown
+taxonomies:
+  tags:
+    - lightcms vs pages cms
+    - pages cms alternatives
+    - pages cms review
+    - github cms comparison
+    - best cms for markdown
 preview: /og-image.png
 slug: lightcms-vs-pagescms
 ---

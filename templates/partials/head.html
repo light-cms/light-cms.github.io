@@ -2,9 +2,17 @@
 	<!-- {{ now() | date(format='%F %a %R') }} -->
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	{%- set site_name = config.extra.brand | default(value=config.title) -%}
+	{%- set home_url = get_url(path="/", lang=config.default_language) ~ '/' -%}
+	{%- set lang_home_url = get_url(path="/", lang=lang) ~ '/' -%}
 	{%- set meta_description = config.description -%}
 	{%- if page is defined and page.description -%}{%- set meta_description = page.description -%}
-	{%- elif section is defined and section.description -%}{%- set meta_description = section.description -%}{%- endif -%}
+	{%- elif section is defined and section.description -%}{%- set meta_description = section.description -%}
+	{%- elif term is defined -%}
+		{%- set meta_description = term.name ~ ' — ' ~ config.description -%}
+	{%- elif taxonomy is defined -%}
+		{%- set meta_description = site_name ~ ' — ' ~ config.description -%}
+	{%- endif -%}
 	{%- set meta_description = meta_description | striptags | trim -%}
 	{%- set meta_url = config.base_url ~ "/" -%}
 	{%- if current_url is defined and current_url -%}{%- set meta_url = current_url -%}{%- endif %}
@@ -12,7 +20,7 @@
 	{%- set og_type = "website" -%}
 	{%- if page is defined and page.date -%}{%- set og_type = "article" -%}{%- endif %}
 	<meta name="description" content="{{ meta_description }}" />
-	{%- if page is defined and page.extra?.noindex -%}
+	{%- if (page is defined and page.extra?.noindex) or (page is not defined and section is not defined and term is not defined and taxonomy is not defined) -%}
 	<meta name="robots" content="noindex, follow" />
 	{%- else -%}
 	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -47,7 +55,7 @@
 		{%- if _lcode == "" -%}{%- set _lcode = config.default_language -%}{%- endif -%}
 		<link rel="alternate" hreflang="{{ _lcode }}" href="{{ t.permalink | safe }}" />
 	{%- endfor -%}
-	{%- set _default_href = meta_url -%}
+	{%- set _default_href = home_url -%}
 	{%- for t in _translations -%}
 		{%- if t.lang == "" or t.lang == config.default_language -%}
 			{%- set_global _default_href = t.permalink -%}
@@ -161,7 +169,7 @@
 
 	{%- set meta_title %}{% include 'partials/title.html' %}{% endset -%}
 	{%- set meta_image %}{% include 'partials/card.html' %}{% endset -%}
-	<meta property="og:site_name" content="{{ config.title }}" />
+	<meta property="og:site_name" content="{{ site_name }}" />
 	<meta property="og:type" content="{{ og_type }}" />
 	<meta property="og:title" content="{{ meta_title | trim }}" />
 	<meta property="og:url" content="{{ meta_url | safe }}" />
@@ -170,7 +178,14 @@
 	<meta property="og:image" content="{{ meta_image | trim | safe }}" />
 	<meta property="og:image:alt" content="{{ meta_title | trim }}" />
 	{%- endif %}
-	<meta property="og:locale" content="{{ lang | replace(from='-', to='_') }}" />
+	{%- set og_locale = lang | replace(from='-', to='_') -%}
+	{%- if lang == 'en' -%}{%- set og_locale = 'en_US' -%}
+	{%- elif lang == 'de' -%}{%- set og_locale = 'de_DE' -%}
+	{%- elif lang == 'es' -%}{%- set og_locale = 'es_ES' -%}
+	{%- elif lang == 'fr' -%}{%- set og_locale = 'fr_FR' -%}
+	{%- elif lang == 'ru' -%}{%- set og_locale = 'ru_RU' -%}
+	{%- elif lang == 'zh-Hans' -%}{%- set og_locale = 'zh_CN' -%}{%- endif -%}
+	<meta property="og:locale" content="{{ og_locale }}" />
 
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content="{{ meta_title | trim }}" />
@@ -179,10 +194,16 @@
 	<meta name="twitter:image" content="{{ meta_image | trim | safe }}" />
 	{%- endif %}
 
+	{%- set post_tags = [] -%}
+	{%- if page is defined and page.taxonomies is defined and page.taxonomies.tags is defined -%}
+		{%- set post_tags = page.taxonomies.tags -%}
+	{%- endif -%}
+	{%- set site_id = lang_home_url ~ '#website' -%}
+	{%- set search_target = lang_home_url ~ 'search/?q={search_term_string}' -%}
 	{%- if og_type == "article" and page is defined and page.date %}
 	<meta property="article:published_time" content="{{ page.date | date(format='%Y-%m-%dT%H:%M:%S%:z') }}" />
 	{%- if page.updated %}<meta property="article:modified_time" content="{{ page.updated | date(format='%Y-%m-%dT%H:%M:%S%:z') }}" />{% endif %}
-	{%- if page.taxonomies is defined and page.taxonomies.tags is defined %}{% for tag in page.taxonomies.tags %}<meta property="article:tag" content="{{ tag }}" />{% endfor %}{% endif %}
+	{%- for tag in post_tags %}<meta property="article:tag" content="{{ tag }}" />{% endfor %}
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
@@ -191,23 +212,75 @@
 		"description": {{ meta_description | json_encode() | safe }},
 		"url": {{ meta_url | json_encode() | safe }},
 		"mainEntityOfPage": { "@type": "WebPage", "@id": {{ meta_url | json_encode() | safe }} },
-		{%- if page.date %}"datePublished": {{ page.date | date(format='%Y-%m-%dT%H:%M:%S%:z') | json_encode() | safe }},{% endif %}
+		"isPartOf": { "@type": "WebSite", "@id": {{ site_id | json_encode() | safe }} },
+		"keywords": {{ post_tags | join(sep=', ') | json_encode() | safe }},
+		"wordCount": {{ page.word_count }},
+		"datePublished": {{ page.date | date(format='%Y-%m-%dT%H:%M:%S%:z') | json_encode() | safe }},
 		{%- if page.updated %}"dateModified": {{ page.updated | date(format='%Y-%m-%dT%H:%M:%S%:z') | json_encode() | safe }},{% endif %}
 		{%- if config.extra.card is not defined or config.extra.card != false %}"image": [{{ meta_image | trim | json_encode() | safe }}],{% endif %}
 		"inLanguage": {{ lang | json_encode() | safe }},
-		"author": { "@type": "Organization", "name": "LightCMS", "url": "https://www.lightcms.me/" },
-		"publisher": { "@type": "Organization", "name": "LightCMS", "url": "https://www.lightcms.me/", "logo": { "@type": "ImageObject", "url": {{ get_url(path="favicon.png") | json_encode() | safe }} } }
+		"author": { "@type": "Organization", "name": "LightCMS", "url": {{ config.extra.site_url | default(value='https://www.lightcms.me/') | json_encode() | safe }} },
+		"publisher": { "@type": "Organization", "name": "LightCMS", "url": {{ config.extra.site_url | default(value='https://www.lightcms.me/') | json_encode() | safe }}, "logo": { "@type": "ImageObject", "url": {{ get_url(path="favicon.png") | json_encode() | safe }} } }
+	}
+	</script>
+	{%- if page.ancestors | length > 1 %}
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		"itemListElement": [
+			{%- set home_section = get_section(path="_index.md", lang=page.lang) %}
+			{ "@type": "ListItem", "position": 1, "name": {{ 'Home' | json_encode() | safe }}, "item": {{ home_section.permalink | json_encode() | safe }} },
+			{%- for ancestor in page.ancestors %}
+			{%- if ancestor != "_index.md" %}
+			{%- set ancestor_section = get_section(path=ancestor, lang=page.lang) %}
+			{ "@type": "ListItem", "position": {{ loop.index + 1 }}, "name": {{ ancestor_section.title | json_encode() | safe }}, "item": {{ ancestor_section.permalink | json_encode() | safe }} },
+			{%- endif %}
+			{%- endfor %}
+			{ "@type": "ListItem", "position": {{ page.ancestors | length + 1 }}, "name": {{ page.title | json_encode() | safe }}, "item": {{ page.permalink | json_encode() | safe }} }
+		]
+	}
+	</script>
+	{%- endif %}
+	{%- elif term is defined or taxonomy is defined %}
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "CollectionPage",
+		"name": {{ meta_title | trim | json_encode() | safe }},
+		"description": {{ meta_description | json_encode() | safe }},
+		"url": {{ meta_url | json_encode() | safe }},
+		"isPartOf": { "@type": "WebSite", "@id": {{ site_id | json_encode() | safe }} },
+		"inLanguage": {{ lang | json_encode() | safe }}
 	}
 	</script>
 	{%- elif current_path is defined and (current_path == "/" or current_path == "/" ~ lang ~ "/") %}
-
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
 		"@type": "WebSite",
-		"name": {{ config.title | json_encode() | safe }},
-		"url": {{ get_url(path="/", lang=lang) | json_encode() | safe }},
+		"@id": {{ site_id | json_encode() | safe }},
+		"name": {{ site_name | json_encode() | safe }},
+		"url": {{ lang_home_url | json_encode() | safe }},
 		"description": {{ config.description | json_encode() | safe }},
+		"inLanguage": {{ lang | json_encode() | safe }},
+		"publisher": { "@type": "Organization", "name": "LightCMS", "url": {{ config.extra.site_url | default(value='https://www.lightcms.me/') | json_encode() | safe }} },
+		"potentialAction": {
+			"@type": "SearchAction",
+			"target": {{ search_target | json_encode() | safe }},
+			"query-input": "required name=search_term_string"
+		}
+	}
+	</script>
+	{%- elif page is defined or section is defined %}
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		"name": {{ meta_title | trim | json_encode() | safe }},
+		"description": {{ meta_description | json_encode() | safe }},
+		"url": {{ meta_url | json_encode() | safe }},
+		"isPartOf": { "@type": "WebSite", "@id": {{ site_id | json_encode() | safe }} },
 		"inLanguage": {{ lang | json_encode() | safe }}
 	}
 	</script>
@@ -218,5 +291,12 @@
         api_host: 'https://us.i.posthog.com',
         defaults: '2026-08-30',
     })
+	</script>
+	<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "z03gl17xi6");
 	</script>
 </head>

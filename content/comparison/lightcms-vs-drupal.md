@@ -4,11 +4,12 @@ description: "Compare LightCMS and Drupal by architecture, content modeling, gov
 serial: 55
 date: 2026-10-16T12:50:00Z
 draft: false
-tags:
-  - lightcms
-  - drupal
-  - cms
-  - comparison
+taxonomies:
+  tags:
+    - lightcms
+    - drupal
+    - cms
+    - comparison
 ---
 
 LightCMS and Drupal serve different scales of content management. LightCMS is a Git based workflow for static site content, typically Markdown in a repository. Drupal is a PHP based CMS framework designed for complex content models, permissions, and extensibility.

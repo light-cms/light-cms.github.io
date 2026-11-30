@@ -4,10 +4,11 @@ description: "Compare static and dynamic website architectures by request flow, 
 serial: 7
 date: 2026-10-14T12:00:00Z
 draft: false
-tags:
-  - static-sites
-  - architecture
-  - jamstack
+taxonomies:
+  tags:
+    - static-sites
+    - architecture
+    - jamstack
 ---
 
 Static sites serve prebuilt files from a CDN; dynamic sites generate responses at request time using application code and often a database. For blogs, documentation, marketing pages, and most publication sites, static delivery is usually simpler and cheaper to operate. Dynamic delivery is the better fit when each request depends on user state or frequently changing data.

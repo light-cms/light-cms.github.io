@@ -4,11 +4,12 @@ description: "Compare headless CMS and Git based CMS architectures by content st
 serial: 44
 date: "2026-10-16T11:00:00.000Z"
 draft: false
-tags:
-  - headless
-  - git
-  - cms
-  - static-sites
+taxonomies:
+  tags:
+    - headless
+    - git
+    - cms
+    - static-sites
 slug: headless-vs-Git based-cms
 ---
 

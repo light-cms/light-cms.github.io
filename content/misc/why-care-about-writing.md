@@ -3,12 +3,13 @@ title: Why Writing Is Worth the Effort
 description: "Writing helps you turn known problem solving into notes other people can use, and a static site makes thepublishing step simple."
 date: "2026-11-01T14:02:00Z"
 draft: false
-tags:
-  - start-writing
-  - blog
-  - static-site
-  - blogging
-  - publish-notes
+taxonomies:
+  tags:
+    - start-writing
+    - blog
+    - static-site
+    - blogging
+    - publish-notes
 slug: why-care-about-writing
 ---
 

@@ -5,12 +5,13 @@ serial: 51
 date: 2026-10-16T12:10:00Z
 draft: false
 
-tags:
-  - lightcms
-  - storyblok
-  - cms
-  - comparison
-  - headless
+taxonomies:
+  tags:
+    - lightcms
+    - storyblok
+    - cms
+    - comparison
+    - headless
 slug: lightcms-vs-storyblok
 ---
 

@@ -5,15 +5,16 @@ description: >-
   carbon emissions.
 date: "2026-10-14T13:30:00.000Z"
 draft: false
-tags:
-  - co2
-  - carbon
-  - oxide
-  - energy
-  - website
-  - carbon
-  - footprint
-  - sharing
+taxonomies:
+  tags:
+    - co2
+    - carbon
+    - oxide
+    - energy
+    - website
+    - carbon
+    - footprint
+    - sharing
 slug: greener-web-static-sites
 ---
 

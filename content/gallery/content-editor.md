@@ -5,12 +5,13 @@ description: >-
   accurate, consistent, and suited to its audience
 date: "2026-11-28T14:31:29Z"
 draft: false
-tags:
-  - content
-  - editor
-  - opensource
-  - gallery
-  - lightcms
+taxonomies:
+  tags:
+    - content
+    - editor
+    - opensource
+    - gallery
+    - lightcms
 isCJKLanguage: false
 headless: false
 ---

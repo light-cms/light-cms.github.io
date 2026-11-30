@@ -4,11 +4,12 @@ description: "LightCMS is a Git based CMS with a visual editor. It commits plain
 serial: 30
 date: 2026-10-16T09:00:00Z
 draft: false
-tags:
-  - lightcms
-  - cms
-  - git
-  - markdown
+taxonomies:
+  tags:
+    - lightcms
+    - cms
+    - git
+    - markdown
 ---
 
 [LightCMS](https://lightcms.me) is a content management system for publishing Markdown from Git. You write in a visual editor in your browser, and [LightCMS](https://lightcms.me) commits the Markdown file and its front matter to your repository. Your existing CI/CD pipeline can then build and deploy the site.
