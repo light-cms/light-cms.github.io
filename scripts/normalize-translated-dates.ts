@@ -4,6 +4,9 @@
  * translating a page. Zola needs those values to match the source page, so
  * copy them back after every pull. The name of this script is kept for the
  * existing build task, but it normalizes every structural key, not just dates.
+ *
+ * It also repairs malformed {% raw %}/{% endraw %} blocks in translated bodies,
+ * which Crowdin sometimes mangles and which cause Tera "Unknown tag" failures.
  */
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -159,6 +162,45 @@ function rebuildFrontMatter(
 	return output;
 }
 
+function repairRawBlocks(text: string): string {
+	// Crowdin sometimes mangles {% raw %}/{% endraw %}, duplicating markers or
+	// leaking template syntax outside raw blocks, which breaks Tera.
+	const rawBlock = /\{%-?\s*raw\s*-?%\}([\s\S]*?)\{%-?\s*endraw\s*-?%\}/g;
+
+	// Normalize existing raw blocks: collapse nested/duplicated markers.
+	let repaired = text.replace(rawBlock, (_match, inner: string) => {
+		const cleaned = inner.replace(/\{%-?\s*(?:raw|endraw)\s*-?%\}/g, "");
+		return `\0RAW\0${cleaned}\0/RAW\0`;
+	});
+
+	// Remove any stray raw/endraw markers that survived outside blocks.
+	repaired = repaired.replace(/\{%-?\s*(?:raw|endraw)\s*-?%\}/g, "");
+
+	// Wrap leaked GitHub Actions expressions outside protected raw blocks.
+	repaired = repaired.replace(/\$\s*\{\{/g, "${{");
+	repaired = repaired.replace(
+		/\0RAW\0[\s\S]*?\0\/RAW\0|(\$\{\{[\s\S]*?\}\})/g,
+		(match, expr: string | undefined) =>
+			expr ? `{% raw %}${expr}{% endraw %}` : match,
+	);
+
+	// Restore protected blocks, keeping raw only when template syntax remains.
+	repaired = repaired.replace(
+		/\0RAW\0([\s\S]*?)\0\/RAW\0/g,
+		(_match, inner: string) => {
+			if (/\{\{|\{%/.test(inner)) {
+				return `{% raw %}${inner}{% endraw %}`;
+			}
+			return inner;
+		},
+	);
+
+	// Collapse adjacent raw blocks created by repairs.
+	repaired = repaired.replace(/\{%\s*endraw\s*%\}\s*\{%\s*raw\s*%\}/g, "");
+
+	return repaired;
+}
+
 let updated = 0;
 
 for (const translatedPath of await walk(contentDir)) {
@@ -184,12 +226,16 @@ for (const translatedPath of await walk(contentDir)) {
 
 	const output = rebuildFrontMatter(frontMatter, sourceBlocks);
 
-	const body = translated.split("\n");
+	const body = translated
+		.split("\n")
+		.slice(frontMatter.end + 1)
+		.join("\n");
+	const repairedBody = repairRawBlocks(body);
 	const next = [
 		frontMatter.delimiter,
 		...output,
 		frontMatter.delimiter,
-		...body.slice(frontMatter.end + 1),
+		repairedBody,
 	].join("\n");
 
 	if (next === translated) continue;

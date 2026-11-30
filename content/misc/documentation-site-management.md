@@ -3,7 +3,7 @@ title: How to Manage a Documentation Site in 2026
 description: >-
   A practical guide to managing a documentation site with Markdown, a static
   site generator, Git, and a browser based editing workflow.
-date: '2026-10-30T11:53:00Z'
+date: "2026-10-30T11:53:00Z"
 draft: false
 tags:
   - documentation
@@ -11,6 +11,7 @@ tags:
   - opensource
 slug: documentation-site-management
 ---
+
 ![documetation](https://i.ibb.co/m5hMx50G/image-png.png)
 
 A good documentation site is easy to read, easy to update, and hard to let rot. The tools matter less than the workflow: keep docs close to the code, write in a format your team can review, and make publishing a normal part of shipping.

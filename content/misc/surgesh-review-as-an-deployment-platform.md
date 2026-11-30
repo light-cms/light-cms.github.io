@@ -4,7 +4,7 @@ description: >-
   CLI first publishing platform for the web. serve and manage websites directly
   from your terminal with fast publishing workflows, custom domains, and tools
   designed for developers.
-date: '2026-11-29T20:22:37Z'
+date: "2026-11-29T20:22:37Z"
 draft: false
 tags:
   - surge
@@ -17,38 +17,33 @@ isCJKLanguage: false
 headless: false
 slug: surgesh-review-as-an-deployment-platform
 ---
+
 We have already discussed all the benefits of static site generators and how can static site help us creating a greener planet and more connected one.
 
 introducing [Surge.sh](http://surge.sh) The global CDN for your static sites.
 
 To be honest surge’s 14 15 CDN all over the world makes your site feel equally fast and smooth to all the users.
 
-
-
 ![null](https://i.ibb.co/4ZWXSJ8r/image-png.png)
 
-surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise. 
+surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise.
 
 ![pricing](https://i.ibb.co/RpRsbStc/image-png.png)
 
-But the authority score of a site using surge’s subdomain is generally deprioritized with `.surge.sh` subdomains. 
+But the authority score of a site using surge’s subdomain is generally deprioritized with `.surge.sh` subdomains.
 
-If you had already chosen your static site generator after debates and discussion. All can be deployed on surge from any of them just make sure your site contains a file `CNAME` With the domain like for us it’s `blogs.lightcms.me` 
+If you had already chosen your static site generator after debates and discussion. All can be deployed on surge from any of them just make sure your site contains a file `CNAME` With the domain like for us it’s `blogs.lightcms.me`
 
-If making a portfolio site you may love to have `example.com`  —-&gt; your site 
+If making a portfolio site you may love to have `example.com` —-&gt; your site
 
-But transferring an apex domain like 
-
+But transferring an apex domain like
 
 | subdomain | type of record | result                                                                   |
 | --------- | -------------- | ------------------------------------------------------------------------ |
 | @         | CNAME          | Delegating the apex domain to a CNAME record is not recommended.         |
 | www       | cname          | You can delegate the www subdomain to a service by using a CNAME record. |
 
-
 If you still prefer this approach, you can use a workaround by redirecting the apex domain (example.com) to [www.example.com](http://www.example.com).
-
-
 
 ```bash
 .
@@ -71,19 +66,11 @@ If you still prefer this approach, you can use a workaround by redirecting the a
     └── styles.css
 ```
 
-
-
-create a file `CNAME` preferably with the static directory 
-
-
+create a file `CNAME` preferably with the static directory
 
 > [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain ie. [www.example.com](http://www.example.com)
 
-
-
-and change the configuration file of the ssg to reflect something like 
-
-
+and change the configuration file of the ssg to reflect something like
 
 ```json
 {
@@ -123,17 +110,13 @@ and change the configuration file of the ssg to reflect something like
 
 Make sure to change the url to your designated ssg’s configuration.
 
-
-
-that’s it 
+that’s it
 
 ```bash
 makko . && surge publish ./web/        
 ```
 
 here `./web` can be dist. If automating the entire process with mise then this will be predictable, reproducible, auditable at each and every step
-
-
 
 ```verilog
 
@@ -171,9 +154,9 @@ here `./web` can be dist. If automating the entire process with mise then this w
 
 ```
 
-by the way if wanted this on a custom domain like [blog.example.com](http://blog.example.com) 
+by the way if wanted this on a custom domain like [blog.example.com](http://blog.example.com)
 
-put a cname record of 
+put a cname record of
 
 ```bash
 
@@ -278,7 +261,7 @@ jobs:
           SURGE_TOKEN: {% raw %}${{ secrets.SURGE_TOKEN }}{% endraw %}
 ```
 
-generate `SURGE_TOKEN` via 
+generate `SURGE_TOKEN` via
 
 `surge token` command
 

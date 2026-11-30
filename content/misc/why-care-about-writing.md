@@ -12,7 +12,6 @@ tags:
 slug: why-care-about-writing
 ---
 
-
 Most people don’t need a huge audience to make writing worthwhile. If you’ve spent hours debugging a problem, figuring out a setup, or comparing tools, writing down what you learned can save someone else that same time.
 
 ## Write for the person behind you

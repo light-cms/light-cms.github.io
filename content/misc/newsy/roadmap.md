@@ -7,7 +7,7 @@ tags:
   - newsletter
   - lightcms
 slug: roadmap
-date: '2026-11-28T14:45:59.899Z'
+date: "2026-11-28T14:45:59.899Z"
 ---
 
 Newsy already has a hosted option and a self host path. The goal is simple: make GitHub-based newsletter updates easy to try and easy to run yourself.
