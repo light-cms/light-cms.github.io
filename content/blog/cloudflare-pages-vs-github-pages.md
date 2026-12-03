@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Pages vs. GitHub Pages for Static Site Hosting"
 description: "Compare Cloudflare Pages and GitHub Pages on bandwidth limits, preview deployments, edge delivery, and workflow trade offs."
-serial: 19
+
 date: 2026-10-14T14:00:00Z
 draft: false
 taxonomies:

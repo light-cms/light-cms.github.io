@@ -1,7 +1,7 @@
 ---
 title: "Netlify CMS (Decap CMS) Alternatives in 2026"
 description: "A comparison of Decap CMS alternatives, including LightCMS, Pages CMS, TinaCMS, Keystatic, Sveltia CMS, and GitCMS, by workflow, hosting, and trade-offs."
-serial: 13
+
 date: 2026-10-14T13:00:00Z
 draft: false
 

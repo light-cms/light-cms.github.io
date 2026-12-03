@@ -1,7 +1,7 @@
 ---
 title: "Best Static Site Generators in 2026"
 description: "Compare Astro, Hugo, Zola, Eleventy, SvelteKit, and Jekyll by build model, templating, content workflow, and trade-offs."
-serial: 18
+
 date: 2026-10-14T13:50:00Z
 draft: false
 taxonomies:

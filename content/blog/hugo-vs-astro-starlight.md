@@ -1,7 +1,7 @@
 ---
 title: "Hugo vs Astro Starlight for Documentation Sites"
 description: "Compare Hugo and Astro Starlight for documentation sites by setup, search, content validation, customization, and build trade-offs."
-serial: 22
+
 date: 2026-10-14T14:30:00Z
 draft: false
 taxonomies:

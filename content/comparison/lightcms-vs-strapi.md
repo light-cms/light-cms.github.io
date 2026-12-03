@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs Strapi: Git Files vs a Headless CMS API"
 description: "Compare LightCMS and Strapi: Markdown in Git for static sites versus a database-backed headless CMS with APIs and custom content models."
-serial: 50
+
 date: 2026-10-16T12:00:00Z
 draft: false
 

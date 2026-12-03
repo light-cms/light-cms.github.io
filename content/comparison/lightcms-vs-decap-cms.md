@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs. Decap CMS: Editing Model Compared"
 description: "Compare LightCMS and Decap CMS for Git based static site editing, editor experience, configuration, Git providers, and workflow trade-offs."
-serial: 38
+
 date: 2026-10-16T10:20:00Z
 draft: false
 

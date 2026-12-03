@@ -1,7 +1,7 @@
 ---
 title: "Static vs. Dynamic Sites: Which Fits Your Project?"
 description: "Compare static and dynamic website architectures by request flow, security surface, operational cost, performance, and content workflow trade-offs."
-serial: 7
+
 date: 2026-10-14T12:00:00Z
 draft: false
 taxonomies:

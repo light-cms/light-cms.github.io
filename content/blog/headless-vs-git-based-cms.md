@@ -1,7 +1,7 @@
 ---
 title: "Headless CMS vs. Git Based CMS How They Differ"
 description: "Compare headless CMS and Git based CMS architectures by content storage, delivery model, workflow, portability, and operational trade offs."
-serial: 44
+
 date: "2026-10-16T11:00:00.000Z"
 draft: false
 taxonomies:

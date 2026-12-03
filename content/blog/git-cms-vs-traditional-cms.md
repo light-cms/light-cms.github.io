@@ -1,7 +1,6 @@
 ---
 title: "Git based CMS vs. Traditional CMS: How to Choose"
 description: "Compare Git based CMS platforms with traditional CMS platforms on security, ownership, workflow, cost, and runtime capabilities."
-serial: 10
 date: "2026-10-14T12:30:00.000Z"
 draft: false
 taxonomies:

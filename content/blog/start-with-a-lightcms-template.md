@@ -1,7 +1,7 @@
 ---
 title: "Start a Blog with a LightCMS Starter Template"
 description: "How LightCMS starter templates provide preconfigured static site repositories for Astro, Hugo, SvelteKit, Jekyll, Next.js, Zola, and Eleventy."
-serial: 35
+
 date: "2026-10-16T09:50:00.000Z"
 draft: false
 taxonomies:

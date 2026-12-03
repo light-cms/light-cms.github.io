@@ -1,7 +1,7 @@
 ---
 title: "LightCMS Editor Tour: Visual Editing with Markdown Output"
 description: "A practical look at the LightCMS editor, including visual editing, front matter handling, media, and the trade-offs of WYSIWYG Markdown workflows."
-serial: 31
+
 date: 2026-10-16T09:10:00Z
 draft: false
 taxonomies:

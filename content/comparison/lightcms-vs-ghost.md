@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs. Ghost: Git Publishing vs. Membership Platform"
 description: "Compare LightCMS and Ghost on architecture, publishing workflow, memberships, newsletters, and hosting for static sites versus audience businesses."
-serial: 54
+
 date: 2026-10-16T12:40:00Z
 draft: false
 

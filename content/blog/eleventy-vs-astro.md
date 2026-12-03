@@ -1,7 +1,7 @@
 ---
 title: "Eleventy vs Astro: A Static Site Generator Comparison"
 description: "Compare Eleventy and Astro on templating, JavaScript output, content validation, interactivity, and long-term maintenance trade-offs."
-serial: 27
+
 date: 2026-10-14T15:20:00Z
 draft: false
 taxonomies:

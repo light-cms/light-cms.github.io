@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs Keystatic: Schema in Code vs Editor for Writers"
 description: "Compare LightCMS and Keystatic for Git based content editing schema as code forms versus a document editor for writers."
-serial: 40
+
 date: 2026-10-16T10:40:00Z
 draft: false
 taxonomies:

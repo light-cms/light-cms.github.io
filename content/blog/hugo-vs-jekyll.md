@@ -1,7 +1,7 @@
 ---
 title: "Hugo vs Jekyll: Which Static Site Generator Should You Use?"
 description: "Compare Hugo and Jekyll on build speed, templating, ecosystem, GitHub Pages workflows, and long term maintenance trade offs."
-serial: 21
+
 date: 2026-10-14T14:20:00Z
 draft: false
 taxonomies:

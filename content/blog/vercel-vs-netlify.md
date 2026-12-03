@@ -1,7 +1,7 @@
 ---
 title: "Vercel vs. Netlify Which Hosting Platform Fits Your Project?"
 description: "Compare Vercel and Netlify for static and Jamstack sites by framework fit, deployment workflow, platform features, and pricing trade-offs."
-serial: 23
+
 date: 2026-10-14T14:40:00Z
 draft: false
 taxonomies:

@@ -1,7 +1,7 @@
 ---
 title: "What Is Front Matter in Markdown?"
 description: "Front matter is YAML, TOML, or JSON metadata at the top of a Markdown file that static site generators use for titles, dates, tags, and templates."
-serial: 45
+
 date: 2026-10-16T11:10:00Z
 draft: false
 

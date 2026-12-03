@@ -1,7 +1,7 @@
 ---
 title: "Drafts, Revisions, and Rollbacks in a Git Based CMS"
 description: "How Git based content workflows handle drafts, commit history, pull request review, and rollbacks for static site publishing."
-serial: 34
+
 date: 2026-10-16T09:40:00Z
 draft: false
 taxonomies:

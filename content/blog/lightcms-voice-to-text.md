@@ -3,7 +3,7 @@ title: Voice to Text Dictation in LightCMS
 description: >-
   How voice dictation can fit into a Markdown blogging workflow, with review
   steps for accuracy, privacy, and editing.
-serial: 33
+
 date: "2026-10-16T09:30:00.000Z"
 draft: false
 taxonomies:

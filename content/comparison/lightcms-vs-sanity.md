@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs Sanity: Git Files vs a Hosted Content Platform"
 description: "Compare LightCMS and Sanity for publishing: Markdown in Git with static builds versus a hosted content platform with APIs and real-time collaboration."
-serial: 48
+
 date: 2026-10-16T11:40:00Z
 draft: false
 

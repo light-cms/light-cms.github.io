@@ -4,7 +4,7 @@ description: >-
   Compare LightCMS and Joomla by architecture, maintenance, extensibility,
   security surface, and suitability for static publishing versus dynamic CMS
   sites.
-serial: 56
+
 date: "2026-10-16T13:00:00.000Z"
 draft: false
 taxonomies:

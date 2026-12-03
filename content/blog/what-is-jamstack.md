@@ -1,7 +1,7 @@
 ---
 title: What Is the Jamstack?
 description: "Jamstack is a web architecture that serves prebuilt markup, uses APIs for dynamic capabilities, and adds JavaScript for interactivity where needed."
-serial: 20
+
 date: 2026-10-14T14:10:00Z
 draft: false
 taxonomies:

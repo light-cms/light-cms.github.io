@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs Storyblok: Writing Documents vs Building Pages"
 description: "Compare LightCMS and Storyblok: a Git based document editor for static sites versus a hosted visual CMS for component-driven pages."
-serial: 51
+
 date: 2026-10-16T12:10:00Z
 draft: false
 

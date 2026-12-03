@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs TinaCMS: A Writing Desk vs On-Page Editing"
 description: "Compare LightCMS and TinaCMS for Git based content: a focused document editor versus editing content directly on the rendered page."
-serial: 39
+
 date: 2026-10-16T10:30:00Z
 draft: false
 

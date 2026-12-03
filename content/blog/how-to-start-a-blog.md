@@ -1,7 +1,7 @@
 ---
 title: "How to Start a Blog with a Static Site Generator"
 description: "A practical guide to starting a blog with Markdown, a static site generator, Git based editing, and free static hosting."
-serial: 12
+
 date: 2026-10-14T12:50:00Z
 draft: false
 taxonomies:

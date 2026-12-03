@@ -1,7 +1,7 @@
 ---
 title: "Top Git based CMS Platforms Compared"
 description: "A practical comparison of Git based CMS platforms, including Decap CMS, TinaCMS, Keystatic, Pages CMS, Sveltia CMS, CloudCannon, and LightCMS."
-serial: 11
+
 date: 2026-10-14T12:40:00Z
 draft: false
 

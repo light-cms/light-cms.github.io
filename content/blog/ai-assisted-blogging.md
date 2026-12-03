@@ -1,7 +1,6 @@
 ---
 title: "AI copilot for Blogging: Where AI Helps and Where It Fails"
 description: "A practical guide to using AI in a blogging workflow for outlining, editing, and transcription while keeping facts, voice, and judgment human."
-serial: 37
 date: 2026-10-16T10:10:00Z
 draft: false
 taxonomies:

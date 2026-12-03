@@ -1,7 +1,7 @@
 ---
 title: "Astro vs Next.js: Which Framework Fits Your Project?"
 description: "Compare Astro and Next.js for content sites and web applications, including rendering, performance trade-offs, content workflows, and ecosystem fit."
-serial: 24
+
 date: 2026-10-14T14:50:00Z
 draft: false
 taxonomies:

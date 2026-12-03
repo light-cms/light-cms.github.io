@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Pages vs. Vercel for Static Site Hosting"
 description: "Compare Cloudflare Pages and Vercel for static sites by bandwidth pricing, developer workflow, framework fit, and operational trade-offs."
-serial: 9
+
 date: 2026-10-14T12:20:00Z
 draft: false
 taxonomies:

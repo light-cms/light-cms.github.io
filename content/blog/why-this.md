@@ -1,7 +1,7 @@
 ---
 title: "Why LightCMS Exists"
 description: "Why LightCMS uses Git based Markdown and a visual editor to make static site publishing easier without giving up version control."
-serial: 2
+
 date: 2026-09-18T00:41:00Z
 draft: false
 taxonomies:

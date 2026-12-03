@@ -1,7 +1,7 @@
 ---
 title: "What Is a Headless CMS?"
 description: "A headless CMS stores content separately from presentation and delivers it through APIs or build-time data for websites, apps, and other channels."
-serial: 26
+
 date: 2026-10-14T15:10:00Z
 draft: false
 taxonomies:

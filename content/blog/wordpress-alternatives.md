@@ -1,7 +1,7 @@
 ---
 title: "WordPress Alternatives for Static and Git Based Publishing"
 description: "Compare WordPress alternatives by architecture, maintenance, hosting model, and editorial workflow, including Git based CMS and static site options."
-serial: 17
+
 date: 2026-10-14T13:40:00Z
 draft: false
 taxonomies:

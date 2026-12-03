@@ -1,7 +1,7 @@
 ---
 title: "What Is LightCMS?"
 description: "LightCMS is a Git based CMS with a visual editor. It commits plain Markdown to your repository and triggers deployment through your existing CI/CD."
-serial: 30
+
 date: 2026-10-16T09:00:00Z
 draft: false
 taxonomies:

@@ -1,7 +1,7 @@
 ---
 title: "LightCMS vs. Drupal: Static vs. Enterprise CMS"
 description: "Compare LightCMS and Drupal by architecture, content modeling, governance, maintenance, and suitability for static publications versus complex CMS deployments."
-serial: 55
+
 date: 2026-10-16T12:50:00Z
 draft: false
 taxonomies:

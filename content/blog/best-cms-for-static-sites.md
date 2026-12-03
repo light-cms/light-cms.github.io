@@ -1,7 +1,7 @@
 ---
 title: Best CMS Options for Static Sites
 description: Compare Git based, visual, and headless CMS options for static sites by content workflow, portability, and operational trade-offs.
-serial: 36
+
 date: 2026-10-16T10:00:00Z
 draft: false
 taxonomies:

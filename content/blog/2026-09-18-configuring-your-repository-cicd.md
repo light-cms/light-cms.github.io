@@ -1,7 +1,7 @@
 ---
 title: "Configuring Your Repository and CI/CD for LightCMS"
 description: "Connect a static site repository to LightCMS and configure CI/CD so Git commits deploy your site automatically."
-serial: 3
+
 date: "2026-09-18T01:42:00.000Z"
 draft: false
 taxonomies:
