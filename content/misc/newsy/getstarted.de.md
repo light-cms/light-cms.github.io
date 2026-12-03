@@ -69,8 +69,8 @@ gehe Build
 
 1. Öffne [http://localhost:3000](http://localhost:3000) in deinem Browser.
 2. Wenn du deinen lokalen Server freigeben musst, nutze einen Tunneldienst wie [ngrok](https://ngrok.com),
-   [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
-   oder SSH-Tunneling über [localhost.run](http://localhost.run/):
+  [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
+  oder SSH-Tunneling über [localhost.run](http://localhost.run/):
 
 ```bash
 ssh -R 80:localhost:3000 localhost.run
