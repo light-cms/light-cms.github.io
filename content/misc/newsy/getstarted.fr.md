@@ -69,8 +69,8 @@ allez construire
 
 1. Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 2. Si vous avez besoin d'exposer votre serveur local, utilisez un service de tunneling tel que [ngrok](https://ngrok.com),
-   [Tunnel de Fusée nuageuse](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
-   ou SSH tunneling via [localhost.run](http://localhost.run/):
+  [Tunnel de Fusée nuageuse](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
+  ou SSH tunneling via [localhost.run](http://localhost.run/):
 
 ```bash
 ssh -R 80:localhost:3000 localhost.run
