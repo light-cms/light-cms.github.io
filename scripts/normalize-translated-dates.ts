@@ -35,6 +35,7 @@ const structuralKeys = new Set([
 	"sort_by",
 	"tags",
 	"template",
+	"updated",
 	"visibility",
 	"weight",
 ]);

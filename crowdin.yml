@@ -25,6 +25,7 @@ files:
       - in_search_index
       - draft
       - date
+      - updated
       - created
       - slug
       - canonical
