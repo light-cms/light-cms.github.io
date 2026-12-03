@@ -69,8 +69,8 @@ mise deps
 
 1. Откройте [http://localhost:3000](http://localhost:3000) в браузере.
 2. Если вам нужно раскрыть локальный сервер, используйте сервис туннелирования, такой как [ngrok](https://ngrok.com),
-   [Туннель с фланцами](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
-   или SSH туннелирование через [localhost.run](http://localhost.run/):
+  [Туннель с фланцами](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
+  или SSH туннелирование через [localhost.run](http://localhost.run/):
 
 ```bash
 ssh -R 80:localhost:3000 localhost.run
