@@ -28,10 +28,12 @@ Maybe you have worked on some problems or solved some which took hours off your 
 
 The most useful technical posts usually come from a real problem. You tried a few things, hit some dead ends, and finally found something that worked. That’s the experience worth sharing. The stuff that didn’t work can help too, it might keep someone else from wasting time on the same approach.
 
+![wasting time on something you have already wasted on](https://i.ibb.co/PZvs4L0b/image-png.png)
+
+
+
 You don’t have to sound like an expert. Just explain what you tried, what happened, and what finally helped.
 
 ### Keep Publishing Simple
 
-A static site is a good fit for this kind of writing. Where your posts are just text files, easy to track in Git, and you don’t need a database or some complicated CMS just to share a few useful notes.
-
-If you want a practical place to start, read [How to Start a Blog in 2026](/blog/how-to-start-a-blog/). And if you’re curious about how this site works, check out [Why LightCMS Exists](/blog/why-this/).
+A static site is the best solution + environmentally sustainable one for this kind of writing. Where your posts are just text files, easy to track in Git, and you don’t need a database or some complicated CMS just to share a few useful notes.
