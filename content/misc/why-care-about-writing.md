@@ -1,7 +1,9 @@
 ---
-title: Why Writing Is Worth the Effort
-description: "Writing helps you turn known problem solving into notes other people can use, and a static site makes thepublishing step simple."
-date: "2026-11-01T14:02:00Z"
+title: Is Writing Worth your time in 2027
+description: >-
+  Writing helps you turn known problem solving into notes other people can use,
+  and a static site makes thepublishing step simple.
+date: '2026-11-01T14:02:00Z'
 draft: false
 taxonomies:
   tags:
@@ -12,8 +14,7 @@ taxonomies:
     - publish-notes
 slug: why-care-about-writing
 ---
-
-Most people don’t need a huge audience to make writing worthwhile. If you’ve spent hours debugging a problem, figuring out a setup, or comparing tools, writing down what you learned can save someone else that same time.
+Most people don’t need a huge audience to make writing worthwhile. If you’ve spent hours debugging a problem, figuring out a setup, or comparing tools, writing down what you learned to save someone else that same time.
 
 ## Write for the person behind you
 
