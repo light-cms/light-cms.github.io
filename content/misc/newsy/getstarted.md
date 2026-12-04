@@ -1,6 +1,9 @@
 ---
-title: "Newsy: A GitHub Powered Newsletter Platform"
-description: "Newsy is a serverless, GitHub powered newsletter platform where subscribers and issues live in your repository, without mailing lists, SMTP, or a database."
+title: 'Newsy: A GitHub Powered Newsletter Platform'
+description: >-
+  Newsy is a serverless, GitHub powered newsletter platform where subscribers
+  and issues live in your repository, without mailing lists, SMTP, or a
+  database.
 taxonomies:
   tags:
     - newsy
@@ -10,10 +13,9 @@ taxonomies:
     - webassembly
 draft: false
 slug: getstarted
-date: "2026-11-19T10:59:17.693Z"
+date: '2026-11-19T10:59:17.693Z'
 ---
-
-Running an email newsletter for a static blog usually forces you to manage some SMTP servers a subscriber database or a sass subscription for marketting mails like mailchimp, [Newsy](https://newsy.lightcms.me) skips that overhead by running your newsletter inside your GitHub repository.
+Running an email newsletter for a static blog usually forces you to manage some SMTP servers a subscriber database or a sass subscription for marketing mails like mail chimp, [Newsy](https://newsy.lightcms.me) Skips that overhead by running your newsletter inside your GitHub repository.
 
 Utterances, Giscus, and Gitalk used GitHub Issues to bring comments to static sites without a backend. Newsy applies the same idea to newsletters: subscribers and post announcements live alongside your code. The trade-off is that readers need a GitHub account to subscribe.
 
@@ -26,7 +28,7 @@ Utterances, Giscus, and Gitalk used GitHub Issues to bring comments to static si
 
 If you prefer watching over reading, there is a walkthrough in the [video guide](/misc/newsy/video/).
 
-## Self host your bot
+### Self host your bot
 
 Follow these steps to run Newsy locally and connect it to your GitHub repositories.
 
@@ -57,21 +59,18 @@ go build
 ### 4. Configure the GitHub App
 
 1. Open `http://localhost:3000` in your browser.
-2. If you need to expose your local server, use a tunnel service such as [ngrok](https://ngrok.com), [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/), or SSH tunneling via [localhost.run](https://localhost.run/):
-
+2. If you need to expose your local server, use a tunnel service such as [Ngrok](https://ngrok.com), [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/), or SSH tunneling via [localhost.run](https://localhost.run/):
    ```bash
-   ssh -R 80:localhost:3000 localhost.run
+    ssh -R 80:localhost:3000 localhost.run
    ```
-
 3. Open your tunnel URL (for example, `https://xyz.localhost.run`) in your browser.
 
    [![Newsy setup walkthrough](https://markdown-videos-api.jorgenkh.no/youtube/sfjo6ZVgC9w.gif?duration=600)](https://youtu.be/sfjo6ZVgC9w)
 
-   If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
-
+    If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
 4. Choose a unique App name.
 5. Paste the tunnel URL into the Webhook URL field and submit.
-6. Keep the `.env` file generated in your project root safe. It should look like this:
+6. Keep the `.env` File generated in your project root safe. It should look like this:
 
 ```bash
 APP_ID=""
@@ -80,17 +79,17 @@ PRIVATE_KEY=""
 DATABASE_URL=""
 ```
 
-> [!IMPORTANT]
+> \[!IMPORTANT\]
 > Install the GitHub App on selected repositories only, rather than on "All repositories".
 
 You can share a single Newsy instance across multiple repositories or users.
 
-> [!NOTE]
+> \[!NOTE\]
 > By default, Newsy creates announcements when you add new content files (`.html`, `.md`, `.mdx`), not when you edit existing ones.
 
 ## Try Newsy with the hosted site
 
-You can test the hosted instance at [newsy.lightcms.me](https://newsy.lightcms.me) before self-hosting.
+You can test the hosted instance at [newsy.lightcms.me](https://newsy.lightcms.me) Before self hosting.
 
 [![Newsy Demo](https://img.youtube.com/vi/sfjo6ZVgC9w/hqdefault.jpg)](https://youtu.be/3d1xLYkeVsA)
 
@@ -104,9 +103,9 @@ You can test the reader flow by subscribing on the demo repository: [Subscribe o
 
 ## Create your subscription button
 
-Generate an inline subscription button for your account at [newsy.lightcms.me](https://newsy.lightcms.me/), and style it with [Primer CSS](https://cdnjs.com/libraries/Primer) if needed.
+Generate an inline subscription button for your account at [newsy.lightcms.me](https://newsy.lightcms.me/), and style it with [Primer CSS](https://cdnjs.com/libraries/Primer) If needed.
 
-> [!TIP]
+> \[!TIP\]
 > After the bot posts its first newsletter issue, lock the conversation so readers can subscribe without adding off-topic comments.
 
 ![Locked GitHub issue conversation](https://i.ibb.co/nsjMkY9v/screenshot-2026-10-24-160830-png.png)
