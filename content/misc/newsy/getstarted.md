@@ -41,7 +41,7 @@ cd newsy
 
 ### 2. Set up the environment
 
-Newsy uses [mise](https://mise.jdx.dev) to manage toolchain dependencies:
+Newsy uses [mise](https://mise.jdx.dev/) to manage toolchain dependencies:
 
 ```bash
 mise deps
