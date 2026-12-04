@@ -230,7 +230,8 @@
 		"@type": "BreadcrumbList",
 		"itemListElement": [
 			{%- set home_section = get_section(path="_index.md", lang=page.lang) %}
-			{ "@type": "ListItem", "position": 1, "name": {{ 'Home' | json_encode() | safe }}, "item": {{ home_section.permalink | json_encode() | safe }} },
+			{%- set home_label = <translate key="home" default="Home" language_strings /> -%}
+			{ "@type": "ListItem", "position": 1, "name": {{ home_label | json_encode() | safe }}, "item": {{ home_section.permalink | json_encode() | safe }} },
 			{%- for ancestor in page.ancestors %}
 			{%- if ancestor != "_index.md" %}
 			{%- set ancestor_section = get_section(path=ancestor, lang=page.lang) %}

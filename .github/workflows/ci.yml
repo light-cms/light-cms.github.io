@@ -28,11 +28,11 @@ jobs:
           key: ${{ runner.os }}-mise
           restore-keys: |
             ${{ runner.os }}-mise
-
       - name: Install dependencies & building
         run: |
           mise deps
           mise install
+          mise run push
           mise run build
           mise run deploy
         env:

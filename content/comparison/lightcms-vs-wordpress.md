@@ -1,10 +1,8 @@
 ---
 title: "LightCMS vs WordPress: Static Files vs a Database CMS"
 description: "Compare LightCMS and WordPress: Markdown in Git with static builds versus a PHP database CMS with plugins, themes, and a runtime."
-
 date: 2026-10-16T12:20:00Z
 draft: false
-
 taxonomies:
   tags:
     - lightcms

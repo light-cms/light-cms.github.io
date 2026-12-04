@@ -1,14 +1,6 @@
-# Shown in language picker for multi-language sites
 language_name = "Português (Brasil)"
-# Tera date format used for listing posts
-# (post publication date, tag posts list...).
-# Not used in comments, "date_locale" is used instead.
-# See https://docs.rs/chrono/0.4.31/chrono/format/strftime/index.html
 date_format = "%d/%m/%Y"
 date_locale = "pt_BR"
-
-# Menu items.
-# Should match the names in config.extra.nav.links and config.extra.footer.links.
 Links = "Links"
 Blog = "Blog"
 Demo = "Demo"
@@ -18,7 +10,6 @@ Comparisons = "Comparações"
 Gallery = "Galeria"
 About = "Sobre"
 Source = "Código-fonte"
-
 alert_caution = "Cuidado"
 alert_important = "Importante"
 alert_note = "Nota"
@@ -87,3 +78,13 @@ trigger_warning = "Aviso de gatilho"
 updated = "Atualizado em"
 view_comment = "Ver comentário em"
 view_profile = "Ver perfil em"
+all_taxa = "Todas as $TAXON"
+browse_by_tag = "Navegar por tag"
+home = "Início"
+latest_writing = "Últimos artigos"
+browse_all_articles = "Ver todos os artigos"
+not_found_title = "Página não encontrada"
+not_found_message = "A página solicitada não existe ou foi movida."
+return_to_journal = "Voltar ao jornal"
+taxonomy_intro = "Explore todos os tópicos abordados no $SITE."
+taxonomy_term_intro = "Artigos com a tag $TERM no $SITE."
