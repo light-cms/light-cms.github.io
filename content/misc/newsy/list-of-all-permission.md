@@ -32,4 +32,4 @@ Newsy needs a small set of GitHub App permissions so it can watch for content ch
 
 
 
-If the app isn’t behaving as expected, first verify its permissions. Should you encounter any issues, please report them in the [Newsy repository](https://github.com/light-cms/newsy).
+If the app isn’t functioning as expected, begin by checking its permissions. Should any issues arise, please file a report in the [Newsy repository](https://github.com/light-cms/newsy).
