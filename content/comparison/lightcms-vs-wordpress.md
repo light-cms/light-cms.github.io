@@ -13,6 +13,7 @@ taxonomies:
     - cms
     - comparison
     - static-sites
+slug: lightcms-vs-wordpress
 ---
 WordPress and LightCMS can both publish websites, but they come with very different approach. WordPress is an application with a database and backend combined with themes, plugins, and an admin panel. 
 
@@ -44,3 +45,5 @@ WordPress makes sense when the website changes frequently or the users requires 
 LightCMS makes sense when your site’s content changes less frequently and barely changes. A static site doesn’t need a database or backend to run on every visit, which removes a chunk of maintenance and security work. Your content stays version controlled with Git, so version history, collaboration, review, and rollback are part of the natural workflow.
 
 Also one instance of Lightcms can be used for multiple blogs or websites.
+
+WordPress requires some technical know‑how to set up a site, while with LightCMS one can be launched with just a few clicks of button.
