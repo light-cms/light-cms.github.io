@@ -117,7 +117,7 @@ that’s it
 makko . && surge publish ./web/        
 ```
 
-here `./web` can be dist. If automating the entire process with mise then this will be predictable, reproducible, auditable at each and every step
+here `./web` can be dist. If automating the entire process with [MISE](https://mise.jdx.dev/) Then this will be predictable, reproducible, auditable at each and every step
 
 ```verilog
 
@@ -155,9 +155,9 @@ here `./web` can be dist. If automating the entire process with mise then this w
 
 ```
 
-by the way if wanted this on a custom domain like `blog.example.com`
+By the way, if you’d like to use a custom domain such as `blogs.example.com`
 
-put a cname record of
+put a `CNAME` record of
 
 ```bash
 
@@ -167,7 +167,7 @@ put a cname record of
 
 ```
 
-Don’t worry surge follows a deferred way of deployment .
+Don’t worry surge follows a deferred way of deployment.
 
 sample `mise.toml`
 
@@ -262,10 +262,6 @@ jobs:
           SURGE_TOKEN: {% raw %}${{ secrets.SURGE_TOKEN }}{% endraw %}
 ```
 
-generate `SURGE_TOKEN` via
+Generate the `SURGE_TOKEN` using the `surge token` Command and store it as shown below.
 
-`surge token` command
-
-and store that like this
-
-![secret actions](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif)
+![adding secrets in actions](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif "adding secrets for actions")
