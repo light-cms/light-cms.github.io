@@ -16,18 +16,40 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/jdx/mise:debian
+    env:
+      MISE_DATA_DIR: ${{ github.workspace }}/.mise
     steps:
       - name: checkout code
         uses: actions/checkout@main
         with:
           submodules: recursive
-      - name: cache mise
+
+      - name: Cache mise
         uses: actions/cache@main
         with:
-          path: ${{ github.workspace }}/.local/share/mise
-          key: ${{ runner.os }}-mise
+          path: ${{ env.MISE_DATA_DIR }}
+          key: ${{ runner.os }}-mise-${{ hashFiles('mise.toml') }}
           restore-keys: |
-            ${{ runner.os }}-mise
+            ${{ runner.os }}-mise-
+
+      - name: Cache bun dependencies
+        uses: actions/cache@main
+        with:
+          path: |
+            node_modules
+            ~/.bun/install/cache
+          key: ${{ runner.os }}-bun-${{ hashFiles('bun.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-bun-
+
+      - name: Cache Parcel
+        uses: actions/cache@main
+        with:
+          path: .parcel-cache
+          key: ${{ runner.os }}-parcel-${{ hashFiles('bun.lock', 'mise.toml') }}
+          restore-keys: |
+            ${{ runner.os }}-parcel-
+
       - name: Install dependencies & building
         run: |
           mise deps

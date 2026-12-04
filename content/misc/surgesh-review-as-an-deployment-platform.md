@@ -4,7 +4,7 @@ description: >-
   CLI first publishing platform for serving and managing websites directly from
   your terminal, with fast publishing workflows, custom domains, and developer
   focused tools.
-date: '2026-11-29T20:22:37Z'
+date: "2026-11-29T20:22:37Z"
 draft: false
 taxonomies:
   tags:
@@ -17,6 +17,7 @@ taxonomies:
 isCJKLanguage: false
 headless: false
 ---
+
 We have already discussed all the benefits of static site generators and how can static site help us creating a greener planet and more connected one.
 
 introducing [Surge.sh](http://surge.sh) The global CDN for your static sites.
@@ -37,12 +38,10 @@ If making a portfolio site you may love to have `example.com` —-&gt; your site
 
 But transferring an apex domain like
 
-
 | subdomain | type of record | result                                                                   |
 | --------- | -------------- | ------------------------------------------------------------------------ |
 | @         | CNAME          | Delegating the apex domain to a CNAME record is not recommended.         |
 | www       | cname          | You can delegate the www subdomain to a service by using a CNAME record. |
-
 
 If you still prefer this approach, you can use a workaround by redirecting the apex domain (example.com) to [www.example.com](http://www.example.com).
 

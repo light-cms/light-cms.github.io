@@ -13,8 +13,9 @@ taxonomies:
     - webassembly
 draft: false
 slug: getstarted
-date: '2026-11-19T10:59:17.693Z'
+date: "2026-11-19T10:59:17.693Z"
 ---
+
 Running an email newsletter for a static blog usually forces you to manage some SMTP servers a subscriber database or a sass subscription for marketing mails like mail chimp, [Newsy](https://newsy.lightcms.me) Skips that overhead by running your newsletter inside your GitHub repository.
 
 Utterances, Giscus, and Gitalk used GitHub Issues to bring comments to static sites without a backend. Newsy applies the same idea to newsletters: subscribers and post announcements live alongside your code. The trade-off is that readers need a GitHub account to subscribe.
@@ -60,6 +61,7 @@ go build
 
 1. Open `http://localhost:3000` in your browser.
 2. If you need to expose your local server, use a tunnel service such as [Ngrok](https://ngrok.com), [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/), or SSH tunneling via [localhost.run](https://localhost.run/):
+
    ```bash
      ssh -R 80:localhost:3000 localhost.run
    ```
@@ -67,7 +69,7 @@ go build
 
    [![Newsy setup walkthrough](https://markdown-videos-api.jorgenkh.no/youtube/sfjo6ZVgC9w.gif?duration=600)](https://youtu.be/sfjo6ZVgC9w)
 
-     If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
+   If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
 4. Choose a unique App name.
 5. Paste the tunnel URL into the Webhook URL field and submit.
 6. Keep the `.env` File generated in your project root safe. It should look like this:

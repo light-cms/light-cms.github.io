@@ -4,7 +4,7 @@ node_modules/*
 .vscode/
 .parcel-cache/
 node_modules/
-
+content/.obsidian
 # Translated content (downloaded at build time via Crowdin)
 content/**/*.de.md
 content/**/*.es.md
