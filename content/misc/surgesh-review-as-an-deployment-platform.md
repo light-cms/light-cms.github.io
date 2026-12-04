@@ -1,10 +1,10 @@
 ---
-title: surge.sh review as an deployment platform
+title: Surge.sh review as a deployment platform
 description: >-
-  CLI first publishing platform for the web. serve and manage websites directly
-  from your terminal with fast publishing workflows, custom domains, and tools
-  designed for developers.
-date: "2026-11-29T20:22:37Z"
+  CLI first publishing platform for serving and managing websites directly from
+  your terminal, with fast publishing workflows, custom domains, and developer
+  focused tools.
+date: '2026-11-29T20:22:37Z'
 draft: false
 taxonomies:
   tags:
@@ -16,18 +16,16 @@ taxonomies:
     - website
 isCJKLanguage: false
 headless: false
-slug: surgesh-review-as-an-deployment-platform
 ---
-
 We have already discussed all the benefits of static site generators and how can static site help us creating a greener planet and more connected one.
 
 introducing [Surge.sh](http://surge.sh) The global CDN for your static sites.
 
 To be honest surge’s 14 15 CDN all over the world makes your site feel equally fast and smooth to all the users.
 
-![null](https://i.ibb.co/4ZWXSJ8r/image-png.png)
+![surge.sh](https://i.ibb.co/4ZWXSJ8r/image-png.png "surge.sh")
 
-surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise.
+Surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise.
 
 ![pricing](https://i.ibb.co/RpRsbStc/image-png.png)
 
@@ -39,10 +37,12 @@ If making a portfolio site you may love to have `example.com` —-&gt; your site
 
 But transferring an apex domain like
 
+
 | subdomain | type of record | result                                                                   |
 | --------- | -------------- | ------------------------------------------------------------------------ |
 | @         | CNAME          | Delegating the apex domain to a CNAME record is not recommended.         |
 | www       | cname          | You can delegate the www subdomain to a service by using a CNAME record. |
+
 
 If you still prefer this approach, you can use a workaround by redirecting the apex domain (example.com) to [www.example.com](http://www.example.com).
 
@@ -69,9 +69,9 @@ If you still prefer this approach, you can use a workaround by redirecting the a
 
 create a file `CNAME` preferably with the static directory
 
-> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain ie. [www.example.com](http://www.example.com)
+> [~~f4bdb05de2d85f25.surge.sh~~](http://f4bdb05de2d85f25.surge.sh) —&gt; change to your domain i.e. [www.example.com](http://www.example.com)
 
-and change the configuration file of the ssg to reflect something like
+And change the configuration file of the ssg to reflect something like
 
 ```json
 {
@@ -109,7 +109,7 @@ and change the configuration file of the ssg to reflect something like
 }
 ```
 
-Make sure to change the url to your designated ssg’s configuration.
+Ensure that you update the URL to match the configuration of your designated SSG (static site generator).
 
 that’s it
 
