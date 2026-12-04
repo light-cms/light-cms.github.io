@@ -27,7 +27,7 @@ LightCMS is Git-based. Built for static site generators. Content lives as Markdo
 
 Storyblok shines when page structure and layout matter in the editing process.
 
-Marketing teams building landing pages might need to rearrange sections, update feature grids, or change calls to action without touching frontend code. Component-based content models support that workflow.
+Marketing teams building landing pages might need to rearrange sections, update feature grids, or change calls to action without touching frontend code. Component based content models support that workflow.
 
 Visual preview is another win. Editors see how content changes look on the page before publishing.
 
