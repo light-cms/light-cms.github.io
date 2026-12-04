@@ -1,5 +1,5 @@
 ---
-title: 'Newsy: A GitHub Powered Newsletter Platform'
+title: Newsy A GitHub Powered Newsletter Platform
 description: >-
   Newsy is a serverless, GitHub powered newsletter platform where subscribers
   and issues live in your repository, without mailing lists, SMTP, or a
@@ -61,13 +61,13 @@ go build
 1. Open `http://localhost:3000` in your browser.
 2. If you need to expose your local server, use a tunnel service such as [Ngrok](https://ngrok.com), [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/), or SSH tunneling via [localhost.run](https://localhost.run/):
    ```bash
-    ssh -R 80:localhost:3000 localhost.run
+     ssh -R 80:localhost:3000 localhost.run
    ```
 3. Open your tunnel URL (for example, `https://xyz.localhost.run`) in your browser.
 
    [![Newsy setup walkthrough](https://markdown-videos-api.jorgenkh.no/youtube/sfjo6ZVgC9w.gif?duration=600)](https://youtu.be/sfjo6ZVgC9w)
 
-    If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
+     If you run into issues, check the [video guide](/misc/newsy/video/) or switch to another tunnel provider.
 4. Choose a unique App name.
 5. Paste the tunnel URL into the Webhook URL field and submit.
 6. Keep the `.env` File generated in your project root safe. It should look like this:
