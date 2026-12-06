@@ -1,5 +1,5 @@
 ---
-title: "GitCMS: A Git based CMS for AI-Assisted Website Workflows"
+title: "GitCMS: A Git based CMS for AI Assisted Website Workflows"
 description: "An overview of GitCMS, its Git based editing model, and the trade-offs of using it for human and AI-assisted content workflows."
 
 date: 2026-10-14T13:20:00Z

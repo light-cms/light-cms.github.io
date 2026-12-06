@@ -6,14 +6,14 @@
 	--paper-deep: #eee4d4;
 	--ink: #28221c;
 	--ink-muted: #655b50;
-	--clay: #983d25;
+	--clay: var(--focus-color);
 	--clay-strong: #7f2f1c;
 	--clay-soft: #f0d9cc;
 	--rule: #d7cbbb;
 	--control-border: #8a7765;
 	--code-surface: #211c18;
 	--code-ink: #f5e9d7;
-	--focus-color: #983d25;
+	--focus-color: var(--accent-color);
 	--shell-width: 74rem;
 	--reading-width: 47rem;
 	--font-ui:
@@ -1446,7 +1446,7 @@ figcaption {
 	border-radius: 0.2rem;
 	background: rgb(29 25 21 / 0.88);
 	padding: 0.42rem 0.58rem;
-	color: #fffaf2;
+	color: var(--contrast-color);
 	font-family: var(--font-ui);
 	font-size: 0.75rem;
 	font-weight: 700;
@@ -1537,17 +1537,17 @@ figcaption {
 	justify-content: center;
 	border: 1px solid rgb(255 250 242 / 0.55);
 	border-radius: 50%;
-	background: rgb(29 25 21 / 0.9);
+	background: var(--ink);
 	padding: 0;
 	width: 44px;
 	height: 44px;
-	color: #fffaf2;
+	color: var(--contrast-color);
 	font-size: 1.5rem;
 	line-height: 1;
 }
 
 .lightbox-close:hover {
-	background: #1d1915;
+	background: var(--ink);
 }
 
 .lightbox-caption {
@@ -1985,7 +1985,7 @@ figcaption {
 	}
 
 	body {
-		background: #fff;
+		background: var(--pagefind-ui-background);
 		color: #000;
 	}
 

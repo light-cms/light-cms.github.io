@@ -1,7 +1,7 @@
 ---
 title: LightCMS vs Storyblok Writing content vs Building Pages
-description: ''
-date: '2026-10-16T12:10:00Z'
+description: ""
+date: "2026-10-16T12:10:00Z"
 draft: false
 taxonomies:
   tags:
@@ -11,6 +11,7 @@ taxonomies:
     - comparison
     - headless
 ---
+
 ### Storyblok and LightCMS both have visual content editing. They're built around different workflows though.
 
 Storyblok uses blocks. Editors assemble pages from reusable components and preview changes as they work. LightCMS goes document-first. You write and manage content as Markdown files stored in Git.

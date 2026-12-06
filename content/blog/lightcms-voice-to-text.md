@@ -3,7 +3,7 @@ title: Voice to Text Dictation in LightCMS
 description: >-
   How voice dictation can fit into a Markdown blogging workflow, with review
   steps for accuracy, privacy, and editing.
-date: '2026-10-16T09:30:00.000Z'
+date: "2026-10-16T09:30:00.000Z"
 draft: false
 taxonomies:
   tags:
@@ -13,11 +13,12 @@ taxonomies:
     - markdown
 slug: lightcms-voice-to-text
 ---
+
 Voice dictation can speed up drafting by turning spoken notes into editable text inside your CMS. In a Markdown workflow, the transcript should be treated as a first draft: useful for capturing ideas quickly, but still requiring human editing for accuracy, structure, and tone.
 
 ## How Dictation Fits Into a Blogging Workflow
 
-A practical dictation workflow separates capture from editing. Often we think faster than we can write, so dictating lets us record ideas in real time. Blogging is essentially storytelling—sharing your point of view with a friend or family member. Unlike formal emails, a blog post thrives on a conversational tone that feels natural when spoken. By dictating first, you capture your thoughts quickly and organically; later, you edit for clarity, structure, and polish for that we have the built-in copilot. 
+A practical dictation workflow separates capture from editing. Often we think faster than we can write, so dictating lets us record ideas in real time. Blogging is essentially storytelling—sharing your point of view with a friend or family member. Unlike formal emails, a blog post thrives on a conversational tone that feels natural when spoken. By dictating first, you capture your thoughts quickly and organically; later, you edit for clarity, structure, and polish for that we have the built-in copilot.
 
 ## Accuracy and privacy checks
 
