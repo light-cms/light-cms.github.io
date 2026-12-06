@@ -62,6 +62,7 @@ jobs:
           CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
           SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+         
       # - name: Upload artifact
       # uses: actions/upload-pages-artifact@main
       # with:
