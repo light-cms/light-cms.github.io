@@ -45,4 +45,4 @@ A Git based CMS can support headless-style delivery when content is stored as fi
 
 This model works well for blogs, documentation, and marketing sites where content portability and Git history matter. For multi channel applications with complex relationships and real-time delivery, an API-first headless CMS may be a better fit.
 
-For a direct comparison, see [Headless CMS vs. Git based CMS](/blog/headless-vs-Git based-cms/) and [What Is a Git based CMS?](/blog/Git based-cms-explained/).
+For a direct comparison, see [Headless CMS vs. Git based CMS](/blog/headless-vs-git-based-cms/) and [What Is a Git based CMS?](/blog/git-based-cms-explained/).
