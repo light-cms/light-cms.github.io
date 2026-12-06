@@ -2,6 +2,7 @@
 title = "LightCMS Git based content crafting for Static Sites"
 description = "LightCMS is a lightweight, Git based CMS for crafting and managing content for static sites."
 +++
+
 [LightCMS](https://www.lightcms.me) Is a content management system for static site generators. It keeps your content as Markdown in Git, where you can edit it in a browser, review changes, and publish through the CI/CD pipeline you already use.
 
 ## What you can do with LightCMS
