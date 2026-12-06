@@ -2,7 +2,6 @@
 title: About
 description: "Who builds LightCMS, what we write about here, and how you can contribute."
 draft: false
-
 taxonomies:
   tags:
     - about
