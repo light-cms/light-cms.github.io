@@ -1,8 +1,8 @@
 ---
 title: LightCMS vs. Pages CMS Visual Writing vs. Form Based Editing
 description:
-  "Compare LightCMS and Pages CMS for Git based publishing visual Markdown
-  editing versus config driven form fields in your repository."
+  "Compare LightCMS and Pages CMS for Git based publishing: visual Markdown
+  editing versus config driven form fields stored in your repository."
 
 date: "2026-10-15T20:09:55.000Z"
 draft: false

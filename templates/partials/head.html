@@ -9,18 +9,45 @@
 	{%- if page is defined and page.description -%}{%- set meta_description = page.description -%}
 	{%- elif section is defined and section.description -%}{%- set meta_description = section.description -%}
 	{%- elif term is defined -%}
-		{%- set meta_description = term.name ~ ' — ' ~ config.description -%}
+		{%- set_global term_titles = '' -%}
+		{%- for term_page in term.pages -%}
+			{%- if loop.first -%}
+				{%- set_global term_titles = term_page.title -%}
+			{%- else -%}
+				{%- set_global term_titles = term_titles ~ ', ' ~ term_page.title -%}
+			{%- endif -%}
+		{%- endfor -%}
+		{%- set meta_description = 'Articles tagged ' ~ term.name ~ ' on ' ~ site_name ~ ': ' ~ term_titles -%}
 	{%- elif taxonomy is defined -%}
-		{%- set meta_description = site_name ~ ' — ' ~ config.description -%}
+		{%- set meta_description = 'Browse all ' ~ taxonomy.name ~ ' on ' ~ site_name ~ '. ' ~ config.description -%}
 	{%- endif -%}
 	{%- set meta_description = meta_description | striptags | trim -%}
+	{#- Keep descriptions within the ~160 characters search engines display. -#}
+	{%- if meta_description | length > 160 -%}
+		{%- set desc_words = meta_description | truncate(length=160, end='') | split(pat=' ') -%}
+		{%- set_global short_desc = '' -%}
+		{%- for word in desc_words -%}
+			{%- if not loop.last -%}
+				{%- set word_len = word | length -%}
+				{%- set short_len = short_desc | length -%}
+				{%- if loop.first -%}
+					{%- set_global short_desc = word -%}
+				{%- elif short_len + 1 + word_len <= 159 -%}
+					{%- set_global short_desc = short_desc ~ ' ' ~ word -%}
+				{%- endif -%}
+			{%- endif -%}
+		{%- endfor -%}
+		{%- if short_desc == '' -%}{%- set short_desc = meta_description | truncate(length=159, end='') -%}{%- endif -%}
+		{%- set meta_description = short_desc ~ '…' -%}
+	{%- endif -%}
 	{%- set meta_url = config.base_url ~ "/" -%}
 	{%- if current_url is defined and current_url -%}{%- set meta_url = current_url -%}{%- endif %}
 	{%- if page is defined and page.extra?.canonical -%}{%- set meta_url = page.extra.canonical -%}{%- endif %}
 	{%- set og_type = "website" -%}
 	{%- if page is defined and page.date -%}{%- set og_type = "article" -%}{%- endif %}
 	<meta name="description" content="{{ meta_description }}" />
-	{%- if (page is defined and page.extra?.noindex) or (page is not defined and section is not defined and term is not defined and taxonomy is not defined) -%}
+	{%- if (page is defined and page.extra?.noindex) or (term is defined and term.pages | length < 3) or (page is not defined and section is not defined and term is not defined and taxonomy is not defined) -%}
+	{#- Thin tag pages (fewer than 3 articles) add no value to the index. -#}
 	<meta name="robots" content="noindex, follow" />
 	{%- else -%}
 	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -33,6 +60,7 @@
 		{%- include "partials/csp.html" %}
 	{%- endif %}
 	<title>{% include "partials/title.html" %}</title>
+	{#- Post-build Parcel rewrites these URLs; scripts/restore-head-links.ts restores them. -#}
 	<link rel="canonical" href="{{ meta_url | safe }}" />
 
 	{#- hreflang alternates for every available translation of this page/section -#}
@@ -55,7 +83,7 @@
 		{%- if _lcode == "" -%}{%- set _lcode = config.default_language -%}{%- endif -%}
 		<link rel="alternate" hreflang="{{ _lcode }}" href="{{ t.permalink | safe }}" />
 	{%- endfor -%}
-	{%- set _default_href = home_url -%}
+	{%- set _default_href = meta_url -%}
 	{%- for t in _translations -%}
 		{%- if t.lang == "" or t.lang == config.default_language -%}
 			{%- set_global _default_href = t.permalink -%}
@@ -149,8 +177,11 @@
 	<script type="text/javascript" defer src="{{ get_url(path='comments.js') | safe }}"></script>
 	{%- endif %}
 
+	{#- Pagefind UI assets are only needed on the search page. -#}
+	{%- if current_path is defined and current_path is matching(pat='^/([^/]+/)?search/$') %}
 	<link rel="stylesheet" href="{{ get_url(path='pagefind/pagefind-component-ui.css') | safe }}" />
 	<script src="{{ get_url(path='pagefind/pagefind-component-ui.js') }}" type="module"></script>
+	{%- endif %}
 
 	{%- if config.extra.scripts is defined %}
 		{%- for script in config.extra.scripts %}

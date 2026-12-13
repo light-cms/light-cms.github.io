@@ -1,6 +1,6 @@
 ---
 title: Newsy Roadmap
-description: What Newsy the GitHub based newsletter platform.
+description: The Newsy roadmap for the GitHub based newsletter platform, plus how to try the hosted instance or deploy your own.
 draft: false
 taxonomies:
   tags:

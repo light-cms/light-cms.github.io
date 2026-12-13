@@ -1,6 +1,6 @@
 ---
 title: "What Is Markdown?"
-description: "Markdown is a markup format that uses simple symbols for formatting text."
+description: "Markdown is a plain-text markup format that uses simple symbols to structure documents. Learn the syntax and why static sites use it."
 date: "2026-10-14T15:00:00.000Z"
 draft: false
 

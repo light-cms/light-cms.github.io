@@ -1,6 +1,6 @@
 ---
 title: LightCMS vs Storyblok Writing content vs Building Pages
-description: ""
+description: "Compare LightCMS and Storyblok: document-first Markdown editing stored in Git versus a visual, block-based headless CMS for composing pages."
 date: "2026-10-16T12:10:00Z"
 draft: false
 taxonomies:

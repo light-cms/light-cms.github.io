@@ -3,19 +3,30 @@
 {%- set tagline = config.description -%}
 {%- set separator = config.extra.title_separator | default(value='|') -%}
 {%- set home_url = get_url(path='/', lang=lang) ~ '/' -%}
+{%- set max_title_length = config.extra.max_title_length | default(value=65) -%}
 
 {%- if current_url is defined and current_url == home_url -%}
 	{{- brand ~ ' — ' ~ tagline -}}
-{%- elif title is defined and title -%}
-	{{- title ~ ' ' ~ separator ~ ' ' ~ brand -}}
-{%- elif page is defined and page.title -%}
-	{{- page.title ~ ' ' ~ separator ~ ' ' ~ brand -}}
-{%- elif section is defined and section.title -%}
-	{{- section.title ~ ' ' ~ separator ~ ' ' ~ brand -}}
-{%- elif term is defined and term.name -%}
-	{{- term.name | capitalize ~ ' ' ~ separator ~ ' ' ~ brand -}}
-{%- elif taxonomy is defined and taxonomy.name -%}
-	{{- taxonomy.name | capitalize ~ ' ' ~ separator ~ ' ' ~ brand -}}
 {%- else -%}
-	{{- 'Page not found ' ~ separator ~ ' ' ~ brand -}}
+	{%- if title is defined and title -%}
+		{%- set base_title = title -%}
+	{%- elif page is defined and page.title -%}
+		{%- set base_title = page.title -%}
+	{%- elif section is defined and section.title -%}
+		{%- set base_title = section.title -%}
+	{%- elif term is defined and term.name -%}
+		{%- set base_title = term.name -%}
+	{%- elif taxonomy is defined and taxonomy.name -%}
+		{%- set base_title = taxonomy.name | capitalize -%}
+	{%- else -%}
+		{%- set base_title = 'Page not found' -%}
+	{%- endif -%}
+	{%- set base_title = base_title | trim -%}
+	{%- set full_title = base_title ~ ' ' ~ separator ~ ' ' ~ brand -%}
+	{#- Drop the brand suffix when it would push the title past the length search results show. -#}
+	{%- if full_title | length <= max_title_length -%}
+		{{- full_title -}}
+	{%- else -%}
+		{{- base_title -}}
+	{%- endif -%}
 {%- endif -%}

@@ -1,6 +1,6 @@
 ---
 title: About
-description: "Who builds LightCMS, what we write about here, and how you can contribute."
+description: "Who builds LightCMS, what we write about in the LightCMS Journal, and how to contribute, report issues, or send a pull request."
 draft: false
 taxonomies:
   tags:

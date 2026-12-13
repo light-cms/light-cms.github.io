@@ -1,6 +1,6 @@
 ---
 title: "Lume: A Static Site Generator for Deno"
-description: "An overview of Lume, a static site generator built for Deno."
+description: "An overview of Lume, a static site generator for Deno: content formats, templating options, plugins, and when it fits your project."
 
 date: 2026-10-14T15:40:00Z
 draft: false
