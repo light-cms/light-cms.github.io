@@ -12,13 +12,13 @@ taxonomies:
     - ssg
 ---
 
-Astro and Hugo both generate static websites, but they optimize for different workflows. Hugo is a single Go binary built for fast builds and simple deployment. Astro is a Node.js-based framework that uses component syntax, TypeScript, and an islands architecture for interactive UI.
+Astro and Hugo both generate static websites, but they optimize for different workflows. Hugo is a single Go binary built for fast builds and simple deployment. Astro is a Node.js based framework that uses component syntax, TypeScript, and an islands architecture for interactive UI.
 
 ## Build speed and tooling
 
 Hugo compiles sites quickly because it ships as a compiled Go binary with no Node.js dependency. That makes Hugo attractive for large content sites, documentation archives, and teams that want a minimal toolchain.
 
-Astro builds through the JavaScript ecosystem, typically using Vite and Node.js packages. For small and medium sites, build time is usually acceptable in CI. For very large sites, build duration and dependency management become part of the trade-off.
+Astro builds through the JavaScript ecosystem, typically using Vite and Node.js packages. For small and medium sites, build time is usually acceptable in CI. For very large sites, build duration and dependency management become part of the trade off.
 
 | Area               | Hugo                                             | Astro                                                               |
 | :----------------- | :----------------------------------------------- | :------------------------------------------------------------------ |
@@ -46,7 +46,7 @@ const posts = await getCollection('blog', ({ data }) => !data.draft);
 ))}
 ```
 
-The trade-off is ecosystem complexity: Astro gives you familiar frontend patterns, while Hugo gives you fewer moving parts.
+The trade off is ecosystem complexity: Astro gives you familiar frontend patterns, while Hugo gives you fewer moving parts.
 
 ## Content validation and editorial safety
 
@@ -70,7 +70,7 @@ Hugo is more permissive by default. That flexibility can speed up early authorin
 
 ## Interactivity model
 
-Hugo sites usually add client-side behavior with plain JavaScript, Hugo Pipes, or external scripts. This works well for simple interactions, but it does not provide a component hydration model.
+Hugo sites usually add client side behavior with plain JavaScript, Hugo Pipes, or external scripts. This works well for simple interactions, but it does not provide a component hydration model.
 
 Astro supports islands architecture, where interactive components load only where needed.
 
@@ -94,6 +94,6 @@ This shared content model reduces migration risk. Templates and components chang
 
 Choose Hugo when build speed, low operational overhead, and a simple binary toolchain matter most. It is a strong fit for large documentation sites, archives, and teams that do not need a JavaScript component model.
 
-Choose Astro when you want component-based templates, TypeScript support, schema-validated content, or selective interactivity. It is a strong fit for marketing sites, product docs with interactive UI, and teams already comfortable with frontend tooling.
+Choose Astro when you want component based templates, TypeScript support, schema validated content, or selective interactivity. It is a strong fit for marketing sites, product docs with interactive UI, and teams already comfortable with frontend tooling.
 
 The practical next step is to prototype the same small content section in both tools: measure build time, test your content model, and evaluate how much template complexity your team wants to maintain.

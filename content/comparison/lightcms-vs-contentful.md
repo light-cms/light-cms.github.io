@@ -30,6 +30,6 @@ LightCMS and Contentful target different use cases. LightCMS is designed for Git
 
 Contentful makes sense when the same content has to travel across multiple channels and you need enterprise governance, workflows, or a managed platform with APIs and SLAs.
 
-LightCMS makes more sense when your main output is a static site and you want content living in Git. You get a simpler publishing setup, but you don’t get the same enterprise content-operations layer.
+LightCMS makes more sense when your main output is a static site and you want content living in Git. You get a simpler publishing setup, but you don’t get the same enterprise content operations layer.
 
-It comes down to scale and shape. If you’re running content across teams, products, and channels, Contentful can justify its cost and vendor lock-in. If you’re publishing a site, repository-owned Markdown is usually calmer and cheaper to operate. See [LightCMS vs Sanity](/comparison/lightcms-vs-sanity) or [Headless CMS Explained](/blog/headless-cms-explained/).
+It comes down to scale and shape. If you’re running content across teams, products, and channels, Contentful can justify its cost and vendor lock in. If you’re publishing a site, repository owned Markdown is usually calmer and cheaper to operate. See [LightCMS vs Sanity](/comparison/lightcms-vs-sanity) or [Headless CMS Explained](/blog/headless-cms-explained/).

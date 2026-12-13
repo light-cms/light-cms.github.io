@@ -1,6 +1,6 @@
 ---
 title: "LightCMS vs. Payload CMS: Git vs. Database-First CMS"
-description: "Compare LightCMS and Payload CMS by architecture, editing workflow, runtime requirements, and trade-offs between static Git content and a headless CMS."
+description: "Compare LightCMS and Payload CMS by architecture, editing workflow, runtime requirements, and trade offs between static Git content and a headless CMS."
 
 date: "2026-10-15T20:10:16Z"
 draft: false

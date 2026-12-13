@@ -18,7 +18,7 @@ Voice dictation can speed up drafting by turning spoken notes into editable text
 
 ## How Dictation Fits Into a Blogging Workflow
 
-A practical dictation workflow separates capture from editing. Often we think faster than we can write, so dictating lets us record ideas in real time. Blogging is essentially storytelling—sharing your point of view with a friend or family member. Unlike formal emails, a blog post thrives on a conversational tone that feels natural when spoken. By dictating first, you capture your thoughts quickly and organically; later, you edit for clarity, structure, and polish for that we have the built-in copilot.
+A practical dictation workflow separates capture from editing. Often we think faster than we can write, so dictating lets us record ideas in real time. Blogging is essentially storytelling—sharing your point of view with a friend or family member. Unlike formal emails, a blog post thrives on a conversational tone that feels natural when spoken. By dictating first, you capture your thoughts quickly and organically; later, you edit for clarity, structure, and polish for that we have the built in copilot.
 
 ## Accuracy and privacy checks
 
@@ -28,6 +28,6 @@ Before using dictation in a team workflow, confirm where audio is sent, how long
 
 ## When voice drafting is useful
 
-Dictation is most useful for first drafts, meeting notes, outlines, and rough explanations. It is less useful for precise code, tables, or heavily formatted content, where typing directly is usually faster. The trade-off is speed at capture time versus cleanup time during editing.
+Dictation is most useful for first drafts, meeting notes, outlines, and rough explanations. It is less useful for precise code, tables, or heavily formatted content, where typing directly is usually faster. The trade off is speed at capture time versus cleanup time during editing.
 
 For related editor workflows, see [LightCMS Editor Tour](/blog/lightcms-editor-tour/) and [AI-Assisted Blogging](/blog/ai-assisted-blogging/).

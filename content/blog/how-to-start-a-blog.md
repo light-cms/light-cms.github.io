@@ -18,7 +18,7 @@ You can start a blog by writing posts in Markdown, generating a static site, and
 
 Pick a generator that matches your preferred tooling and content size.
 
-| Generator | Good fit                                       | Trade-off                               |
+| Generator | Good fit                                       | trade off                               |
 | :-------- | :--------------------------------------------- | :-------------------------------------- |
 | Astro     | Component-based sites, modern frontend tooling | Node.js ecosystem and build tooling     |
 | Hugo      | Large content sites, fast builds               | Go template syntax has a learning curve |
@@ -62,6 +62,6 @@ If writing in a code editor slows you down, use a Git based CMS. It can provide 
 
 ## Step 5: Plan for maintenance
 
-A static blog has fewer runtime components than a database CMS, but it still needs maintenance: dependency updates, broken-link checks, content reviews, and deployment monitoring. The trade-off is favorable for most blogs because the published site has no application database or server-side rendering runtime to maintain.
+A static blog has fewer runtime components than a database CMS, but it still needs maintenance: dependency updates, broken link checks, content reviews, and deployment monitoring. The trade off is favorable for most blogs because the published site has no application database or server side rendering runtime to maintain.
 
 For a detailed workflow, see [Configuring Your Repository and CI/CD for LightCMS](/blog/configuring-your-repository-cicd/) and [Static Sites vs. Dynamic Sites](/blog/static-vs-dynamic/).

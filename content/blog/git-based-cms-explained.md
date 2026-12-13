@@ -65,7 +65,7 @@ Git gives content workflows features that database CMSs often implement separate
 - Review workflows: Branches and pull requests can support editorial review before publishing.
 - Portability: Markdown files can move between static site generators and hosting providers with fewer migration steps than proprietary database exports.
 
-## Trade-offs and limits
+## trade offs and limits
 
 Git based CMSs are a strong fit for blogs, documentation, and marketing sites. They are not a fit for every product.
 
@@ -81,6 +81,6 @@ My judgment is that Git based content management is the better default for edito
 1. Editor quality: Check whether writers can edit comfortably without touching raw Git commands.
 2. Front matter handling: Confirm the CMS preserves your existing fields and formats.
 3. Publishing model: Decide whether you need direct commits, pull requests, or draft branches.
-4. Lock-in risk: Make sure your content remains usable as plain files if you stop using the CMS.
+4. lock in risk: Make sure your content remains usable as plain files if you stop using the CMS.
 
 For product comparisons, see [Top Git based CMS Platforms](/comparison/top-git-cms) and [Git based vs. Traditional Headless CMS](/blog/headless-vs-Git based-cms/).

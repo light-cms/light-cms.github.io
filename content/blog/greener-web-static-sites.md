@@ -18,7 +18,7 @@ taxonomies:
 slug: greener-web-static-sites
 ---
 
-Static sites can reduce the energy required to serve web pages by moving work from every request to build time and by serving cached files from a CDN. They are not automatically low-carbon, but for content-heavy sites they often avoid unnecessary server-side computation.
+Static sites can reduce the energy required to serve web pages by moving work from every request to build time and by serving cached files from a CDN. They are not automatically low-carbon, but for content heavy sites they often avoid unnecessary server side computation.
 
 ## Why static delivery can use less energy
 
@@ -28,12 +28,12 @@ Static sites generate HTML during a build and serve the resulting files repeated
 
 | **Factor**               | **Dynamic request path**                       | **Static cached path**                                  |
 | :----------------------- | :--------------------------------------------- | :------------------------------------------------------ |
-| Per-request work         | Application logic and database queries may run | A file can be served from cache                         |
-| Always-on infrastructure | An app server and database are often required  | Builds run on demand; hosting can be file- or CDN-based |
+| Per request work         | Application logic and database queries may run | A file can be served from cache                         |
+| Always on infrastructure | An app server and database are often required  | Builds run on demand; hosting can be file or CDN based |
 | Caching                  | Possible, but often more complex               | A natural fit for immutable or static assets            |
 | Payload control          | Depends on the app and client bundle           | Depends on build output and asset choices               |
 
-The actual impact depends on traffic, cache hit rate, hosting energy sources, page weight, and client-side JavaScript.
+The actual impact depends on traffic, cache hit rate, hosting energy sources, page weight, and client side JavaScript.
 
 ## How to measure website carbon impact
 
@@ -56,6 +56,6 @@ A practical baseline is to measure your top landing pages, record transfer size 
 
 ## Trade offs to keep in mind
 
-Static architecture is not a complete sustainability strategy. A static site with large images, autoplay video, heavy third-party scripts, or poor caching can have a larger footprint than a carefully optimized dynamic site. The useful question is not "static or dynamic?" but "how much work and data does each page view require?"
+Static architecture is not a complete sustainability strategy. A static site with large images, autoplay video, heavy third party scripts, or poor caching can have a larger footprint than a carefully optimized dynamic site. The useful question is not "static or dynamic?" but "how much work and data does each page view require?"
 
 For related architecture guidance, see [Static Sites vs. Dynamic Sites](/blog/static-vs-dynamic/) and [Why LightCMS](/blog/why-this/).

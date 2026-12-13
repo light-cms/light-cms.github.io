@@ -17,7 +17,7 @@ taxonomies:
 
 ## What Lume provides
 
-| Area            | What to expect                                          | Trade-off                                    |
+| Area            | What to expect                                          | trade off                                    |
 | :-------------- | :------------------------------------------------------ | :------------------------------------------- |
 | Runtime         | Runs on Deno                                            | Smaller ecosystem than Node-based generators |
 | Content formats | Markdown, data files, templates; plugins extend formats | Plugin/configuration choices add complexity  |
@@ -30,6 +30,6 @@ Lume is a reasonable choice if your team already uses Deno and wants a static si
 
 ## Lume and content editing
 
-Lume handles site generation, not content editing. If writers need a browser-based interface, pair Lume with a Git based CMS that commits Markdown or compatible content files to the repository.
+Lume handles site generation, not content editing. If writers need a browser based interface, pair Lume with a Git based CMS that commits Markdown or compatible content files to the repository.
 
 For broader SSG comparisons, see [Best Static Site Generators in 2026](/blog/best-static-site-generators/) and [Eleventy vs. Astro](/blog/eleventy-vs-astro/).

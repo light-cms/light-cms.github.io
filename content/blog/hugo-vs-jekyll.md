@@ -21,7 +21,7 @@ Hugo and Jekyll are both mature static site generators that build websites from 
 | Runtime            | Go binary                                       | Ruby and gems                  |
 | Build speed        | Usually very fast, especially on larger sites   | Often slower on larger sites   |
 | Templating         | Go templates                                    | Liquid templates               |
-| Plugins/extensions | Built-in features and external tooling patterns | Ruby gem plugin ecosystem      |
+| Plugins/extensions | built in features and external tooling patterns | Ruby gem plugin ecosystem      |
 | GitHub Pages fit   | Common through GitHub Actions                   | Historically strong native fit |
 
 ## Build speed and tooling
@@ -40,6 +40,6 @@ A Git based CMS can work with either generator when it commits Markdown files in
 
 Choose Hugo for new projects that prioritize build speed, simple deployment, and long-term scalability. Choose Jekyll when you already have a working Jekyll site, depend on its theme/plugin ecosystem, or need to maintain an existing GitHub Pages workflow.
 
-The trade-off is momentum versus continuity: Hugo is often a better default for new static sites, but migrating a stable Jekyll site has real cost. If your current Jekyll site builds reliably and meets your needs, migration is optional, not mandatory.
+The trade off is momentum versus continuity: Hugo is often a better default for new static sites, but migrating a stable Jekyll site has real cost. If your current Jekyll site builds reliably and meets your needs, migration is optional, not mandatory.
 
 For related reading, see [Best Static Site Generators in 2026](/blog/best-static-site-generators/) and [Astro vs Hugo](/blog/astro-vs-hugo-which-static-site-generator-should-you-use-in-2026/).

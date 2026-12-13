@@ -23,7 +23,7 @@ Email newsletter platforms can be useful, but they add operational work for smal
 3. Deliverability operations: You monitor bounces, spam complaints, sender reputation, and authentication records such as SPF, DKIM, and DMARC.
 4. Tracking and privacy decisions: Many platforms include open tracking, click tracking, and unsubscribe management features that you need to configure and disclose.
 
-For a developer focused blog, those features can be more than the workflow needs. The trade-off is that you give up marketing automation, segmentation, and analytics.
+For a developer focused blog, those features can be more than the workflow needs. The trade off is that you give up marketing automation, segmentation, and analytics.
 
 ## How Newsy uses GitHub notifications
 
@@ -52,7 +52,7 @@ GitHub notifies users subscribed to that issue
 3. Reader subscription: Readers subscribe by watching or subscribing to that GitHub issue.
 4. Notification delivery: GitHub sends notifications based on each subscriber's GitHub notification settings.
 
-## Trade-offs to consider
+## trade offs to consider
 
 This approach fits technical audiences better than general audiences.
 

@@ -1,6 +1,6 @@
 ---
 title: "Static vs. Dynamic Sites: Which Fits Your Project?"
-description: "Compare static and dynamic website architectures by request flow, security surface, operational cost, performance, and content workflow trade-offs."
+description: "Compare static and dynamic website architectures by request flow, security surface, operational cost, performance, and content workflow trade offs."
 
 date: 2026-10-14T12:00:00Z
 draft: false
@@ -19,12 +19,12 @@ Static sites serve prebuilt files from a CDN; dynamic sites generate responses a
 | :-------------- | :------------------------------------- | :--------------------------------------------------------------- |
 | Build time      | Templates and code deployed to runtime | Generator builds HTML/CSS/JS files                               |
 | Request time    | App may query database and render HTML | CDN serves prebuilt file                                         |
-| Personalization | Native server-side option              | Usually handled with client-side JS or edge/serverless functions |
+| Personalization | Native server side option              | Usually handled with client-side JS or edge/serverless functions |
 | Failure surface | App runtime, database, cache, plugins  | Build pipeline, CDN, client-side integrations                    |
 
 A dynamic page request can involve routing, database queries, template rendering, and cache logic. A static page request usually returns an existing file from edge storage. The difference affects latency, cost, and operational complexity.
 
-## Trade-offs to evaluate
+## trade offs to evaluate
 
 ### Security
 
@@ -44,8 +44,8 @@ Choose a static site when:
 
 - Content is mostly the same for every visitor.
 - You want portable Markdown files in Git.
-- You can accept build-time publishing instead of instant runtime updates.
-- You want low operational overhead for a content-focused site.
+- You can accept build time publishing instead of instant runtime updates.
+- You want low operational overhead for a content focused site.
 
 Choose a dynamic site when:
 
@@ -54,4 +54,4 @@ Choose a dynamic site when:
 - You need complex relational queries at request time.
 - Application behavior is the product, not just the publishing layer.
 
-A hybrid approach is common: static pages for content, plus serverless functions or APIs for forms, search, comments, or authenticated features. For implementation details, see [What Is a Git based CMS?](/blog/Git based-cms-explained/) and [Static Sites and Carbon Emissions](/blog/greener-web-static-sites/).
+A hybrid approach is common: static pages for content, plus serverless functions or APIs for forms, search, comments, or authenticated features. For implementation details, see [What Is a Git based CMS?](/blog/git-based-cms-explained/) and [Static Sites and Carbon Emissions](/blog/greener-web-static-sites/).

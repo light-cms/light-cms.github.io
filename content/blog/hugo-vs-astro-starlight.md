@@ -1,6 +1,6 @@
 ---
 title: "Hugo vs Astro Starlight for Documentation Sites"
-description: "Compare Hugo and Astro Starlight for documentation sites by setup, search, content validation, customization, and build trade-offs."
+description: "Compare Hugo and Astro Starlight for documentation sites by setup, search, content validation, customization, and build trade offs."
 
 date: 2026-10-14T14:30:00Z
 draft: false
@@ -19,7 +19,7 @@ Hugo and Astro Starlight can both build fast, static documentation sites from Ma
 | Feature               | Hugo + docs theme                           | Astro Starlight                             |
 | :-------------------- | :------------------------------------------ | :------------------------------------------ |
 | Primary model         | General-purpose SSG with docs themes        | Documentation-focused Astro template        |
-| Sidebar/navigation    | Theme- or template-dependent                | Built-in patterns                           |
+| Sidebar/navigation    | Theme- or template-dependent                | built in patterns                           |
 | Search                | Usually added via theme or external tool    | Pagefind integration commonly included      |
 | MDX/component support | Shortcodes/custom templates; MDX not native | MDX and component islands supported         |
 | Content validation    | Custom validation                           | Astro Content Collections/schema validation |
@@ -29,13 +29,13 @@ Hugo and Astro Starlight can both build fast, static documentation sites from Ma
 
 Hugo is a strong choice when build speed, a single-binary toolchain, or an existing Hugo setup matters. Large documentation sets can benefit from fast builds, and teams already familiar with Go templates can customize layouts without adding a JavaScript framework.
 
-The trade-off is that many docs features depend on theme quality or custom implementation. Search, versioning patterns, and navigation behavior can vary across themes.
+The trade off is that many docs features depend on theme quality or custom implementation. Search, versioning patterns, and navigation behavior can vary across themes.
 
 ## Where Starlight fits documentation projects
 
 Starlight is a strong choice when you want documentation conventions available early: sidebar structure, search, i18n scaffolding, and accessible components. Its Astro foundation also makes it easier to embed interactive components in MDX pages.
 
-The trade-off is toolchain complexity. You take on Node.js dependencies and the Astro ecosystem, which may be more than a simple docs site needs.
+The trade off is toolchain complexity. You take on Node.js dependencies and the Astro ecosystem, which may be more than a simple docs site needs.
 
 ## Choosing between Hugo and Starlight
 

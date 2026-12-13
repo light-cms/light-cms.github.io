@@ -31,7 +31,7 @@ A simple example: if you dictate 600 words of rough notes, an AI transcript and 
 
 Language models can produce plausible text without checking whether it is true. That makes them risky for factual claims, code behavior, pricing, legal statements, and product capabilities.
 
-Voice also depends on lived experience. A model can imitate tone, but it cannot supply the real trade-off, bug, customer conversation, or decision that makes a post worth reading. My judgment is that the author's direct experience is the main reason a technical blog post earns trust.
+Voice also depends on lived experience. A model can imitate tone, but it cannot supply the real trade off, bug, customer conversation, or decision that makes a post worth reading. My judgment is that the author's direct experience is the main reason a technical blog post earns trust.
 
 The counterargument is speed: AI can generate a complete draft in minutes. That speed is real, but speed only helps when the draft is accurate and specific. A fast, generic post can cost more editorial time than it saves.
 
@@ -46,4 +46,4 @@ The counterargument is speed: AI can generate a complete draft in minutes. That 
 
 If you use AI inside a CMS, keep the human approval step explicit. [LightCMS](/blog/what-is-lightcms/) describes AI assistance in editor; confirm the current feature set and provider model before making specific product claims.
 
-For related workflows, see [Voice-to-Text Dictation](/blog/lightcms-voice-to-text/) and [The LightCMS Copilot](/blog/lightcms-ai-copilot/).
+For related workflows, see [Voice to Text Dictation](/blog/lightcms-voice-to-text/) and [The LightCMS Copilot](/blog/lightcms-ai-copilot/).

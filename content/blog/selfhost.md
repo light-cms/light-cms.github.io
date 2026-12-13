@@ -1,6 +1,6 @@
 ---
-title: Self-Hosting LightCMS
-description: "Self-host LightCMS with SvelteKit, PostgreSQL, and a GitHub App: setup steps, environment variables, database migrations, and deployment."
+title: Self Hosting LightCMS
+description: "Self host LightCMS with SvelteKit, PostgreSQL, and a GitHub App: setup steps, environment variables, database migrations, and deployment."
 section: Get Started
 badge: Deploy
 date: 2026-09-18T01:45:00.000Z
@@ -27,9 +27,9 @@ Verify each command and environment variable against the current [LightCMS repos
 | :-------------------- | :----------------------------------------------------------------- | :--------------------- |
 | PostgreSQL            | Stores application data such as users, sessions, and installations | Yes                    |
 | GitHub App            | Handles GitHub authentication and repository access                | Yes                    |
-| SMTP provider         | Sends magic-link sign-in emails                                    | Depends on auth setup  |
-| OpenAI-compatible API | Powers AI copilot features                                         | No                     |
-| Speech-to-text API    | Powers voice dictation                                             | No                     |
+| SMTP provider         | Sends magic link sign in emails                                    | Depends on auth setup  |
+| OpenAI compatible API | Powers AI copilot features                                         | No                     |
+| Speech to text API    | Powers voice dictation                                             | No                     |
 | Image/CDN storage     | Stores uploaded media                                              | Depends on media setup |
 
 ## 1. Prerequisites
@@ -95,9 +95,9 @@ CDN_KEY="<cdn-api-key>"
 
 `CDN_KEY` is sent as the `key` query parameter unless `CDN_URL` already contains one. If the upload fails or the variables are unset, LightCMS falls back to embedding the image in the document as a base64 `data:` URL. This works for quick testing, but it bloats your Markdown files, so configure a CDN for real use.
 
-### Optional: Voice-to-text, AI, and analytics
+### Optional: Voice to text, AI, and analytics
 
-You can enable voice dictation using [Wit.ai](https://wit.ai/) or any OpenAI-compatible transcription API (such as [Groq](https://groq.com/), [AssemblyAI](https://assemblyai.com/), [ElevenLabs](https://elevenlabs.io/), [Deepgram](https://deepgram.com/), or [Sarvam](https://sarvam.ai/)).
+You can enable voice dictation using [Wit.ai](https://wit.ai/) or any OpenAI compatible transcription API (such as [Groq](https://groq.com/), [AssemblyAI](https://assemblyai.com/), [ElevenLabs](https://elevenlabs.io/), [Deepgram](https://deepgram.com/), or [Sarvam](https://sarvam.ai/)).
 
 ```bash
 # Wit.ai

@@ -22,9 +22,9 @@ The architecture is not the same as "no JavaScript" or "no dynamic behavior." It
 
 ## Why teams use Jamstack
 
-Jamstack sites can be fast, cacheable, and operationally simple for content-heavy projects. They also fit well with Git based workflows: content changes trigger builds, and deployments produce immutable assets.
+Jamstack sites can be fast, cacheable, and operationally simple for content heavy projects. They also fit well with Git based workflows: content changes trigger builds, and deployments produce immutable assets.
 
-The trade-off is complexity at the edges. Authentication, previews, personalization, and real-time data often require third-party services, serverless functions, or hybrid rendering.
+The trade off is complexity at the edges. Authentication, previews, personalization, and real-time data often require third-party services, serverless functions, or hybrid rendering.
 
 ## Jamstack in modern practice
 

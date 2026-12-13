@@ -1,6 +1,6 @@
 ---
 title: "Astro vs Next.js: Which Framework Fits Your Project?"
-description: "Compare Astro and Next.js for content sites and web applications, including rendering, performance trade-offs, content workflows, and ecosystem fit."
+description: "Compare Astro and Next.js for content sites and web applications, including rendering, performance trade offs, content workflows, and ecosystem fit."
 
 date: 2026-10-14T14:50:00Z
 draft: false
@@ -16,7 +16,7 @@ Astro and Next.js can both build fast websites, but they are optimized for diffe
 
 ## Rendering model differences
 
-Astro renders pages to static HTML by default and adds client-side JavaScript only for interactive components through islands.
+Astro renders pages to static HTML by default and adds client side JavaScript only for interactive components through islands.
 
 ```astro
 ---
@@ -40,11 +40,11 @@ Next.js uses React and supports static rendering, server rendering, and hybrid p
 | Content workflow  | Content Collections and Markdown support    | Markdown/MDX possible, often with additional setup   |
 | Deployment model  | Static or SSR adapters                      | Static export or server/edge runtimes                |
 
-## Performance trade-offs
+## Performance trade offs
 
-For content pages, Astro's default model makes it easier to avoid unnecessary client-side JavaScript. That can help with Core Web Vitals when pages are mostly text, images, and limited interactivity.
+For content pages, Astro's default model makes it easier to avoid unnecessary client side JavaScript. That can help with Core Web Vitals when pages are mostly text, images, and limited interactivity.
 
-Next.js can also perform well, but content-heavy sites need careful decisions about client components, bundle size, image loading, and caching. The trade-off is that you get a richer application framework when you actually need application behavior.
+Next.js can also perform well, but content heavy sites need careful decisions about client components, bundle size, image loading, and caching. The trade off is that you get a richer application framework when you actually need application behavior.
 
 ## Content authoring workflow
 

@@ -29,11 +29,11 @@ A traditional CMS often combines content storage, editing, templates, and page r
 | API headless CMS | Database        | REST/GraphQL API          | Multi-channel content, apps, complex models |
 | Git based CMS    | Files in Git    | Build output/static files | Static sites, docs, editorial workflows     |
 
-## Benefits and trade-offs
+## Benefits and trade offs
 
 Headless CMS platforms are useful when the same content needs to reach multiple frontends or when frontend teams want full control over rendering. They can also introduce operational complexity: you manage a content service, API schema, frontend integration, and deployment pipeline.
 
-Common trade-offs include:
+Common trade offs include:
 
 - Flexibility vs. complexity: You gain frontend freedom, but you build more of the delivery stack.
 - Structured content vs. writing flow: Structured models are powerful, but they can feel rigid for long form writing.
@@ -41,8 +41,8 @@ Common trade-offs include:
 
 ## Where Git based CMS tools fit
 
-A Git based CMS can support headless-style delivery when content is stored as files and consumed by a static site generator or build process. The key difference is storage: content lives in a Git repository instead of a managed database API.
+A Git based CMS can support headless style delivery when content is stored as files and consumed by a static site generator or build process. The key difference is storage: content lives in a Git repository instead of a managed database API.
 
-This model works well for blogs, documentation, and marketing sites where content portability and Git history matter. For multi channel applications with complex relationships and real-time delivery, an API-first headless CMS may be a better fit.
+This model works well for blogs, documentation, and marketing sites where content portability and Git history matter. For multi channel applications with complex relationships and real time delivery, an API first headless CMS may be a better fit.
 
 For a direct comparison, see [Headless CMS vs. Git based CMS](/blog/headless-vs-git-based-cms/) and [What Is a Git based CMS?](/blog/git-based-cms-explained/).

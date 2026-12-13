@@ -22,7 +22,7 @@ Zine is a static site generator written in Zig. It focuses on fast builds and us
 
 ## What makes Zine different
 
-| Area                   | Zine approach                                                | Trade-off                                        |
+| Area                   | Zine approach                                                | trade off                                        |
 | :--------------------- | :----------------------------------------------------------- | :----------------------------------------------- |
 | Runtime/implementation | Written in Zig                                               | Smaller ecosystem than established SSGs          |
 | Templating/content     | Uses Zine-specific formats such as SuperHTML/SuperMD/Scripty | Learning curve and limited portability           |

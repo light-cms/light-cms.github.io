@@ -36,14 +36,14 @@ With a Git based CMS, content lives as files in your repository. You can move to
 
 With a traditional CMS, portability depends on export tools, database schema, plugins, and shortcodes. Migration is possible, but it often requires cleanup.
 
-## Cost and maintenance trade-offs
+## Cost and maintenance trade offs
 
 Traditional CMS setups can include hosting, database management, plugin licenses, backups, and security maintenance. Git based static sites can reduce runtime infrastructure, but they still require CI/CD, build minutes, repository management, and editorial tooling.
 
 ## Choosing between a Git based CMS and a traditional CMS
 
-A traditional or database-backed CMS is usually the right call when you need things like user accounts, personalized dashboards, frequent runtime writes, field-level permissions, or app behavior that’s tightly tied to content.
+A traditional or database based CMS is usually the right call when you need things like user accounts, personalized dashboards, frequent runtime writes, field level permissions, or app behavior that’s tightly tied to content.
 
 A Git based CMS makes more sense when the site is mostly content and you care about portability, reviewable changes, static delivery, and simple hosting.
 
-If you want to go deeper, see [What Is a Git based CMS?](/blog/Git based-cms-explained/) and [Git based vs. Traditional Headless CMS](/blog/headless-vs-Git based-cms/).
+If you want to go deeper, see [What Is a Git based CMS?](/blog/git-based-cms-explained/) and [Git based vs. Traditional Headless CMS](/blog/headless-vs-git-based-cms/).

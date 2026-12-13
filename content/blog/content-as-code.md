@@ -20,7 +20,7 @@ _Content as code_ is the practice of treating written material with the same dis
 
 The practice is often called "docs as code," a term that comes from technical documentation teams.
 
-The payoff worth arguing for is narrower than the label suggests: content as code makes changes reviewable and mistakes reversible. Portability and backup follow from the same architecture, and the approach stops paying off once content needs relational queries or real-time updates.
+The payoff worth arguing for is narrower than the label suggests: content as code makes changes reviewable and mistakes reversible. Portability and backup follow from the same architecture, and the approach stops paying off once content needs relational queries or real time updates.
 
 Disclosure: the LightCMS maintainers publish this journal, and LightCMS is the editor linked below.
 
@@ -30,7 +30,7 @@ The core premise is straightforward: content that lives in a database backed das
 
 To practice content as code effectively, a publication commits to three foundational principles:
 
-1. Plain-Text as the Canonical Format: Content is stored in standard Markdown (`.md` or `.mdx`) with YAML frontmatter. There are no proprietary database schemas, binary document blobs, or platform-specific data formats. Any text editor on any computer can open and edit every word you have ever written.
+1. Plain-Text as the Canonical Format: Content is stored in standard Markdown (`.md` or `.mdx`) with YAML frontmatter. There are no proprietary database schemas, binary document blobs, or platform specific data formats. Any text editor on any computer can open and edit every word you have ever written.
 2. Git as the Single Source of Truth: The Git repository replaces the shared drive and the wiki as the place edits land. If an edit is committed to the repository, it exists; if it isn't committed, it doesn't. A full clone carries the entire publication history, which is why any developer checkout can serve as a backup.
 3. Automated CI/CD Validation: Content is treated like compiled code. Pull requests trigger continuous integration runners that check for broken hyperlinks, validate frontmatter schemas, run spellcheckers, and generate live preview deployments before changes reach production.
 
@@ -38,9 +38,9 @@ To practice content as code effectively, a publication commits to three foundati
 
 When content lives in Git, teams inherit capabilities that traditionally require expensive enterprise CMS plugins or clunky third-party add ons:
 
-### Legible, Line-by-Line Revision Diffs
+### Legible, Line by Line Revision Diffs
 
-In a traditional database-driven CMS, finding out who changed a sentence or when a disclaimer was updated requires combing through opaque database revision tables.
+In a traditional database driven CMS, finding out who changed a sentence or when a disclaimer was updated requires combing through opaque database revision tables.
 
 With Git, diffs are readable plain text. Running `git log -p filename.md` or opening the commit on GitHub highlights the exact words added or removed, alongside the author's name, timestamp, and explanation.
 
@@ -48,7 +48,7 @@ With Git, diffs are readable plain text. Running `git log -p filename.md` or ope
 
 In many organizations, editorial review is a chaotic mess of shared document links, conflicting suggestions, and email threads with attachments.
 
-Content as code consolidates review into a pull request. Editors leave line-level comments on specific sentences, suggest changes, debate structure, and explicitly approve the final draft. Merging the pull request into the main branch automatically deploys the article to production.
+Content as code consolidates review into a pull request. Editors leave line level comments on specific sentences, suggest changes, debate structure, and explicitly approve the final draft. Merging the pull request into the main branch automatically deploys the article to production.
 
 ### Independent, Surgical Rollbacks
 
@@ -64,13 +64,13 @@ A directory of Markdown files in a Git repository needs only a text editor to re
 
 Treating content like code works well, but it’s not free:
 
-- Git is rough for non-technical writers. Most people don’t want to learn branches, merge conflicts, or local dev setup just to publish a post. That’s why a visual editor like [LightCMS](/getting-started/) helps, because it hides the Git mechanics.
+- Git is rough for non technical writers. Most people don’t want to learn branches, merge conflicts, or local dev setup just to publish a post. That’s why a visual editor like [LightCMS](/getting-started/) helps, because it hides the Git mechanics.
 - Large media files don’t belong in Git. Images, video, and PDFs can bloat a repo fast. It’s usually better to keep big files in object storage and reference them from Markdown.
-- Markdown isn’t a database. If you need relational content, complex queries, or live inventory, a database-backed CMS is a better fit.
+- Markdown isn’t a database. If you need relational content, complex queries, or live inventory, a database backed CMS is a better fit.
 
-## The Typical Content-as-Code Stack
+## The Typical Content as Code Stack
 
-A clean, modern content-as-code architecture looks like this:
+A clean, modern content as code architecture looks like this:
 
 ```text
 my-publication/
@@ -94,6 +94,6 @@ my-publication/
 
 ## Further Reading
 
-- [What Is a Git based CMS?](/blog/Git based-cms-explained/): Understanding repository-backed publishing
+- [What Is a Git based CMS?](/blog/git-based-cms-explained/): Understanding repository backed publishing
 - [Drafts, Revisions, and Rollbacks](/blog/lightcms-drafts-and-versioning/): Managing publishing states in Git
 - [Why Git based Publishing Works](/blog/why-this/): The philosophy of sustainable content architecture

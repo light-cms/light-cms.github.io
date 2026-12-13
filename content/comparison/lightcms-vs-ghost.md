@@ -14,7 +14,7 @@ taxonomies:
     - publishing
 ---
 
-LightCMS and Ghost both support publishing, but they are built for different outcomes. LightCMS is a Git based workflow for static site content. Ghost is a publishing platform with built-in membership, subscription, and newsletter capabilities.
+LightCMS and Ghost both support publishing, but they are built for different outcomes. LightCMS is a Git based workflow for static site content. Ghost is a publishing platform with built in membership, subscription, and newsletter capabilities.
 
 ## Comparison
 

@@ -33,7 +33,7 @@ LightCMS starter templates give you a preconfigured static site repository so yo
 4. Connect LightCMS: Point LightCMS at the repository and content directory used by the template.
 5. Configure deployment: Confirm the build command, output directory, and hosting provider settings.
 
-## Trade-offs
+## trade offs
 
 Templates reduce setup time, but they also include opinions you may need to undo. Before building on a starter, check its dependencies, theme structure, license, and deployment assumptions. A template is a good starting point when it matches your target generator; it is a poor starting point when you spend more time removing defaults than building your site.
 

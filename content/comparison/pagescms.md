@@ -30,7 +30,7 @@ Pages CMS is a Git based CMS focused on simple form based editing over repositor
 | Decap CMS   | Established Git based CMS with config-driven collections | UI/config workflow can feel dated for writers  |
 | TinaCMS     | Visual or structured editing with Git sync               | Requires schema/setup decisions                |
 | Keystatic   | Developer-oriented local-first content schemas           | Less writer-focused out of the box             |
-| Sveltia CMS | Lightweight browser-based CMS UI                         | Younger project; verify maturity               |
+| Sveltia CMS | Lightweight browser based CMS UI                         | Younger project; verify maturity               |
 | CloudCannon | Managed visual editing for teams/agencies                | Commercial pricing                             |
 
 ## Selection criteria

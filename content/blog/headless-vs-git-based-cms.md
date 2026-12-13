@@ -23,7 +23,7 @@ Headless CMS and Git based CMS describe different parts of a content architectur
 | Delivery         | API at request/build time              | Static build output, usually from CI/CD |
 | Change latency   | Often immediate after publish          | After build and deploy                  |
 | Versioning       | Platform revisions/workflows           | Native Git history                      |
-| Best fit         | Multi-channel apps, structured content | Blogs, docs, marketing sites            |
+| Best fit         | Multi channel apps, structured content | Blogs, docs, marketing sites            |
 
 ## When a headless CMS fits
 
@@ -35,10 +35,10 @@ The trade off is operational overhead. You manage a content service, API access,
 
 A Git based CMS fits when content is primarily document oriented and the main delivery target is a website. Markdown files in Git are portable, reviewable, and easy to version. The publishing model works well with static site generators and CDN hosting.
 
-The trade off is build latency and limited runtime querying. If you need per-request personalization or complex relational queries, a Git based static workflow may be restrictive.
+The trade off is build latency and limited runtime querying. If you need per request personalization or complex relational queries, a Git based static workflow may be restrictive.
 
 ## Hybrid approaches
 
-Some teams use both: a Git based CMS for documentation or marketing content, and an API-driven headless CMS for application data. The useful decision is not which category is better in general, but where each content type should live and how it should be delivered.
+Some teams use both: a Git based CMS for documentation or marketing content, and an API driven headless CMS for application data. The useful decision is not which category is better in general, but where each content type should live and how it should be delivered.
 
 For related reading, see [What Is a Headless CMS?](/blog/headless-cms-explained/) and [What Is a Git based CMS?](/blog/git-based-cms-explained/).

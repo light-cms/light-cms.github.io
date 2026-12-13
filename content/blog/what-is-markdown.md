@@ -38,7 +38,7 @@ Different Markdown flavors add features such as tables, task lists, footnotes, a
 
 ## Why Markdown works well for static sites
 
-| Property        | Practical benefit                             | Trade-off                                    |
+| Property        | Practical benefit                             | trade off                                    |
 | :-------------- | :-------------------------------------------- | :------------------------------------------- |
 | Plain text      | Easy to store, diff, and version in Git       | Limited layout control without extensions    |
 | Readable source | Authors can edit without a proprietary editor | Complex documents may need MDX or shortcodes |

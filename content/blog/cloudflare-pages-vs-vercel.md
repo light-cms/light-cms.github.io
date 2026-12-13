@@ -1,6 +1,6 @@
 ---
 title: "Cloudflare Pages vs. Vercel for Static Site Hosting"
-description: "Compare Cloudflare Pages and Vercel for static sites by bandwidth pricing, developer workflow, framework fit, and operational trade-offs."
+description: "Compare Cloudflare Pages and Vercel for static sites by bandwidth pricing, developer workflow, framework fit, and operational trade offs."
 
 date: 2026-10-14T12:20:00Z
 draft: false
@@ -41,4 +41,4 @@ Cloudflare Pages fits well when the site is mostly static and you want access to
 
 Choose Cloudflare Pages for static content sites where bandwidth predictability, edge delivery, and low operational overhead matter most. Choose Vercel when your project depends on Next.js application features or your team benefits from Vercel's review workflow.
 
-The trade-off is clear: Vercel can reduce framework friction for React application teams, while Cloudflare can reduce cost and traffic anxiety for static publishing. For deployment steps, see [Configuring Repository CI/CD](/blog/configuring-your-repository-cicd/).
+The trade off is clear: Vercel can reduce framework friction for React application teams, while Cloudflare can reduce cost and traffic anxiety for static publishing. For deployment steps, see [Configuring Repository CI/CD](/blog/configuring-your-repository-cicd/).

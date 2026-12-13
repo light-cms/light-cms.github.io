@@ -27,7 +27,7 @@ Common reasons to evaluate alternatives include:
 
 ## Alternatives by architecture
 
-| Option type                            | Examples                                | Good fit                                       | Trade-off                                                                                   |
+| Option type                            | Examples                                | Good fit                                       | trade off                                                                                   |
 | :------------------------------------- | :-------------------------------------- | :--------------------------------------------- | :------------------------------------------------------------------------------------------ |
 | Git based CMS + static site generators | LightCMS, Decap CMS, Pages CMS, TinaCMS | Blogs, docs, marketing sites                   | Requires a build and deploy step for updates and offers limited support for dynamic content |
 | Hosted publishing platform             | Ghost                                   | Newsletters, memberships, editorial publishing | Platform/database dependency and pricing                                                    |

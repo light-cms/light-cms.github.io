@@ -26,13 +26,13 @@ draft: true
 ---
 ```
 
-This approach keeps draft state close to the content. The trade-off is visibility: anyone with repository access can see the draft file, even if the public site does not render it.
+This approach keeps draft state close to the content. The trade off is visibility: anyone with repository access can see the draft file, even if the public site does not render it.
 
 ## Revisions through commits
 
 Each saved or published change can create a Git commit. That gives you a readable history for Markdown files, including diffs, author metadata, and timestamps.
 
-| Need                  | Git based workflow                    | Trade-off                                           |
+| Need                  | Git based workflow                    | trade off                                           |
 | :-------------------- | :------------------------------------ | :-------------------------------------------------- |
 | See changes           | `git diff` or pull request diff       | Requires clear commit messages to be useful         |
 | Audit history         | Commit log and blame                  | Repository access model controls who can inspect it |

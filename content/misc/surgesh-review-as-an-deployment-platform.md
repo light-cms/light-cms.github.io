@@ -28,7 +28,7 @@ To be honest surge’s 14 15 CDN all over the world makes your site feel equally
 
 Surge’s free plan comes with no strings attached, even for commercial stuff and they are generous with the hosting part their pro plan is like a donation button in disguise.
 
-![pricing](https://i.ibb.co/RpRsbStc/image-png.png)
+![pricing](https://i.ibb.co/RpRsbStc/image-png.png "pricing")
 
 But the authority score of a site using surge’s subdomain is generally deprioritized with `.surge.sh` subdomains.
 

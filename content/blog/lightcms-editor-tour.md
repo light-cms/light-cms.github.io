@@ -1,6 +1,6 @@
 ---
 title: "LightCMS Editor Tour: Visual Editing with Markdown Output"
-description: "A practical look at the LightCMS editor, including visual editing, front matter handling, media, and the trade-offs of WYSIWYG Markdown workflows."
+description: "A practical look at the LightCMS editor, including visual editing, front matter handling, media, and the trade offs of WYSIWYG Markdown workflows."
 
 date: 2026-10-16T09:10:00Z
 draft: false
@@ -30,9 +30,9 @@ A good WYSIWYG Markdown editor should make common writing tasks easier while pre
 
 Front matter errors are a common source of static site build failures. A form-based front matter editor can reduce mistakes such as invalid dates, missing required fields, or malformed YAML.
 
-The trade-off is flexibility. Strict forms prevent errors, but they can also block custom fields unless the editor allows schema or custom key support.
+The trade off is flexibility. Strict forms prevent errors, but they can also block custom fields unless the editor allows schema or custom key support.
 
-## Visual editing trade-offs
+## Visual editing trade offs
 
 Visual editors are helpful for writers who do not want to manage raw Markdown syntax. They are less helpful when a team needs precise control over custom shortcodes, unusual Markdown extensions, or framework-specific components. In those cases, the editor should preserve raw blocks rather than rewriting them.
 

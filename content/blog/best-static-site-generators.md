@@ -15,44 +15,44 @@ The best static site generator depends on what you need to optimize: build speed
 
 ## Quick comparison
 
-| Generator | Runtime/toolchain | Strong fit                                | Main trade-off                                 |
+| Generator | Runtime/toolchain | Strong fit                                | Main trade off                                 |
 | :-------- | :---------------- | :---------------------------------------- | :--------------------------------------------- |
 | Astro     | Node.js           | Content sites with component islands      | JS ecosystem/tooling overhead                  |
 | Hugo      | Go binary         | Large sites with fast builds              | Go template learning curve                     |
-| Zola      | Rust binary       | Simple, fast sites with built-in features | Smaller ecosystem                              |
+| Zola      | Rust binary       | Simple, fast sites with built in features | Smaller ecosystem                              |
 | Eleventy  | Node.js           | Flexible, minimal HTML output             | More setup decisions for assets/tooling        |
 | SvelteKit | Node.js + Svelte  | Static sites that may grow into apps      | More framework runtime than pure SSGs          |
-| Jekyll    | Ruby              | Simple GitHub Pages-style workflows       | Older tooling and slower builds on large sites |
+| Jekyll    | Ruby              | Simple GitHub Pages style workflows       | Older tooling and slower builds on large sites |
 
 ## Astro
 
-[Astro](https://astro.build) is a strong choice for content-focused sites that need modern component ergonomics. It renders static HTML by default and supports interactive islands.
+[Astro](https://astro.build) is a strong choice for content focused sites that need modern component ergonomics. It renders static HTML by default and supports interactive islands.
 
-Use Astro when you want component-based templates, TypeScript support, or selective interactivity. Avoid it when you want a single-binary tool with minimal dependencies.
+Use Astro when you want component based templates, TypeScript support, or selective interactivity. Avoid it when you want a single binary tool with minimal dependencies.
 
 ## Hugo
 
-[Hugo](https://gohugo.io) is built for speed and simple deployment. Its single-binary model makes it attractive for large documentation sites and content archives.
+[Hugo](https://gohugo.io) is built for speed and simple deployment. Its single binary model makes it attractive for large documentation sites and content archives.
 
 Use Hugo when build time and operational simplicity are your main constraints. Expect extra time learning Go templates if you build custom layouts.
 
 ## Zola
 
-[Zola](https://www.getzola.org) provides a single binary with built-in features such as Sass processing, syntax highlighting, and search/index-related tooling. Its Tera templates are familiar to developers who have used Jinja-style syntax.
+[Zola](https://www.getzola.org) provides a single binary with built in features such as Sass processing, syntax highlighting, and search/index related tooling. Its Tera templates are familiar to developers who have used Jinja styled syntax.
 
-Use Zola when you want Hugo-like simplicity with more approachable templates. Its smaller theme and plugin ecosystem can be a limitation.
+Use Zola when you want Hugo like simplicity with more approachable templates. Its smaller theme and plugin ecosystem can be a limitation.
 
 ## Eleventy
 
-[Eleventy](https://www.11ty.dev) is flexible and outputs plain HTML without forcing a client-side framework. It supports multiple template languages and lets you control the build pipeline.
+[Eleventy](https://www.11ty.dev) is flexible and outputs plain HTML without forcing a client side framework. It supports multiple template languages and lets you control the build pipeline.
 
 Use Eleventy when you want control over markup and minimal framework assumptions. Plan for more decisions around asset bundling and project structure.
 
 ## SvelteKit
 
-[SvelteKit](https://svelte.dev/docs/kit) can pre-render routes for static deployment while keeping Svelte's component model.
+[SvelteKit](https://svelte.dev/docs/kit) can pre render routes for static deployment while keeping Svelte's component model.
 
-Use SvelteKit when a site starts static but may need authenticated or highly interactive features later. For purely content-driven sites, it can be more framework than you need.
+Use SvelteKit when a site starts static but may need authenticated or highly interactive features later. For purely content driven sites, it can be more framework than you need.
 
 ## Jekyll
 

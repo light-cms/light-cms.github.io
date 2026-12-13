@@ -1,6 +1,6 @@
 ---
 title: "Netlify CMS (Decap CMS) Alternatives in 2026"
-description: "A comparison of Decap CMS alternatives, including LightCMS, Pages CMS, TinaCMS, Keystatic, Sveltia CMS, and GitCMS, by workflow, hosting, and trade-offs."
+description: "A comparison of Decap CMS alternatives, including LightCMS, Pages CMS, TinaCMS, Keystatic, Sveltia CMS, and GitCMS, by workflow, hosting, and trade offs."
 
 date: 2026-10-14T13:00:00Z
 draft: false
@@ -17,13 +17,13 @@ Decap CMS (formerly Netlify CMS) remains a Git based CMS option, but teams often
 
 ## Alternatives at a glance
 
-| Alternative | Best fit                                 | Hosting model                         | Trade-off                                          |
+| Alternative | Best fit                                 | Hosting model                         | trade off                                          |
 | :---------- | :--------------------------------------- | :------------------------------------ | :------------------------------------------------- |
 | LightCMS    | Visual Markdown editing for static sites | Self-hosted or hosted product options | Smaller ecosystem than older CMS tools             |
 | Pages CMS   | Simple form-based GitHub editing         | Hosted or self-hosted                 | Less suited to long-form WYSIWYG writing           |
 | TinaCMS     | Visual/on-page editing workflows         | Hosted and/or self-hosted options     | Setup and schema model can be more involved        |
 | Keystatic   | Typed, local-first content schemas       | Self-hosted/local-first               | More developer-oriented                            |
-| Sveltia CMS | Lightweight browser-based editing        | Static/admin UI deployment            | Younger project; verify feature parity             |
+| Sveltia CMS | Lightweight browser based editing        | Static/admin UI deployment            | Younger project; verify feature parity             |
 | GitCMS      | AI-assisted review workflows             | Product/service                       | Pricing and governance model differ from OSS tools |
 
 ## How to choose
