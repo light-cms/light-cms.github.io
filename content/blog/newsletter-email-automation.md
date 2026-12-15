@@ -67,4 +67,4 @@ This approach fits technical audiences better than general audiences.
 3. Add the link to your site: Place the subscribe link in your blog layout, footer, or post template.
 4. Test the flow: Publish a draft post, confirm the commit, confirm the issue comment, and verify that a subscribed account receives a notification.
 
-For related setup details, see [Self-hosting LightCMS](/blog/selfhost/), [Drafts, revisions, and publishing](/blog/lightcms-drafts-and-versioning/), and [Getting started with LightCMS](/getting-started/).
+For related setup details, see [Self hosting LightCMS](/blog/selfhost/), [Drafts, revisions, and publishing](/blog/lightcms-drafts-and-versioning/), and [Getting started with LightCMS](/getting-started/).

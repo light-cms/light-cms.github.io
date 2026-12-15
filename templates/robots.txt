@@ -1,11 +1,9 @@
 User-agent: *
 Allow: /
 
-# Internal search pages contain no crawlable content
 Disallow: /search/
 Disallow: /*/search/
 
 Sitemap: https://blogs.lightcms.me/sitemap.xml
 Sitemap: https://blogs.lightcms.me/atom.xml
 Sitemap: https://blogs.lightcms.me/rss.xml
-Sitemap: https://www.lightcms.me/sitemap.xml

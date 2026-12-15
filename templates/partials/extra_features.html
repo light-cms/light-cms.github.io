@@ -22,3 +22,103 @@
 	});
 </script>
 {%- endif %}
+
+<div id="visit-lightcms-modal" class="visit-modal" hidden>
+	<div class="visit-modal-backdrop" data-visit-modal-close></div>
+	<div class="visit-modal-panel" role="dialog" aria-modal="true" aria-labelledby="visit-lightcms-title">
+		<button type="button" class="visit-modal-close" data-visit-modal-close aria-label="{{ <translate key="close" default="Close" language_strings /> }}">
+			<span aria-hidden="true">&times;</span>
+		</button>
+		<p class="visit-modal-eyebrow">{{ <translate key="visit_modal_eyebrow" default="LightCMS" language_strings /> }}</p>
+		<h2 id="visit-lightcms-title" class="visit-modal-title">{{ <translate key="visit_modal_title" default="See LightCMS in action" language_strings /> }}</h2>
+		<p class="visit-modal-copy">{{ <translate key="visit_modal_copy" default="A Git-based CMS for static sites. Edit content visually and publish with confidence." language_strings /> }}</p>
+		<div class="visit-modal-actions">
+			<a class="visit-modal-cta" href="{{ config.extra.site_url | default(value='https://www.lightcms.me/') | safe }}" target="_blank" rel="noopener" data-visit-modal-dismiss>
+				{{ <translate key="visit_modal_cta" default="Visit lightcms.me" language_strings /> }}
+			</a>
+			<button type="button" class="visit-modal-dismiss" data-visit-modal-dismiss>
+				{{ <translate key="visit_modal_dismiss" default="Maybe later" language_strings /> }}
+			</button>
+		</div>
+	</div>
+</div>
+<script type="text/javascript">
+	(() => {
+		const modal = document.getElementById("visit-lightcms-modal");
+		if (!modal) return;
+
+		const storageKey = "lightcms-visit-modal-dismissed";
+		const closeButtons = modal.querySelectorAll("[data-visit-modal-close]");
+		const dismissButtons = modal.querySelectorAll("[data-visit-modal-dismiss]");
+		const panel = modal.querySelector(".visit-modal-panel");
+		let lastFocus = null;
+
+		const hasDismissed = () => {
+			try {
+				return localStorage.getItem(storageKey) === "1";
+			} catch (_) {
+				return false;
+			}
+		};
+
+		const rememberDismissed = () => {
+			try {
+				localStorage.setItem(storageKey, "1");
+			} catch (_) {
+				/* Ignore storage failures. */
+			}
+		};
+
+		const closeModal = (persist) => {
+			if (persist) rememberDismissed();
+			modal.hidden = true;
+			document.body.style.removeProperty("overflow");
+			if (lastFocus && typeof lastFocus.focus === "function") {
+				lastFocus.focus();
+			}
+		};
+
+		const openModal = () => {
+			if (!modal.hidden) return;
+			lastFocus = document.activeElement;
+			modal.hidden = false;
+			document.body.style.overflow = "hidden";
+			const closeButton = modal.querySelector(".visit-modal-close");
+			if (closeButton) closeButton.focus();
+		};
+
+		closeButtons.forEach((button) => {
+			button.addEventListener("click", () => closeModal(true));
+		});
+		dismissButtons.forEach((button) => {
+			button.addEventListener("click", () => closeModal(true));
+		});
+
+		document.addEventListener("keydown", (event) => {
+			if (modal.hidden) return;
+			if (event.key === "Escape") {
+				event.preventDefault();
+				closeModal(true);
+			}
+			if (event.key === "Tab" && panel) {
+				const focusable = panel.querySelectorAll(
+					'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+				);
+				if (focusable.length === 0) return;
+				const first = focusable[0];
+				const last = focusable[focusable.length - 1];
+				if (event.shiftKey && document.activeElement === first) {
+					event.preventDefault();
+					last.focus();
+				} else if (!event.shiftKey && document.activeElement === last) {
+					event.preventDefault();
+					first.focus();
+				}
+			}
+		});
+
+		if (!hasDismissed()) {
+			window.setTimeout(openModal, 1200);
+		}
+	})();
+</script>

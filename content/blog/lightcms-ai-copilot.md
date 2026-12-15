@@ -1,8 +1,7 @@
 ---
 title: LightCMS Copilot the in Editor writing Assistant
 description: >-
-  LightCMS Copilot helps you outline, rewrite, and polish content while keeping
-  review and publishing in human hands.
+  LightCMS Copilot helps you outline, rewrite, and polish content while keeping review and publishing in human hands.
 date: "2026-10-16T09:20:00.000Z"
 draft: false
 taxonomies:
@@ -21,7 +20,7 @@ LightCMS includes an AI copilot for specific writing tasks inside the editor, su
 ## What the copilot is useful for
 
 | Task         | Useful input                         | Human review required                        |
-| :----------- | :----------------------------------- | :------------------------------------------- |
+|:------------ |:------------------------------------ |:-------------------------------------------- |
 | Outline      | A topic, audience, and central claim | Check structure against the actual argument  |
 | Rephrase     | A paragraph with clear meaning       | Verify tone and technical accuracy           |
 | Expand       | A short note or bullet point         | Remove generic filler and unsupported claims |
@@ -40,10 +39,10 @@ LightCMS documentation describes support for OpenAI-compatible providers. Before
 
 Do not include credentials, private customer data, or unpublished sensitive information in prompts unless your provider agreement and internal policy allow it.
 
-## Editorial safeguards
+### Editorial safeguards
 
 AI output should be treated as draft text. Verify technical claims, product behavior, pricing, dates, and quotes before publishing. Keep the author's voice by rewriting generated text where it sounds generic or overconfident.
 
-The trade off is speed versus trust. AI can shorten drafting time, but un reviewed AI output can damage credibility. A Git based workflow helps here because edits remain visible in diffs and can be reviewed before merge or deploy.
+The trade off is speed versus trust. AI can shorten drafting time, but unreviewed AI output can damage credibility. A Git based workflow helps here because edits remain visible in diffs and can be reviewed before merge or deploy.
 
-For related guidance, see [AI-Assisted Blogging: Where AI Helps and Where It Fails](/blog/ai-assisted-blogging/) and [Voice-to-Text Dictation in LightCMS](/blog/lightcms-voice-to-text/).
+For related guidance, see [AI Assisted Blogging: Where AI Helps and Where It Fails](/blog/ai-assisted-blogging/) and [Voice to Text Dictation in LightCMS](/blog/lightcms-voice-to-text/).

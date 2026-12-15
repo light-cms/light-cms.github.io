@@ -1,17 +1,14 @@
 ---
 title: "LightCMS vs. Ghost: Git Publishing vs. Membership Platform"
 description: "Compare LightCMS and Ghost on architecture, publishing workflow, memberships, newsletters, and hosting for static sites versus audience businesses."
-
 date: 2026-10-16T12:40:00Z
 draft: false
-
-taxonomies:
-  tags:
-    - lightcms
-    - ghost
-    - cms
-    - comparison
-    - publishing
+tags:
+  - lightcms
+  - ghost
+  - cms
+  - comparison
+  - publishing
 ---
 
 LightCMS and Ghost both support publishing, but they are built for different outcomes. LightCMS is a Git based workflow for static site content. Ghost is a publishing platform with built in membership, subscription, and newsletter capabilities.

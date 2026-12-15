@@ -10,6 +10,7 @@ superhtml = "latest"
 "npm:parcel" = "latest"
 node = "26"
 "npm:surge" = "latest"
+marksman = "latest"
 
 
 [settings]

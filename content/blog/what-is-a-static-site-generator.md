@@ -3,13 +3,15 @@ title: "What Is a Static Site Generator?"
 description: "A static site generator compiles content and templates into static HTML, CSS, and JavaScript files before deployment."
 date: "2026-11-16T08:58:17.908Z"
 draft: false
-taxonomies:
-  tags:
-    - what is a static site generator
-    - static site generator
-    - ssg explained
-    - how static sites work
-    - pre rendered html
+keywords:
+  - what is a static site generator
+  - static site generator
+  - ssg explained
+  - how static sites work
+  - pre rendered html
+tag:
+  - ssg
+  - lightcms
 slug: what-is-a-static-site-generator
 ---
 
@@ -42,7 +44,7 @@ A typical build does four things:
 ## Benefits and trade offs
 
 | Benefit                 | Why it matters                                                    | trade off                                            |
-| :---------------------- | :---------------------------------------------------------------- | :--------------------------------------------------- |
+|:----------------------- |:----------------------------------------------------------------- |:---------------------------------------------------- |
 | Fast delivery           | Prebuilt files can be served from edge caches                     | Build step required before changes go live           |
 | Smaller runtime surface | No per request app runtime or database required for content pages | Dynamic features need APIs or client side JavaScript |
 | Portability             | Content often lives as plain Markdown files                       | Template and plugin ecosystems vary by generator     |

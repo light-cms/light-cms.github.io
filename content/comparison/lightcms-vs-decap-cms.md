@@ -27,8 +27,8 @@ LightCMS and Decap CMS both store content in Git, usually as Markdown with front
 
 ## Choosing between them
 
-Decap CMS is a good pick when your content is field-shaped and you want config-driven collections in the repo. It works well for teams where developers are comfortable owning a CMS config file.
+Decap CMS is a good pick when your content is field shaped and you want config driven collections in the repo. It works well for teams where developers are comfortable owning a CMS config file.
 
-LightCMS is a better pick when the day-to-day job is writing articles, docs, or marketing pages. For non-technical writers, a visual document editor is usually easier than filling out forms and tweaking config.
+LightCMS is a better pick when the day to day job is writing articles, docs, or marketing pages. For non technical writers, a visual document editor is usually easier than filling out forms and tweaking config.
 
 Decap gives you solid schema control, but it can feel heavy for long-form writing. LightCMS makes writing smoother, but you should still check whether its workflow and provider support match your setup. You can also compare [LightCMS vs TinaCMS](/comparison/lightcms-vs-tinacms/) and [LightCMS vs Keystatic](/comparison/lightcms-vs-keystatic/).

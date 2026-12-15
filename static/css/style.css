@@ -1900,6 +1900,135 @@ figcaption {
 	}
 }
 
+/* Visit LightCMS modal */
+.visit-modal[hidden] {
+	display: none !important;
+}
+
+.visit-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 1200;
+	display: grid;
+	place-items: center;
+	padding: 1rem;
+}
+
+.visit-modal-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgb(40 34 28 / 0.52);
+}
+
+.visit-modal-panel {
+	position: relative;
+	width: min(100%, 34rem);
+	border: 1px solid var(--rule);
+	border-radius: 0.35rem;
+	background: var(--paper-raised);
+	box-shadow: var(--shadow-menu);
+	padding: 1.5rem 1.5rem 1.25rem;
+	color: var(--ink);
+}
+
+.visit-modal-close {
+	position: absolute;
+	top: 0.65rem;
+	right: 0.65rem;
+	display: inline-grid;
+	place-items: center;
+	width: 2rem;
+	height: 2rem;
+	border: 1px solid transparent;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--ink-muted);
+	font: inherit;
+	font-size: 1.35rem;
+	line-height: 1;
+}
+
+.visit-modal-close:hover {
+	border-color: var(--rule);
+	background: var(--paper-deep);
+	color: var(--ink);
+}
+
+.visit-modal-eyebrow {
+	margin: 0 0 0.4rem;
+	color: var(--clay);
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.visit-modal-title {
+	margin: 0;
+	font-family: var(--font-display);
+	font-size: clamp(1.8rem, 4vw, 2.5rem);
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+}
+
+.visit-modal-copy {
+	margin: 0.85rem 0 0;
+	max-width: 30rem;
+	color: var(--ink-muted);
+	font-size: 1rem;
+	line-height: 1.7;
+}
+
+.visit-modal-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem 1rem;
+	margin-top: 1.35rem;
+}
+
+.visit-modal-cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 2.75rem;
+	padding: 0.7rem 1.15rem;
+	border: 1px solid var(--clay);
+	border-radius: 0.25rem;
+	background: var(--clay);
+	color: var(--paper-raised);
+	font-size: 0.92rem;
+	font-weight: 700;
+	letter-spacing: 0.01em;
+	text-decoration: none;
+	transition:
+		background-color var(--transition),
+		border-color var(--transition),
+		color var(--transition);
+}
+
+.visit-modal-cta:hover {
+	background: var(--clay-strong);
+	border-color: var(--clay-strong);
+	color: var(--paper-raised);
+}
+
+.visit-modal-dismiss {
+	padding: 0.25rem 0;
+	border: 0;
+	background: transparent;
+	color: var(--ink-muted);
+	font: inherit;
+	font-size: 0.92rem;
+	text-decoration: underline;
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.18em;
+}
+
+.visit-modal-dismiss:hover {
+	color: var(--ink);
+}
+
 @media (max-width: 430px) {
 	#site-nav .nav-links a {
 		justify-content: center;
