@@ -2,7 +2,6 @@
 	<span id="copy-code-text" class="hidden">{{ <translate key="copy_code" default="Copy Code" language_strings /> }}</span>
 {%- endif %}
 
-{%- if config.build_search_index %}
 <script type="text/javascript">
 	document.addEventListener("keydown", (e) => {
 		if ((e.key === "/" || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) &&
@@ -21,7 +20,6 @@
 		}
 	});
 </script>
-{%- endif %}
 
 <div id="visit-lightcms-modal" class="visit-modal" hidden>
 	<div class="visit-modal-backdrop" data-visit-modal-close></div>

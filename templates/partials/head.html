@@ -161,15 +161,6 @@
 	<script type="text/javascript" defer src="{{ get_url(path='auto-render.min.js') | safe }}"></script>
 	<script type="text/javascript" defer src="{{ get_url(path='katex-init.js') | safe }}"></script>
 	{%- endif %}
-	{%- if config.build_search_index %}
-		{%- if config.search.index_format == "elasticlunr_json" -%}
-	<script type="text/javascript" defer src="{{ get_url(path='elasticlunr.min.js') | safe }}"></script>
-	<script type="text/javascript" defer src="{{ get_url(path='search-elasticlunr.js') | safe }}"></script>
-		{%- elif config.search.index_format == "fuse_json" -%}
-	<script type="text/javascript" defer src="{{ get_url(path='fuse.js') | safe }}"></script>
-	<script type="text/javascript" defer src="{{ get_url(path='search-fuse.js') | safe }}"></script>
-		{%- endif -%}
-	{%- endif %}
 	{%- if config.extra.nav is defined and config.extra.nav.show_theme_switcher is defined and config.extra.nav.show_theme_switcher %}
 	<script type="text/javascript" defer src="{{ get_url(path='theme-switcher.js') | safe }}"></script>
 	{%- endif %}

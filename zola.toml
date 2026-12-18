@@ -7,27 +7,11 @@ default_language = "en"
 
 compile_sass = true
 
-build_search_index = true
 generate_feeds = true
 feed_filenames = ["atom.xml", "rss.xml"]
 
 [[taxonomies]]
 name = "tags"
-
-[search]
-# Whether to include the title of the page/section in the index
-include_title = true
-# Whether to include the description of the page/section in the index
-include_description = true
-# Whether to include the RFC3339 datetime of the page in the search index
-include_date = true
-# Whether to include the path of the page/section in the index (the permalink is always included)
-include_path = true
-# Whether to include the rendered content of the page/section in the index
-include_content = true
-
-search = { index_format = "fuse_json" }
-
 
 [markdown]
 render_emoji = true
@@ -91,9 +75,7 @@ title = "LightCMS - Git-basiertes CMS für statische Websites"
 description = "LightCMS ist ein Git-basiertes CMS für statische Websites."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = true
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
 
 
 [languages.es]
@@ -102,9 +84,7 @@ title = "LightCMS - CMS basado en Git para sitios estáticos"
 description = "LightCMS es un CMS basado en Git para sitios estáticos."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = true
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
 
 [languages.fr]
 title = "LightCMS - CMS basé sur Git pour sites statiques"
@@ -112,9 +92,7 @@ title = "LightCMS - CMS basé sur Git pour sites statiques"
 description = "LightCMS est un CMS basé sur Git pour les sites statiques."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = true
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
 
 [languages.pt-BR]
 title = "LightCMS - CMS baseado em Git para sites estáticos"
@@ -122,9 +100,7 @@ title = "LightCMS - CMS baseado em Git para sites estáticos"
 description = "O LightCMS é um CMS baseado em Git para sites estáticos."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = true
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
 
 [languages.ru]
 title = "LightCMS - CMS на основе Git для статических сайтов"
@@ -132,9 +108,7 @@ title = "LightCMS - CMS на основе Git для статических са
 description = "LightCMS — это CMS на основе Git для статических сайтов."
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = true
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
 
 [languages.zh-Hans]
 title = "LightCMS - 基于 Git 的静态网站 CMS"
@@ -142,6 +116,4 @@ title = "LightCMS - 基于 Git 的静态网站 CMS"
 description = "LightCMS 是一个基于 Git 的静态网站 CMS。"
 generate_feeds = true
 feed_filenames = ["atom.xml"]
-build_search_index = false
 taxonomies = [{ name = "tags" }]
-search = { index_format = "fuse_json" }
