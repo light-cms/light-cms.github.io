@@ -2,38 +2,35 @@
 title: Top-Pagesms Alternativen im Jahr 2027
 description: >-
   Ein Vergleich von pagescms Alternativen für Git-basierte Inhaltsbearbeitung, einschließlich LightCMS und andere.
-date: '2026-10-01T11:11:00Z'
+date: "2026-10-01T11:11:00Z"
 draft: falsch
-taxonomies:
-  tags:
-    - pagescms
-    - cms
-    - hellcms
-    - seiten-cms
-    - github
-    - git
+tags:
+  - pagescms
+  - cms
+  - hellcms
+  - seiten-cms
+  - github
+  - git
 isCJKLanguage: falsch
 headless: falsch
 preview: /og-image.png
 slug: pagescms
 ---
 
-Pages CMS ist ein Git basiertes CMS mit Schwerpunkt auf einfachem Formularbasiertes Bearbeiten von Repository-Inhalten. Teams suchen nach Alternativen, wenn sie reichere Schreibschnittstellen benötigen, visuelle Bearbeitung, stärkere Schemas oder verwaltetes Hosting benötigen.
+Pages CMS ist ein Git basiertes CMS mit Schwerpunkt auf der einfachen Bearbeitung durch Formulare über Repository-Inhalte. Teams suchen nach Alternativen, wenn sie reichere Schreibschnittstellen benötigen, visuelle Bearbeitung, stärkere Schemas oder verwaltetes Hosting benötigen.
 
 ![pagescms](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-5321a8.webp "pagescms")
 
 ## Alternativen auf einen Blick
-
 
 | Alternativ   | Beste Passung                                             | Key Trade-Offs                                              |
 |:------------ |:--------------------------------------------------------- |:----------------------------------------------------------- |
 | LightCMS     | Visuelle Markdown-Bearbeitung für statische Seiten        | Aktuelles Featureset und Hosting-Optionen überprüfen        |
 | Decap CMS    | Git basiertes CMS mit Konfigurations-basierten Sammlungen | UI/config Workflow kann sich für Autoren als datiert fühlen |
 | TinaCMS      | Visuelle oder strukturierte Bearbeitung mit Git-Sync      | Erfordert Schema/Setup-Entscheidungen                       |
-| Keystatische | Entwickler-orientierte lokale Erstinhaltsschemas          | Weniger Schriftsteller fokussiert aus dem Feld              |
+| Keystatische | Lokal gespeicherte Entwicklerschemas                      | Weniger fokussiert auf Autoren außerhalb der Box            |
 | Sveltia CMS  | Leichte Browser-basierte CMS UI                           | Jüngeres Projekt; Überprüfung der Laufzeit                  |
 | Cloudkanone  | Verwaltete visuelle Bearbeitung für Teams/Agenturen       | Kommerzielle Preise                                         |
-
 
 ## Auswahlkriterien
 
