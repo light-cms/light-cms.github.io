@@ -55,7 +55,7 @@ LightCMS采取了传统的写作方法。您不会从组件中组装页面。编
 
 如果您主要使用 Markdown，使用静态站点生成器，并且想要使用 Git 的代码，LightCMS 是有意义的。
 
-两者都不平等地涵盖每一个用例。 [Storyblok](https://www.storyblok.com/) gives more flexibility for visual page composition. LightCMS侧重于基于文档的编辑和Git管理内容。
+两者都不平等地涵盖每一个用例。 [Storyblok](https://www.storyblok.com/)为可视化页面排版提供了更大的灵活性。 LightCMS侧重于基于文档的编辑和Git管理内容。
 
 首先查看您最后发布的十个页面。主要是营销页面的布局不同？基于方块的 CMS 可能会更好一些。大部分文章、教程或文档？面向文档的 CMS 是更强大的匹配。
 
