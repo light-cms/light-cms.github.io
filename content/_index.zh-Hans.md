@@ -34,7 +34,7 @@ description = "了解Git-原生工作流如何与 LightCMS 兼容。"
 
 - [静态站点与动态站点](/blog/static-vs-dynamic/)：为什么静态站点在内容上运作良好。
 - [Astro vs Hugo](/blog/astro-vs-hugo-which-static-site-generator-should-you-use-in-2026/)：选择一个静态站点生成器。
-- [Cloudflare Pages vs Vercel](/blog/cloudflare-pages-vs-vercel/): choosing where to host.
-- [Git-based CMS vs traditional CMS](/blog/git-cms-vs-traditional-cms/): how the two models differ.
-- [Top Git-backed CMS platforms](/comparison/top-git-cms/): LightCMS compared with Decap, TinaCMS, Keystatic, and others.
+- [Cloudflare Pages 与 Vercel 对比](/blog/cloudflare-pages-vs-vercel/)：选择托管平台。
+- [基于Git的内容管理系统与传统内容管理系统](/blog/git-cms-vs-traditional-cms/)：这两种模式有何不同。
+- [Git支持的顶级CMS平台](/comparison/top-git-cms/)：LightCMS与Decap、TinaCMS、Keystatic等平台的对比。
 - [如何开始一个博客](/blog/how-to-start-a-blog/)：一个带有Markdown 和静态站点的博客指南。
