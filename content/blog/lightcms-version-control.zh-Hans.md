@@ -25,7 +25,7 @@ keywords:
 
 ```yaml
 ---
-title: "Draft post"
+title: "草稿"
 date: 2026-10-16T09:40:00Z
 draft: true
 ---
@@ -56,4 +56,4 @@ draft: true
 
 当速度事项和发生错误的风险较低时，使用直接提交。当内容需要审查、合法批准或协调发布时间时，使用分支和拉取请求。最好的工作流程是最轻松的流程，它仍然为您的团队提供它所需的审查和恢复控制。
 
-For related reading, see [The LightCMS Editor Tour](/blog/lightcms-editor-tour/) and \[What Is a Git based CMS?\](/blog/Git based-cms-explained/).
+如需阅读相关文章，请参阅[《LightCMS 编辑器指南》](/blog/lightcms-editor-tour/)和《什么是基于 Git 的 CMS？》(/blog/Git based-cms-explained/)。
