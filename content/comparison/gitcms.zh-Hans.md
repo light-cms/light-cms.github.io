@@ -27,7 +27,7 @@ slug: gitcms
 | 定价/许可协议 | 免费等级加付费计划          | 不同于完全开源的自托管工具     |
 
 
-## When to consider [GitCMS](https://gitcms.dev/)
+## 何时应考虑使用[GitCMS](https://gitcms.dev/)
 
 [GitCMS](https://gitcms.dev/) 值得评估AI 代理人或自动化工具是否定期建议更改您的网站，您需要编辑审核层才能发布。对于只需要简单的手动编辑GitHub中的Markdown 的团队来说，诸如Pages CMS或Decap CMS等较轻的工具可能就够了。
 
