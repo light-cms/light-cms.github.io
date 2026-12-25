@@ -66,7 +66,7 @@ taxonomies:
 
 ### 最佳轨迹记录：去除CMS
 
-老兵(原为 Netlify CMS)：由 YAML 配置的React 管理应用程序，支持 GitHub 、 GitLab和 Bitbucket 。成熟生态系统，老化接口。 Full analysis in [Decap CMS explained](/comparison/netlifycms).
+老兵(原为 Netlify CMS)：由 YAML 配置的React 管理应用程序，支持 GitHub 、 GitLab和 Bitbucket 。成熟生态系统，老化接口。完整分析请参见《Decap CMS 详解》 (/comparison/netlifycms)。
 
 ### 最适合页面编辑：TinaCMS
 
@@ -78,7 +78,7 @@ taxonomies:
 
 ### 最熟悉的仪表板：页面CMS
 
-基于 GitHub 的干净表格视图，完全隐藏Git 良好的平面、适度的上限。 Compare it in [Pages CMS alternatives](/comparison/pagescms).
+基于 GitHub 的干净表格视图，完全隐藏Git 良好的平面、适度的上限。请在[Pages CMS替代方案](/comparison/pagescms)中进行比较。
 
 ### 最佳的轻量体重选项：Sweltia CMS
 
