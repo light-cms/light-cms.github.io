@@ -27,4 +27,4 @@ slug: lightcms-voic-text
 
 词句对初稿、会议说明、概要和粗略解释非常有用。它对精确的代码、表格或格式严密的内容的用处较小，直接打字的速度通常较快。交易速度是捕获时间与编辑过程中的清理时间。
 
-For related editor workflows, see [LightCMS Editor Tour](/blog/lightcms-editor-tour/) and [AI Assisted Blogging](/blog/ai-assisted-blogging/).
+有关相关编辑器工作流，请参阅《[LightCMS 编辑器指南](/blog/lightcms-editor-tour/)》和《[AI 辅助博客写作](/blog/ai-assisted-blogging/)》。
