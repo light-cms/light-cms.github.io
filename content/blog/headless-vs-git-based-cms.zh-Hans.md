@@ -33,10 +33,10 @@ taxonomies:
 无头CMS是一个包含管理面板和API的内容数据库。编辑器写入；前端获取。
 
 ```text
-Editor ──> Headless CMS (database + admin)
+编辑器 ──> 无头内容管理系统（数据库 + 管理后台）
                     │
                     ▼ REST / GraphQL
-        Website · Mobile app · Watch face · Anything
+        网站 · 移动应用 · 表盘 · 任何东西
 ```
 
 典型属性：
@@ -146,4 +146,4 @@ Editor --- --> commit to repository --- > CI building --> static output --- > CD
 
 ---
 
-Related: [What is a Git based CMS?](/blog/git-based-cms-explained/), [what is a headless CMS?](/blog/headless-cms-explained/), and [Git based CMS vs traditional CMS](/blog/git-cms-vs-traditional-cms/).
+相关阅读：[什么是基于 Git 的 CMS？](/blog/git-based-cms-explained/)、[什么是无头 CMS？](/blog/headless-cms-explained/)，以及[基于 Git 的 CMS 与传统 CMS 的对比](/blog/git-cms-vs-traditional-cms/)。
