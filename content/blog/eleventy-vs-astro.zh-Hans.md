@@ -32,7 +32,7 @@ taxonomies:
 
 Elventy的灵活性是其签名：每个项目的模板语言混合，数据与全局数据文件的结构，并保持最小配置。 Astro的内容收藏添加了Eleventy留给会议的内容：**schema-validing front mate** 失败了基于格式错误数据的构建。
 
-Both consume Markdown with YAML front matter from your repository, which makes both first-class citizens for [Git based CMS publishing](/blog/git-cms-vs-traditional-cms/).
+两者都能处理来自您代码库中带有 YAML 前置信息的 Markdown 文件，这使得它们都成为 [基于 Git 的 CMS 发布](/blog/git-cms-vs-traditional-cms/) 的首选方案。
 
 ## 当您需要交互时
 
@@ -45,7 +45,7 @@ Both consume Markdown with YAML front matter from your repository, which makes b
 
 ## 适合生态环境
 
-在互联网和小型出版物世界中，十一个人很受欢迎：最低、稳定和可混合。 Astro拥有更多的新模板、更深的组件生态系统以及内容团队最清晰的路径。 The wider context is in [best static site generators](/blog/best-static-site-generators/).
+在互联网和小型出版物世界中，十一个人很受欢迎：最低、稳定和可混合。 Astro拥有更多的新模板、更深的组件生态系统以及内容团队最清晰的路径。更广泛的背景请参见[最佳静态网站生成器](/blog/best-static-site-generators/)。
 
 ---
 
