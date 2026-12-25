@@ -29,26 +29,26 @@ taxonomies:
 
 ```markdown
 ---
-title: Notes on Static Site Generators
-description: A short summary used for SEO and social cards.
+title: 关于静态网站生成器的笔记
+description: 用于搜索引擎优化（SEO）和社交媒体卡片的一段简短摘要。
 date: 2026-10-16T09:00:00Z
 draft: false
 tags:
   - static-sites
   - tooling
 keywords:
-  - static site generators
-  - ssg comparison
-preview: /og-image.webp
+  - 静态网站生成器
+  - ssg 比较
+预览：/og-image.webp
 ---
 
-The article body starts here, after the closing `---`.
+文章正文从这里开始，位于闭合的 `---` 之后。
 ```
 
 有三件事值得注意：
 
 1. **Fences.** 一条由三根破折号组成的直线打开并关闭方块。两者之间的一切都属于元数据；此后的一切都属于该篇文章。
-2. **格式。** 这个例子是 YAML，大多数生成器的默认值。 TOML (`+++`) and JSON (`{...}`) are also used; Zola accepts all three, for instance.
+2. **格式。** 这个例子是 YAML，大多数生成器的默认值。 TOML（`+++`）和 JSON（`{...}`）也被广泛使用；例如，Zola 支持这三种格式。
 3. **字段。** 诸如`title`和`date`等标准密钥为生成器所理解；诸如`keywords`或`preview`等自定义密钥可用于您的模板。
 
 ---
