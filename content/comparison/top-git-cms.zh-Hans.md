@@ -79,7 +79,7 @@ Thinkmill团队的本地第一方法：内容是你的仓库中的文件，通�
 
 无论您选择什么，建筑承诺都是一样的：您的内容与Markdown 在您自己的资源库中。
 
-- [Git based CMS vs traditional CMS](/blog/git-cms-vs-traditional-cms/) explains why the model matters.
+- [基于 Git 的内容管理系统与传统内容管理系统](/blog/git-cms-vs-traditional-cms/) 解释了为何这种模式至关重要。
 - 个别评论：[Decap CMS(Netlife CMS)](/comparison/netlifycms/)，[CMS](/comparison/pagescms/)，和 [GitCMS](/comparison/gitcms-a-git-based-cms-built-for-ai-era-websites/)。
 - [开始使用 LightCMS](/getting-started/) 覆盖整个工作流。
 - [自我托管的 LightCMS](/blog/selfhost/) 走遍运行您自己的实例。
