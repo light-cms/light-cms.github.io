@@ -33,14 +33,14 @@ taxonomies:
 
 ```text
 my-blog-repo/
-├── content/               # or src/content/blog/ in Astro
+├── content/               # 或 Astro 中的 src/content/blog/
 │   ├── hello-world.md
 │   └── my-second-post.md
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml     # Automated build & deploy pipeline
+│       └── deploy.yml     # 自动化构建与部署管道
 ├── package.json
-└── astro.config.mjs       # or config.toml for Hugo
+└── astro.config.mjs       # 或 Hugo 的 config.toml
 ```
 
 ### 标准前台大师标题
@@ -49,16 +49,16 @@ my-blog-repo/
 
 ```markdown
 ---
-title: My First Article
-description: A short overview of the article for SEO and cards.
+title: 我的第一篇文章
+description: 针对搜索引擎优化（SEO）和信息卡片撰写的文章简要概述。
 date: 2026-10-14T10:00:00Z
 draft: false
 tags:
-  - technology
-  - blogging
+  - 技术
+  - 博客
 ---
 
-Your article content begins here...
+您的文章内容从这里开始……
 ```
 
 ---
@@ -84,41 +84,41 @@ Your article content begins here...
 在你的资源库中创建 `.github/workflows/dep.yml`
 
 ```yaml
-name: Deploy Website
+名称：部署网站
 
-on:
-  push:
-    branches:
+目标：
+  推送：
+    分支：
       - main
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+权限：
+  内容：读取
+  页面：写入
+  id-token：写入
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
+并发：
+  组："pages"
+  取消进行中的任务：false
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
+任务：
+  构建：
+    运行环境：ubuntu-latest
+    步骤：
+      - name: 检出代码库
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
+      - name: 配置 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
-      - name: Install dependencies
+      - name: 安装依赖项
         run: npm ci
 
-      - name: Build static site
+      - name: 构建静态网站
         run: npm run build
 
-      - name: Upload Pages artifact
+      - name: 上传 Pages 构建产物
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
@@ -130,7 +130,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Deploy to GitHub Pages
+      - name: 部署到 GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
 ```
