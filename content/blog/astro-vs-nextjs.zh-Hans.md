@@ -41,7 +41,7 @@ Astro站点的建造速度很快：除非您添加一个客户端，否则没有
 
 Astro的内容收藏在构建时以schemas为首饰，这是编辑网站的真正优势。下一步处理Markdown fine, 但内容层比较为 DIY 。
 
-Both consume **Markdown with YAML front matter** from your repository, so any Git based CMS publishes to either, from [LightCMS](/getting-started/) to the alternatives in this [comparison](/comparison/top-git-cms/).
+两者都支持从你的代码库中读取带有**YAML前置信息**的Markdown，因此任何基于Git的内容管理系统（CMS）都可以发布到这两者之一，从[LightCMS](/getting-started/)到本[对比](/comparison/top-git-cms/)中列出的其他选项。
 
 ## 生态系统和经历
 
