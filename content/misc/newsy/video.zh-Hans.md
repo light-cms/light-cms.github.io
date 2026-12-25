@@ -17,7 +17,7 @@ headless: false
 
 ## 支持多租期的新方法
 
-[![Newsy setup walkthrough](https://img.youtube.com/vi/sfjo6ZVgC9w/hqdefault.jpg)](https://www.youtube.com/watch?v=sfjo6ZVgC9w)
+[![Newsy 设置指南](https://img.youtube.com/vi/sfjo6ZVgC9w/hqdefault.jpg)](https://www.youtube.com/watch?v=sfjo6ZVgC9w)
 
 ## 早期行程
 
