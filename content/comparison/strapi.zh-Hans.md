@@ -47,4 +47,4 @@ Strapi和LightCMS既是开放源码，也可供自己管理，但是它们将内
 
 如果您需要内容 API 和结构化的关系内容，请选择Strapi。选择LightCMS，如果您想要一个简单的发布工作流程到静态站点。 Strapi给了你灵活性，但你在操作中为它付款。 LightCMS可以让您简单易懂，但当您的内容需要像数据一样查询时，它不是正确的工具。
 
-如果你正在创建一个博客或文档站点，我会开始简单。如果您真的需要API，您随时可以移动到无头CMS。反过来，将数据库形状的内容模型拖回到文件中通常更加困难。 See [LightCMS vs Payload CMS](/comparison/lightcms-vs-payload-cms) or [Git based CMS Explained](/blog/git-based-cms-explained/).
+如果你正在创建一个博客或文档站点，我会开始简单。如果您真的需要API，您随时可以移动到无头CMS。反过来，将数据库形状的内容模型拖回到文件中通常更加困难。参见《[LightCMS 与 Payload CMS](/comparison/lightcms-vs-payload-cms)对比》或《[基于 Git 的 CMS 详解](/blog/git-based-cms-explained/)》。
