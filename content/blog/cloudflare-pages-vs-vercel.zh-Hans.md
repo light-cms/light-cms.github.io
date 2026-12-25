@@ -19,7 +19,7 @@ taxonomies:
     - jamstack
 ---
 
-[Cloudflare Pages](https://pages.cloudflare.com) and [Vercel](https://vercel.com) are the two most common answers to "where do I host my static site for free?" 两者都从Git部署，提供免费SSL，并从全球边缘网络中服务。差异出现于**带宽政策、框架集成以及你的项目增长时发生的情况**。
+对于“在哪里可以免费托管我的静态网站？”这个问题，[Cloudflare Pages](https://pages.cloudflare.com) 和 [Vercel](https://vercel.com) 是最常见的两个答案。两者都从Git部署，提供免费SSL，并从全球边缘网络中服务。差异出现于**带宽政策、框架集成以及你的项目增长时发生的情况**。
 
 ---
 
@@ -53,7 +53,7 @@ Vercel 对每个合并请求的预览URL、部署的内部评论以及框架意�
 - 选择 **Cloudflare 页面** 用于博客、文档和内容站点，这些站点的带宽无限且成本最低。
 - 选择 **Vercel** 用于类似应用程序的项目、团队预览工作流和深层框架集成。
 
-For a full comparison including GitHub Pages, Netlify, and Deno Deploy, see [top static site hosting platforms](/misc/top-static-site-hosting/). 一旦选择您的主机，[配置您的资源库和 CI/CD](/blog/configuring-your-repository-cicd/)，所以每次发布的帖子都会自动部署。
+如需查看包括 GitHub Pages、Netlify 和 Deno Deploy 在内的全面对比，请参阅 [顶级静态网站托管平台](/misc/top-static-site-hosting/)。一旦选择您的主机，[配置您的资源库和 CI/CD](/blog/configuring-your-repository-cicd/)，所以每次发布的帖子都会自动部署。
 
 ---
 
