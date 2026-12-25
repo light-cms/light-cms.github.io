@@ -35,7 +35,7 @@ slug: 过度审查后部署平台
 
 如果您已经在辩论和讨论后选择了静态站点生成器。所有都可以从其中任何一个站点快速部署，只需确保您的站点包含一个文件 `CNAME` 与我们相同的域名是 `博客。 ightcms.me`
 
-If making a portfolio site you may love to have `example.com`  —-&gt; your site
+如果要制作一个作品集网站，你可能会喜欢使用`example.com` —-&gt; 作为你的网站
 
 但转让一个顶级域名
 
@@ -46,7 +46,7 @@ If making a portfolio site you may love to have `example.com`  —-&gt; your sit
 | www | 名称    | 您可以使用CNAME记录将www 子域委托给一个服务。 |
 
 
-If you still prefer this approach, you can use a workaround by redirecting the apex domain (example.com) to [www.example.com](http://www.example.com).
+如果您仍然更倾向于这种方法，可以采用一种变通方案，即将顶级域名（example.com）重定向到[www.example.com](http://www.example.com)。
 
 ```bash
 .
