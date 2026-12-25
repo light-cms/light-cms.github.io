@@ -68,9 +68,9 @@ mise deps
 #### 4. Configure the GitHub App
 
 1. 在您的浏览器中打开 [http://localhost:3000](http://localhost:3000)。
-2. If you need to expose your local server, use a tunneling service such as [ngrok](https://ngrok.com),
-  [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/),
-  or SSH tunneling via [localhost.run](http://localhost.run/):
+2. 如果您需要将本地服务器对外公开，请使用隧道服务，例如 [ngrok](https://ngrok.com)、
+  [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/)、
+  或者通过 [localhost.run](http://localhost.run/) 建立 SSH 隧道：
 
 ```bash
 ssh -R 80:localhost:3000 localhost.run
