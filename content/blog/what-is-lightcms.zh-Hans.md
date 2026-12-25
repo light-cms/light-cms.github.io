@@ -101,4 +101,4 @@ taxonomies:
 
 ### 这与WordPress有何不同？
 
-WordPress 在 MySQL 中存储内容，请求时使用 PHP 打开页面。 [LightCMS](https://lightcms.me) 写入一个 CDN 可以服务的静态文件。 For a deeper comparison, see [static vs dynamic sites](/blog/static-vs-dynamic/) and [WordPress alternatives](/blog/wordpress-alternatives/).
+WordPress 在 MySQL 中存储内容，请求时使用 PHP 打开页面。 [LightCMS](https://lightcms.me) 写入一个 CDN 可以服务的静态文件。如需更深入的比较，请参阅[静态网站与动态网站](/blog/static-vs-dynamic/)和[WordPress的替代方案](/blog/wordpress-alternatives/)。
