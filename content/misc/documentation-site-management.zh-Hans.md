@@ -38,4 +38,4 @@ slug: 文件场地管理
 - 在 CI 中检查了损坏的链接和过时的命令。
 - 作者可以更新文档而不需要本地开发者设置。
 
-For related reading, see [Hugo vs Astro Starlight](/blog/hugo-vs-astro-starlight/), [What Is Front Matter?](/blog/what-is-front-matter/), and [Git Based CMS vs Traditional CMS](/blog/git-cms-vs-traditional-cms/).
+相关阅读请参见《[Hugo 与 Astro Starlight](/blog/hugo-vs-astro-starlight/) 对比》、[《什么是前言？》](/blog/what-is-front-matter/)以及[《基于 Git 的内容管理系统与传统内容管理系统》](/blog/git-cms-vs-traditional-cms/)。
