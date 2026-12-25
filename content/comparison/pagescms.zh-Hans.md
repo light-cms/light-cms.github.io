@@ -44,4 +44,4 @@ slug: 页码
 
 对于已经在Git中使用Markdown 的团队来说，迁移往往是可能的，没有移动内容。主要工作是绘制田地、媒体路径和编辑工作流程。
 
-See [LightCMS vs Pages CMS](/comparison/2026-10-15-lightcms-vs-pagescms) and [Top Git based CMS Platforms](/comparison/top-git-cms).
+参见《[LightCMS 与 Pages CMS](/comparison/2026-10-15-lightcms-vs-pagescms)对比》以及《[基于 Git 的顶级 CMS 平台](/comparison/top-git-cms)》。
