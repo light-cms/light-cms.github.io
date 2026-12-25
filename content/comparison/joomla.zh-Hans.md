@@ -20,7 +20,7 @@ tags:
   - astro
 ---
 
-[LightCMS](https://www.lightcms.me/) And [Joomla](https://www.joomla.org/) Represents different CMS models. [LightCMS](https://www.lightcms.me/) 支持基于Git 的静态站点发布带有Markdown内容的静态站点。 [Joomla](https://www.joomla.org/) 是使用php构建的传统CMS，它存储在数据库中的内容，并通过服务器上的应用程序渲染页面。
+[LightCMS](https://www.lightcms.me/)和[Joomla](https://www.joomla.org/)代表了不同的 CMS 模式。 [LightCMS](https://www.lightcms.me/) 支持基于Git 的静态站点发布带有Markdown内容的静态站点。 [Joomla](https://www.joomla.org/) 是使用php构建的传统CMS，它存储在数据库中的内容，并通过服务器上的应用程序渲染页面。
 
 ![闪光](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-4f769c.webp)
 
@@ -42,4 +42,4 @@ tags:
 
 [LightCMS](https://www.lightcms.me/) 当项目大多是一个出版物时让人感觉到。如果你想要静态送货、较低的运行时复杂性和存储在git中的内容，较轻的设置更容易管理。
 
-[Joomla](https://www.joomla.org/) 可以处理动态cms 需求，但你可以进行维护和安全工作。 [LightCMS](https://www.lightcms.me/) 保持发布简单，但它不会用多个扩展替换动态CMS。 See [LightCMS](https://www.lightcms.me/) [vs drupal](/comparison/lightcms-vs-drupal) and [git based cms explained](/blog/gitbased-cms-explained/).
+[Joomla](https://www.joomla.org/) 可以处理动态cms 需求，但你可以进行维护和安全工作。 [LightCMS](https://www.lightcms.me/) 保持发布简单，但它不会用多个扩展替换动态CMS。参见《[LightCMS](https://www.lightcms.me/) [与 Drupal](/comparison/lightcms-vs-drupal)对比》及《[基于 Git 的 CMS 详解](/blog/gitbased-cms-explained/)》。
