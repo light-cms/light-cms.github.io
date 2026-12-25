@@ -31,7 +31,7 @@ taxonomies:
 - **[Hugo](https://gohugo.io)**: 数千页构建在几秒钟内，适合大型出版物。
 - **[Eleventy](https://www.11ty.dev)**：最小、灵活、可选框架。
 
-Read the full comparison in [Astro vs Hugo](/blog/astro-vs-hugo-which-static-site-generator-should-you-use-in-2026/), or start from [static sites vs dynamic sites](/blog/static-vs-dynamic/) if you want to understand why this architecture wins.
+请阅读 [Astro 与 Hugo 的对比](/blog/astro-vs-hugo-which-static-site-generator-should-you-use-in-2026/) 了解完整内容，或者从 [静态网站与动态网站](/blog/static-vs-dynamic/) 开始阅读，以了解为何这种架构更胜一筹。
 
 ## 第 2 步：在Markdown中写入内容
 
@@ -65,7 +65,7 @@ Markdown 是纯文本：它不会旋转，不能被困在专利数据库中，�
 
 这是大多数指南跳过的步骤。如果发布需要打开终端，您将停止写入。
 
-基于 **Git 的 CMS** 像 [LightCMS](https://lightcms.me) 给您一个基于浏览器的视觉编辑器 (图像, 格式化、前缀事项)并将每个已发布的帖子提交给您的仓库，作为清理Markdown。您的 CI/CD 管道完成其余工作。 See [Git based CMS vs traditional CMS](/blog/git-cms-vs-traditional-cms/) for why this beats the WordPress route.
+基于 **Git 的 CMS** 像 [LightCMS](https://lightcms.me) 给您一个基于浏览器的视觉编辑器 (图像, 格式化、前缀事项)并将每个已发布的帖子提交给您的仓库，作为清理Markdown。您的 CI/CD 管道完成其余工作。关于为何这种方案优于使用 WordPress 的方案，请参阅 [基于 Git 的 CMS 与传统 CMS 的对比](/blog/git-cms-vs-traditional-cms/)。
 
 ## 第 5 步：放大它
 
@@ -74,7 +74,7 @@ Markdown 是纯文本：它不会旋转，不能被困在专利数据库中，�
 - 按计划发布。搜索奖励稳定输出。
 - 写下您曾经搜索过的帖子；特定问题排名最佳。
 - 快速页面和优质核心Web Vitals(与静态设置一起构建)是直接排序因素。
-- Turn posts into a newsletter so readers can follow you without an algorithm in between, which [automated newsletters with Newsy](/blog/newsletter-email-automation/) covers.
+- 将帖子转化为电子报，这样读者就能绕过算法的干扰直接关注你，相关内容在[Newsy的自动化电子报](/blog/newsletter-email-automation/)中有所介绍。
 
 ---
 
@@ -89,8 +89,7 @@ Markdown 是纯文本：它不会旋转，不能被困在专利数据库中，�
 
 您可以以域名的价格运行一个严肃的出版物。
 
-第四栏没有人列表：能源。一个来自缓存边缘节点的静态博客排放出数据库驱动站点CO2的一小部分。 因此，在一片鞋子上发表和以可持续的方式发表是同一决定。
-More in [Static Sites and CO2](/blog/greener-web-static-sites/).
+第四栏没有人列表：能源。一个来自缓存边缘节点的静态博客排放出数据库驱动站点CO2的一小部分。 因此，在一片鞋子上发表和以可持续的方式发表是同一决定。更多内容请参见 [静态网站与二氧化碳](/blog/greener-web-static-sites/)。
 
 ---
 
