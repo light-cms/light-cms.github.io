@@ -115,4 +115,4 @@ taxonomies:
 
 ---
 
-Further reading: [the Lightcms copilot](/blog/lightcms-ai-copilot/), [voice-to-text dictation](/blog/lightcms-voice-to-text/), and [how to start a blog](/blog/how-to-start-a-blog/) if you are setting the whole thing up from scratch.
+延伸阅读：[LightCMS Copilot](/blog/lightcms-ai-copilot/)、[语音转文字功能](/blog/lightcms-voice-to-text/)，以及[如何创建博客](/blog/how-to-start-a-blog/)——如果你是从零开始搭建的话。
