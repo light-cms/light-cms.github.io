@@ -62,4 +62,4 @@ Zine 需要自己的内容格式，包括 [SuperMD](https://zine-ssg.io/docs/sup
 
 - 如果您想尝试一些字母。
 
-[Try the templates from our org for more information.](https://github.com/light-cms)
+[如需了解更多信息，请试用我们组织提供的模板。](https://github.com/light-cms)
