@@ -110,7 +110,7 @@ interest - _index.md
 
 Markdown 文件目录需要一个文本编辑器，它仍将在 20 年内打开. 不论该链中任何工具会发生什么情况。对于那些旨在超越其写入的平台的内容，这就是风险管理而不是鼻子基。
 
-相同的前提运行于每个基于 Git 的 CMS: [LightCMS](/blog/what-is-lightcms/) 添加写入表面，且存储库保持永久性。 See [drafts, revisions, and rollbacks](/blog/lightcms-drafts-and-versioning/) for the workflow in detail.
+相同的前提运行于每个基于 Git 的 CMS: [LightCMS](/blog/what-is-lightcms/) 添加写入表面，且存储库保持永久性。有关工作流的详细信息，请参阅 [草稿、修订和回滚](/blog/lightcms-drafts-and-versioning/)。
 
 #### 常见问题
 
@@ -138,4 +138,4 @@ Markdown 文件目录需要一个文本编辑器，它仍将在 20 年内打开.
 
 ---
 
-Related: [what is a Git based CMS?](/blog/git-based-cms-explained/), [front matter explained](/blog/what-is-front-matter/), and [version control for writers](/blog/lightcms-drafts-and-versioning/).
+相关阅读：[什么是基于 Git 的内容管理系统？](/blog/git-based-cms-explained/)、[前置信息详解](/blog/what-is-front-matter/) 以及 [写作者如何进行版本控制](/blog/lightcms-drafts-and-versioning/)。
