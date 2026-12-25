@@ -33,4 +33,4 @@ LightCMS和 [Ghost](https://ghost.org/) 都支持发布，但它们是为了不�
 
 当您的站点主要是内容时，LightCMS是更好的。你在Git里得到Markdown ，静态送货和一个更简单的设置。您可以为新闻通讯或会员而支持外部服务，但您将自己做这种集成。
 
-所以问题很简单：您是在经营一个出版物还是在经营一个观众业务？ See [LightCMS vs WordPress](/comparison/lightcms-vs-wordpress) and [Best CMS for Static Sites](/blog/best-cms-for-static-sites/).
+所以问题很简单：您是在经营一个出版物还是在经营一个观众业务？参见《[LightCMS 与 WordPress 对比](/comparison/lightcms-vs-wordpress)》和[《静态网站的最佳 CMS》](/blog/best-cms-for-static-sites/)。
