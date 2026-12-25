@@ -86,7 +86,7 @@ Configuration, 数据样式值
 | **Zola**                | Tera                | 单个二进制电池包含                         |
 | **SvelteKit / Next.js** | React/Svelte        | 成长为应用程序的站点                        |
 
-The full survey is in [best static site generators](/blog/best-static-site-generators/). 所有他们都消耗相同的输入：标记前缀。
+完整的调查报告请见[最佳静态网站生成器](/blog/best-static-site-generators/)。所有他们都消耗相同的输入：标记前缀。
 
 ---
 
