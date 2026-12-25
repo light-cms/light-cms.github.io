@@ -41,7 +41,7 @@ extra:
 - **Starter templates:** [github.com/light-cms](https://github.com/light-cms/)
 - **通讯工具：** [Newsy](https://github.com/light-cms/newsy)
 - **X (Twitter)：** [@LightCms5](https://x.com/LightCms5)
-- **Bluesky:** [@lightcms.bsky.social](https://bsky.app/profile/lightcms.bsky.social)
+- **Bluesky：** [@lightcms.bsky.social](https://bsky.app/profile/lightcms.bsky.social)
 - **Discord:** [https://discord.gg/HwNd6SufRT](https://discord.gg/HwNd6SufRT)
 - **消息我们：** [https://app.youform.com/forms/smwrhikc](https://app.youform.com/forms/smwrhikc)
 
