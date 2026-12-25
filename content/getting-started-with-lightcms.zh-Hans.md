@@ -22,17 +22,17 @@ taxonomies:
 
 - **一个作者第一编辑器。** LightCMS 使用 [Tiptap](https://tiptap.dev) WYSIWYG 编辑器，因此格式化感觉像一个文档应用而不是代码编辑器。
 - **是一个 AI 副本。** 起草、重写和修复语法而不留下编辑器。
-- **Voice dictation.** Speak a draft and transcription turns it into Markdown.
-- **Light and dark themes.** Read and write in the theme you prefer.
-- **Newsletters without a third-party service.** [Newsy](https://github.com/light-cms/newsy) turns each newly published post into a GitHub announcement your readers can subscribe to.
+- **语音输入。**说出草稿内容，转录功能会将其转换为 Markdown 格式。
+- **浅色和深色主题。**您可以根据喜好选择主题进行阅读和写作。
+- **无需第三方服务即可发送电子报。** [Newsy](https://github.com/light-cms/newsy)会将每篇新发布的文章转换为 GitHub 公告，供您的读者订阅。
 
 您的内容以Markdown 的身份停留在您的仓库中，头部事项。它保存着历史，因此每一种变化都是可以审查、可审计和可逆转的。
 
 ## 它的工作方式
 
 1. **使用您的 GitHub 帐户登录**
-2. **Choose a repository.** Install the LightCMS app on the repo that holds your site. 它适用于在Markdown文件中使用前缀的静态站点发电机。
-3. **Write.** The editor handles formatting and uploads images as you add them.
+2. **选择一个仓库。**在存放您网站的仓库上安装 LightCMS 应用。它适用于在Markdown文件中使用前缀的静态站点发电机。
+3. **开始撰写。**编辑器会在您添加图片时自动处理格式并上传图片。
 4. **出版。** LightCMS 将更改提交给您的资源库。您的 CI/CD 管道构建并部署到您选择的主机：GitHub 页面、Cloudflare页面、Netlify、Vercel、 [浪费。 h](https://surge.sh)或任意S3兼容的对象存储。
 
 ## 阅读下一页
