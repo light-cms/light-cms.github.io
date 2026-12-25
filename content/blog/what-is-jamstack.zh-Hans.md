@@ -41,7 +41,7 @@ taxonomies:
 - **Security**：在服务路径上没有任何生产数据库或管理员运行时间。
 - **成本**：内容站点适合于免费主机层次。
 - **复原力**：静态文件不会在加载时崩溃；流量跳跃是 CDN 的自然状态。
-- **Sustainability**: Cached, compute-free page serving emits far less energy per view (see [Static Sites and CO2](/blog/greener-web-static-sites/)).
+- **可持续性**：缓存的、无需计算的页面提供方式，每浏览一次消耗的能源要少得多（参见[静态网站与二氧化碳](/blog/greener-web-static-sites/)）。
 - **Portability**: Markup 是文件; 文件可以移动。
 
 ## 自Hype以来发生了什么变化
@@ -54,7 +54,7 @@ taxonomies:
 ## 练习中的 Jamstack 配方
 
 1. 选择一个生成器：[Astro、Hugo或朋友](/blog/best-static-site-generators/)。
-2. Store content as Markdown in GitHub, edited through a Git based CMS ([why it beats a database](/blog/git-cms-vs-traditional-cms/)).
+2. 将内容以 Markdown 格式存储在 GitHub 中，并通过基于 Git 的内容管理系统进行编辑（[为何它比数据库更胜一筹](/blog/git-cms-vs-traditional-cms/)）。
 3. 在边缘平台上的主机：[Cloudflare页面与Vercel](/blog/cloudflare-pages-vs-vercel/)或[完全托管舍入](/misc/top-static-site-hosting/)。
 4. 仅在他们赚取收入的情况下添加动态功能：表格、函数和 API。
 
