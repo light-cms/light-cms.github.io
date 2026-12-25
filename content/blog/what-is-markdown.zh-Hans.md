@@ -56,21 +56,21 @@ console.log("hello, web");
 ```
 ````
 
-That covers the vast majority of real-world writing. Tables, task lists, and footnotes round out the extended syntax that GitHub-flavored Markdown adds.
+这涵盖了绝大多数实际写作场景。表格、任务列表和脚注则完善了 GitHub 风格 Markdown 所添加的扩展语法。
 
-## The Missing Piece: Front Matter
+## 缺失的一环：前置信息
 
-Static sites add a small metadata header to each file:
+静态网站会在每个文件中添加一个简短的元数据头部：
 
 ```markdown
 ---
-title: My First Post
+title: 我的第一篇博文
 date: 2026-10-14T10:00:00Z
 tags:
-  - blogging
+  - 博客
 ---
 
-The article begins here.
+文章从这里开始。
 ````
 
 这个YAML前事物是CMS居住的地方：标题、日期、草案和分类法与Markdown body一起乘坐。
