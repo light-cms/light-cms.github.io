@@ -46,8 +46,8 @@ PostgreSQL，配置环境变量和部署。
   [Supabase](https://supabase.com) 或 [Nile](https://thenile.dev) 运作良好。请参阅
   [awesome-free-postgres](https://github.com/alexeyfv/awesome-free-postgres) 免费选项。
 - **GitHub 帐户**: 需要注册 GitHub 应用程序。
-- **SMTP provider** (for magic links): If you have a domain then [Resend](https://resend.com) will be having an awesome experience,
-  if not then [Zoho Mail](https://www.zoho.com/mail) remember to create a app password.
+- **SMTP 提供商**（用于魔法链接）：如果您拥有自己的域名，那么使用 [重新发送](https://resend.com) 将会获得绝佳的体验，
+  如果您没有域名，则可使用 [Zoho Mail](https://www.zoho.com/mail)，请记得创建一个应用密码。
 
 > **TLS 是强制性的。** 应用程序连接到 PostgreSQL 与 \`ssl : "require"。没有启用TLS的本地PostgreSQL 实例
 > 将被拒绝，因此使用托管数据库或在您自己的服务器上配置TL。
@@ -128,19 +128,19 @@ mise 运行机器人
 
 ```bash
 # ---------------------------------------------------------------------------
-# Authentication (Better Auth)
+# 身份验证（Better Auth）
 # ---------------------------------------------------------------------------
 BETTER_AUTH_SECRET="<output of: openssl rand -hex 32>"
-# Public URL of this instance. Must match the URL users visit.
+# 该实例的公共 URL。必须与用户访问的 URL 一致。
 BETTER_AUTH_URL="http://localhost:5173"
 
 # ---------------------------------------------------------------------------
-# Database (PostgreSQL, TLS required)
+# 数据库（PostgreSQL，需启用 TLS）
 # ---------------------------------------------------------------------------
 DATABASE_URL="postgresql://user:password@host:5432/lightcms?sslmode=require"
 
 # ---------------------------------------------------------------------------
-# GitHub App
+# GitHub 应用
 # ---------------------------------------------------------------------------
 GITHUB_APP_ID="123456"
 GITHUB_CLIENT_ID="Iv1.xxxxxxxxxxxx"
@@ -151,8 +151,8 @@ GITHUB_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----
 -----END RSA PRIVATE KEY-----"
 ```
 
-`GITHUB_PRIVATE_KEY` 是PEM 的全部内容。 Keep the line breaks and wrap the value in double quotes, which is how
-the Probot wizard writes it.
+`GITHUB_PRIVATE_KEY` 是PEM 的全部内容。请保留换行符，并将值用双引号括起来，这正是
+中Probot向导的写法。
 
 ### 开发所需的
 
@@ -170,13 +170,13 @@ PUBLIC_POSTHOST="https://us.i.posthog.com"
 
 ```bash
 MAIL_HOST="smtp.resend.com"
-# Defaults to 587 when omitted
+# 若省略，默认为 587
 MAIL_PORT="465"
-# "true", "1", "yes" or "on" enables implicit TLS. When omitted, TLS is enabled only for port 465.
+# 设置为 "true"、"1"、"yes" 或 "on" 可启用隐式 TLS。 如果省略，则仅对端口 465 启用 TLS。
 MAIL_SECURE="1"
 MAIL_USER="resend"
 MAIL_PASS="<smtp-password-or-api-key>"
-MAIL_FROM="LightCMS <noreply@yourdomain.com>"
+MAIL_FROM="LightCMS<noreply@yourdomain.com>"
 ```
 
 ### 可选：AI 复制器
@@ -201,7 +201,7 @@ OPEN_AI_MODEL="gpt-4o-mini"
 ```bash
 SPEECH_API_KEY="<api-key>"
 SPEECH_MODEL="whisper-1"
-# Base URL of the provider. Omit it to use the OpenAI default.
+# 提供商的基准 URL。若省略此项，则使用 OpenAI 的默认值。
 SPEECH_ENDPOINT="https://api.openai.com/v1"
 ```
 
@@ -278,7 +278,7 @@ bun 运行开发
 
 ![imagebot](https://i.ibb.co/Jw1bjLrr/image.png)
 
-![permissions detailed](https://i.ibb.co/0p7tk88V/image.png)
+![权限详情](https://i.ibb.co/0p7tk88V/image.png)
 
 [LightCMS](https://lightcms.me现在可在 `http://localhost:5173`上查找。设置 `BETTER_AUTH_URL` 为此地址，并首次使用 GitHub 登录。
 
