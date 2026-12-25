@@ -33,6 +33,6 @@ slug: lume-cms
 
 ## [Lume](https://lume.land/) 和内容编辑
 
-[Lume](https://lume.land/) handles site generation, not content editing. 如果作者需要一个浏览器中的接口， 对 [Lume](https://lume.land/) 与基于 Git 的 CMS 将Markdown 或兼容的内容文件提交到资源库中。
+[Lume](https://lume.land/)负责网站生成，而非内容编辑。如果作者需要一个浏览器中的接口， 对 [Lume](https://lume.land/) 与基于 Git 的 CMS 将Markdown 或兼容的内容文件提交到资源库中。
 
 关于更广泛的 SSG 比较，请参阅 [2026](/blog/best-static-site-generators/) 和 [Eventy vs. Astro](/blog/eleventy-vs-astro/)。
