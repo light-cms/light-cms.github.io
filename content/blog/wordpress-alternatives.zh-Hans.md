@@ -36,7 +36,7 @@ taxonomies:
 当代答案反转模型：**内容在 Git 仓库中作为Markdown文件存档**， 一个静态站点生成器在构建时间将它们变成HTML，CDN为结果服务。基于 Git 的 CMS 提供了期望的 WordPress 友好编辑层用户，没有数据库。
 
 - [静态站点与动态站点](/blog/static-vs-dynamic/) 解释了架构。
-- [Git based CMS vs traditional CMS](/blog/git-cms-vs-traditional-cms/) explains the content layer.
+- [基于 Git 的 CMS 与传统 CMS 的对比](/blog/git-cms-vs-traditional-cms/) 解释了内容层。
 
 ## 最佳WordPress 替代方法
 
@@ -53,7 +53,7 @@ taxonomies:
 
 ## 1. LightCMS
 
-[LightCMS](/getting-started/是直接回答“我想要WordPress更容易，但没有WordPress的问题。”)你获得一个图像、 格式化和前缀的Tip点击编辑器；发布干净的Markdown 到你的GitHub 仓库；你的静态站点重建自己。 Extras WordPress charges plugins for are built in: an AI drafting copilot, voice-to-text transcription, and [newsletter dispatch](/blog/newsletter-email-automation/). [Self-host it](/blog/selfhost/) on any Node.js host. Apache 2.0 许可，核心永远免费。
+[LightCMS](/getting-started/是直接回答“我想要WordPress更容易，但没有WordPress的问题。”)你获得一个图像、 格式化和前缀的Tip点击编辑器；发布干净的Markdown 到你的GitHub 仓库；你的静态站点重建自己。 WordPress 通常需要付费才能使用的附加功能已内置其中：AI 写作助手、语音转文字转录以及 [新闻通讯发送](/blog/newsletter-email-automation/)。[自行托管](/blog/selfhost/) 在任何 Node.js 主机上。 Apache 2.0 许可，核心永远免费。
 
 ## 2. 幽灵：
 
@@ -65,7 +65,7 @@ taxonomies:
 
 ## 4–6. 基于 Git 的字段
 
-[Decap CMS](/comparison/netlifycms/), [Pages CMS](/comparison/pagescms/), and [TinaCMS](/comparison/pagescms/) all commit Markdown to your repository with different editing philosophies, surveyed in [Git based CMS platforms compared](/comparison/top-git-cms/) and [Netlify CMS alternatives](/comparison/netlifycms/).
+[Decap CMS](/comparison/netlifycms/)、[Pages CMS](/comparison/pagescms/) 和 [TinaCMS](/comparison/pagescms/) 均会将 Markdown 提交到你的代码仓库，但各自采用的编辑理念各不相同，相关内容可在 [基于 Git 的 CMS 平台对比](/comparison/top-git-cms/) 和 [Netlify CMS 的替代方案](/comparison/netlifycms/) 中查阅。
 
 ## 绿色加成
 
@@ -89,4 +89,4 @@ WordPress 核心是维护的，但它的曝光(管理面板、插件、数据库
 
 ### 离开WordPress时我会丢失SEO吗？
 
-否。静态站点通常加载更快，您可以完全控制语义的 HTML 和结构化数据。 See [Git based CMS and SEO](/blog/git-cms-vs-traditional-cms/).
+否。静态站点通常加载更快，您可以完全控制语义的 HTML 和结构化数据。参见 [基于 Git 的内容管理系统与搜索引擎优化](/blog/git-cms-vs-traditional-cms/)。
