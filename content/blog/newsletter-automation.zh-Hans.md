@@ -29,19 +29,19 @@ slug: 通讯自动化
 Newsy 将GitHub 存储库中的发布事件与订阅线程连接起来。下面的工作流程描述了预定的模型；对照目前的Newsys实施情况核实每一步，然后将其作为产品文件处理。
 
 ```text
-Writer publishes in LightCMS
+作者在 LightCMS 上发布文章
  │
  ▼
- Commit pushed to GitHub repository
+ 将提交推送到 GitHub 仓库
  │
  ▼
-Newsy detects a new or newly published post
+Newsy 检测到一篇新文章或新发布的文章
  │
  ▼
-Newsy posts a comment to a designated announcement issue
+Newsy 在指定的公告问题上发表评论
  │
  ▼
-GitHub notifies users subscribed to that issue
+GitHub 向订阅该问题的用户发送通知
 ```
 
 ### 交货步骤
