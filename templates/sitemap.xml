@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {%- set langs = ["de", "es", "fr", "pt-BR", "ru", "zh-Hans"] -%}
+    {%- set sections = ["", "blog", "blog-by-language", "comparison", "gallery", "misc", "tags"] -%}
+    {%- set all_langs = ["en", "de", "es", "fr", "pt-BR", "ru", "zh-Hans"] -%}
+    {%- for l in all_langs -%}
+        <!-- {{ l }} -->
+        {%- for e in entries -%}
+            {%- set path = e.permalink | replace(from="https://blogs.lightcms.me/", to="") -%}
+            {%- set segs = path | split(pat="/") -%}
+            {%- set first = segs | first -%}
+            {%- set is_lang = first in langs -%}
+            {%- set entry_lang = "en" -%}
+            {%- set skip = false -%}
+            {%- set second = "" -%}
+            {%- set nonempty = 0 -%}
+            {%- set is_index = false -%}
+            {%- if is_lang -%}
+                {%- set second = segs[1] | default(value="") -%}
+                {%- set _len = segs | length -%}
+                {%- set nonempty = _len - 1 -%}
+                {%- set is_index = second in sections -%}
+                {%- if is_index and nonempty <= 2 -%}
+                    {%- set skip = true -%}
+                {%- endif -%}
+                {%- set entry_lang = first -%}
+            {%- endif -%}
+            {%- if skip -%}{%- continue -%}{%- endif -%}
+            {%- if entry_lang == l -%}
+    <url>
+        <loc>{{ e.permalink | escape_xml | safe }}</loc>
+        {%- if e.updated %}
+        <lastmod>{{ e.updated }}</lastmod>
+        {%- endif %}
+    </url>
+            {%- endif -%}
+        {%- endfor -%}
+    {%- endfor -%}
+</urlset>

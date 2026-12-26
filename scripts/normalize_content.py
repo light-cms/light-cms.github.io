@@ -20,7 +20,7 @@ BOOL_WORDS = {
     "true": "true",
 }
 
-FIELDS_TO_SYNC = ("draft", "date", "updated")
+FIELDS_TO_SYNC = ("draft", "date", "updated", "template", "page_template")
 
 RAW_INNER_RE = re.compile(r"\{% raw %\}(.*?)\{% endraw %\}", re.S)
 FENCED_BLOCK_RE = re.compile(r"```[^\n]*\n.*?```", re.S)

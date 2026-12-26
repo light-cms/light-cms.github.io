@@ -322,9 +322,9 @@ hr::after {
 #site-nav .nav-row {
 	display: grid;
 	position: relative;
-	grid-template-columns: auto minmax(0, 1fr) auto;
+	grid-template-columns: max-content minmax(0, 1fr) max-content;
 	align-items: center;
-	gap: clamp(1rem, 3vw, 2.5rem);
+	gap: clamp(0.5rem, 2vw, 1.5rem);
 	min-height: 4.5rem;
 }
 
@@ -355,6 +355,7 @@ hr::after {
 	gap: 0.42rem;
 	min-height: 44px;
 	color: var(--ink);
+	white-space: nowrap;
 	font-family: var(--font-display);
 	font-size: 1.28rem;
 	font-weight: 700;
@@ -387,12 +388,17 @@ hr::after {
 }
 
 #site-nav .nav-links {
-	justify-content: flex-end;
+	flex-wrap: nowrap;
+	justify-content: center;
 	gap: 0.15rem;
+	min-width: 0;
 }
 
 #site-nav .nav-actions {
+	flex: 0 0 auto;
 	gap: 0.2rem;
+	min-width: 0;
+	max-width: 100%;
 }
 
 #site-nav :is(.nav-links, .nav-actions) > li {
@@ -405,6 +411,9 @@ hr::after {
 #site-nav .nav-links a,
 #site-nav .nav-links summary {
 	display: inline-flex;
+	white-space: nowrap;
+	word-break: normal;
+	overflow-wrap: normal;
 	align-items: center;
 	justify-content: center;
 	min-height: 44px;
@@ -1758,7 +1767,7 @@ figcaption {
 
 @media (max-width: 900px) {
 	#site-nav .nav-row {
-		grid-template-columns: 1fr auto;
+		grid-template-columns: minmax(0, 1fr) auto;
 		gap: 0 1rem;
 		padding: 0.55rem 0 0.4rem;
 	}
@@ -1773,9 +1782,11 @@ figcaption {
 	}
 
 	#site-nav .nav-links {
+		display: grid;
 		grid-column: 1 / -1;
 		grid-row: 2;
-		justify-content: flex-start;
+		grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr));
+		justify-content: stretch;
 		gap: 0;
 		border-top: 1px solid var(--rule);
 	}
@@ -1810,6 +1821,11 @@ figcaption {
 		font-size: 1rem;
 	}
 
+	#site-nav .nav-links a,
+	#site-nav .nav-links summary {
+		white-space: normal;
+	}
+
 	#main-content {
 		padding-top: 2.75rem;
 		padding-bottom: 4.5rem;
@@ -1820,7 +1836,6 @@ figcaption {
 	}
 
 	#site-nav .nav-links {
-		display: grid;
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		width: 100%;
 	}

@@ -56,7 +56,7 @@
 			{%- endfor %}
 		</div>
 		{%- endif %}
-		{%- set trans = page.translations | default(value=[], true) -%}
+		{%- set trans = page.translations | default(value=[]) -%}
 		{%- if trans | length > 0 -%}
 		<div class="article-translations">
 			<p class="article-translations-label">{{ <translate key="other_languages" default="Other languages" language_strings /> }}</p>

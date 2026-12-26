@@ -1,62 +1,26 @@
-{%- set source_path = '' -%}
 {%- if page is defined -%}
-  {%- set source_path = 'content/' ~ page.relative_path -%}
+	{%- set trans = page.translations -%}
 {%- elif section is defined -%}
-  {%- set source_path = 'content/' ~ section.relative_path -%}
-{%- endif -%}
-
-{#- Keep the existing image extraction from the raw source. -#}
-{%- set image_pattern = `(?ms)\A(?:---|\+\+\+)\r?\n.*?^image:[ \t]*(?:[>|][+-]?[ \t]*\r?\n[ \t]*|['"]?)([^\r\n'\"#]+?)[ \t]*(?:\r?\n|['"]|$).*\z` -%}
-{%- if source_path -%}
-  {%- set raw_source = load_data(path=source_path, format='plain') -%}
+	{%- set trans = section.translations -%}
 {%- else -%}
-  {%- set raw_source = '' -%}
+	{%- set trans = [] -%}
 {%- endif -%}
-{%- if raw_source is matching(pat=image_pattern) -%}
-  {%- set card_image = raw_source | regex_replace(pattern=image_pattern, rep='$1') -%}
-  {%- if card_image is matching(pat='^https?://') -%}
-    {{ card_image }}
-  {%- else -%}
-    {{ get_url(path=card_image) }}
-  {%- endif -%}
-{%- elif config.extra.og_image is defined -%}
-  {{ get_url(path=config.extra.og_image) }}
-{%- else -%}
-  {{ get_url(path='og-image.png') }}
-{%- endif -%}
-
-{#- Translation grouping helpers (A + B + C). -#}
-{%- if page is defined -%}
-  {%- set trans = page.translations -%}
-{%- elif section is defined -%}
-  {%- set trans = section.translations -%}
-{%- else -%}
-  {%- set trans = [] -%}
-{%- endif -%}
-{%- set trans = trans | default(value=[], true) -%}
+{%- set trans = trans | default(value=[]) -%}
 {%- set current_lang = lang | default(value=config.default_language) -%}
 
-{#- A) Other-language links for the current page/section. -#}
+{#- Other-language links for the current page/section. -#}
 {%- if trans | length > 1 -%}
 <ul class="translation-links" lang="{{ current_lang | escape }}">
-  {%- for t in trans -%}
-    {%- set t_lang = t.lang | default(value=config.default_language) -%}
-    {%- if t_lang == current_lang -%}{%- continue -%}{%- endif -%}
-    {%- set other_strings = load_data(path="i18n/" ~ t_lang ~ ".toml", required=false) -%}
-    {%- set other_strings = other_strings or {} -%}
-    {%- set lang_label = <translate key="language_name" default={t_lang} language_strings={other_strings} /> -%}
-    <li><a href="{{ t.permalink | safe }}" lang="{{ t_lang | escape }}">{{ lang_label }}</a></li>
-  {%- endfor -%}
+	{%- for t in trans -%}
+		{%- set t_lang = t.lang | default(value=config.default_language) -%}
+		{%- if t_lang == current_lang -%}{%- continue -%}{%- endif -%}
+		{%- set other_strings = load_data(path="i18n/" ~ t_lang ~ ".toml", required=false) -%}
+		{%- set other_strings = other_strings or {} -%}
+		{%- set lang_label = <translate key="language_name" default={t_lang} language_strings={other_strings} /> -%}
+		<li><a href="{{ t.permalink | safe }}" lang="{{ t_lang | escape }}">{{ lang_label }}</a></li>
+	{%- endfor -%}
 </ul>
 {%- endif -%}
 
-{#- C) Stable language label for a given code (used by B and C grouping). -#}
-{%- macro lang_group_lang_label(code) -%}
-  {%- set strings = load_data(path="i18n/" ~ code ~ ".toml", required=false) -%}
-  {%- set strings = strings or {} -%}
-  {%- set name = <translate key="language_name" default={code} language_strings={strings} /> -%}
-  {{ name }}
-{%- endmacro -%}
-
-{#- Expose the current trans list for callers that need the object, e.g. language_switcher. -#}
+{#- Expose the current trans list for callers that need the object. -#}
 {%- set lang_group_trans = trans -%}

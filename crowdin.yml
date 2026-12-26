@@ -18,6 +18,7 @@ files:
     type: fm_md
     ignore:
       - "/content/**/*.*.md"
+      - "/content/blog-by-language/**"
     excluded_front_matter_elements:
       - sort_by
       - template
