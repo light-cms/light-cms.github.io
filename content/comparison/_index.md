@@ -1,6 +1,7 @@
 ---
 title: "Comparisons"
 description: "Compare LightCMS with headless CMS platforms, Git based editors, traditional CMS, and site builders by architecture, workflow, hosting, and trade offs."
+template: "article_list.html"
 page_template: "article.html"
 extra:
   keywords:

@@ -2,6 +2,7 @@
 title: "Gallery"
 description: "Browse screenshots of the LightCMS editor, GitHub App permissions and settings, voice dictation, and the writing workflow for publishing Markdown to Git."
 template: "gallery.html"
+page_template: "page.html"
 extra:
   keywords:
     - lightcms editor
