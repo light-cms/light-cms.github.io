@@ -1,0 +1,46 @@
+[tools]
+zola = "latest"
+bun = "latest"
+biome = "latest"
+"npm:pagefind" = "latest"
+"npm:@crowdin/cli" = "latest"
+"npm:@posthog/cli" = "latest"
+harper-cli = "latest"
+node = "26"
+"npm:surge" = "latest"
+python = "latest"
+
+[settings]
+experimental = true
+
+[env]
+SWC_NATIVE_BINDING_CACHE = false
+
+[tasks.push]
+run= "crowdin push"
+description = "crowdin push"
+
+[tasks.pull]
+run = "crowdin pull"
+description = "crowdin pull"
+
+
+[tasks.build]
+run = "mise run pull && python3 scripts/normalize_content.py && zola build && mise run search"
+description = "Build the site with Zola, index it for search, and optimize all HTML"
+
+[tasks.search]
+run = "pagefind --site ./public"
+description = "Build, index and preview the site with search at http://localhost:1414"
+
+[tasks.serve]
+run = "zola serve"
+description = "Serve the site locally"
+
+[tasks.check]
+run = "zola check"
+description = "Check the site"
+
+[tasks.deploy]
+run = "mise run build && surge publish ./public/"
+description = ""

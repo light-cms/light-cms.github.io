@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /search/
+Disallow: /*/search/
+
+Sitemap: https://blogs.lightcms.me/sitemap.xml
+Sitemap: https://www.lightcms.me/sitemap.xml
