@@ -44,19 +44,7 @@
 						{%- endif %}
 					</footer>
 					{%- endif %}
-					{%- set trans = page.translations | default(value=[]) -%}
-					{%- if trans | length > 0 -%}
-						<ul class="translation-links" lang="{{ page.lang | escape }}">
-							{%- for t in trans -%}
-								{%- set t_lang = t.lang | default(value=config.default_language) -%}
-								{%- if t_lang == page.lang -%}{%- continue -%}{%- endif -%}
-								{%- set other_strings = load_data(path="i18n/" ~ t_lang ~ ".toml", required=false) -%}
-								{%- set other_strings = other_strings or {} -%}
-								{%- set lang_label = <translate key="language_name" default={t_lang} language_strings={other_strings} /> -%}
-								<li><a href="{{ t.permalink | safe }}" lang="{{ t_lang | escape }}">{{ lang_label }}</a></li>
-							{%- endfor -%}
-						</ul>
-					{%- endif -%}
+
 				</div>
 			</article>
 		{%- endfor %}

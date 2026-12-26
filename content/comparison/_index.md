@@ -3,13 +3,7 @@ title: "Comparisons"
 description: "Compare LightCMS with headless CMS platforms, Git based editors, traditional CMS, and site builders by architecture, workflow, hosting, and trade offs."
 template: "article_list.html"
 page_template: "article.html"
-extra:
-  keywords:
-    - lightcms comparisons
-    - cms comparison
-    - git based cms
-    - headless cms
-    - static site cms
+sort_by: "date"
 ---
 
 These comparisons evaluate LightCMS against other content management systems by architecture, content storage, editing workflow, hosting model, and operational trade offs. Each page is intended to help you choose the tool that fits your content model and team workflow.

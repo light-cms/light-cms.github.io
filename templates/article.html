@@ -48,30 +48,9 @@
 		{%- endif %}
 
 		{%- if page?.taxonomies %}
-		<div class="article-taxonomies">
-			{%- for name, taxon in page.taxonomies %}
-			<ul class="tags" aria-label="{{ name | capitalize }}">
-				{%- for item in taxon %}<li><a class="tag" href="{{ get_taxonomy_url(kind=name, term=item, lang=page.lang) }}">{{ item }}</a></li>{% endfor %}
-			</ul>
-			{%- endfor %}
+		<div class="article-tags">
 		</div>
 		{%- endif %}
-		{%- set trans = page.translations | default(value=[]) -%}
-		{%- if trans | length > 0 -%}
-		<div class="article-translations">
-			<p class="article-translations-label">{{ <translate key="other_languages" default="Other languages" language_strings /> }}</p>
-			<ul class="translation-links" lang="{{ page.lang | escape }}">
-				{%- for t in trans -%}
-					{%- set t_lang = t.lang | default(value=config.default_language) -%}
-					{%- if t_lang == page.lang -%}{%- continue -%}{%- endif -%}
-					{%- set other_strings = load_data(path="i18n/" ~ t_lang ~ ".toml", required=false) -%}
-					{%- set other_strings = other_strings or {} -%}
-					{%- set lang_label = <translate key="language_name" default={t_lang} language_strings={other_strings} /> -%}
-					<li><a href="{{ t.permalink | safe }}" lang="{{ t_lang | escape }}">{{ lang_label }}</a></li>
-				{%- endfor -%}
-			</ul>
-		</div>
-		{%- endif -%}
 	</header>
 
 	{%- if page?.extra?.toc and page.toc | length > 0 %}

@@ -49,6 +49,8 @@ links = [
 	{ url = "@/blog/_index.md", name = "Blog" },
 	{ url = "@/comparison/_index.md", name = "Comparisons" },
 	{ url = "@/gallery/_index.md", name = "Gallery" },
+	{ url = "tags/", name = "Tags" },
+	{ url = "@/misc/_index.md", name = "Misc" },
 	{ url = "@/about.md", name = "About" }
 ]
 show_theme_switcher = true
@@ -58,6 +60,7 @@ links = [
 	{ url = "@/blog/_index.md", name = "Blog" },
 	{ url = "@/comparison/_index.md", name = "Comparisons" },
 	{ url = "@/gallery/_index.md", name = "Gallery" },
+	{ url = "@/misc/_index.md", name = "Misc" },
 	{ url = "@/about.md", name = "About" }
 ]
 # Social links in the footer.

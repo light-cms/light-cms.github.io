@@ -13,6 +13,12 @@
 	</div>
 </header>
 
+{%- if section.content %}
+<div class="section-intro">
+	{{ section.content | safe }}
+</div>
+{%- endif %}
+
 {% include "partials/articles.html" %}
 
 {%- if paginator?.pages %}
