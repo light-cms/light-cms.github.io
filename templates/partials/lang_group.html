@@ -1,0 +1,26 @@
+{%- if page is defined -%}
+	{%- set trans = page.translations -%}
+{%- elif section is defined -%}
+	{%- set trans = section.translations -%}
+{%- else -%}
+	{%- set trans = [] -%}
+{%- endif -%}
+{%- set trans = trans | default(value=[]) -%}
+{%- set current_lang = lang | default(value=config.default_language) -%}
+
+{#- Other-language links for the current page/section. -#}
+{%- if trans | length > 1 -%}
+<ul class="translation-links" lang="{{ current_lang | escape }}">
+	{%- for t in trans -%}
+		{%- set t_lang = t.lang | default(value=config.default_language) -%}
+		{%- if t_lang == current_lang -%}{%- continue -%}{%- endif -%}
+		{%- set other_strings = load_data(path="i18n/" ~ t_lang ~ ".toml", required=false) -%}
+		{%- set other_strings = other_strings or {} -%}
+		{%- set lang_label = <translate key="language_name" default={t_lang} language_strings={other_strings} /> -%}
+		<li><a href="{{ t.permalink | safe }}" lang="{{ t_lang | escape }}">{{ lang_label }}</a></li>
+	{%- endfor -%}
+</ul>
+{%- endif -%}
+
+{#- Expose the current trans list for callers that need the object. -#}
+{%- set lang_group_trans = trans -%}
