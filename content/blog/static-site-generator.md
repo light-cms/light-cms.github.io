@@ -42,7 +42,7 @@ Assets and configuration
 
 A typical build pipeline does a few things:
 
-1. **Reads content:** Parses Markdown and front matter metadata such as title, date, tags, and draft status.
+1. **Reads content:** Parses Markdown and frontmatter metadata such as title, date, tags, and draft status.
 2. **Applies templates:** Maps content to layouts for pages, lists, taxonomies, and feeds.
 3. **Generates output:** Writes HTML pages, RSS feeds, sitemaps, and search indexes.
 4. **Copies assets:** Moves images, fonts, and static files into the output directory.
