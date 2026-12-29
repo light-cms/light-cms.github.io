@@ -1,7 +1,10 @@
 ---
-title: "Configuring Your Repository and CI/CD for LightCMS"
-description: "Connect a static site repository to LightCMS and configure CI/CD so Git commits build and deploy your site, with a GitHub Actions example and deploy checks."
-date: "2026-09-18T01:42:00.000Z"
+title: Configuring your repository and CI/CD for lightcms
+description: >-
+  Connect a static site repository to LightCMS and configure CI/CD so Git
+  commits build and deploy your site, with a GitHub Actions example and deploy
+  checks.
+date: '2026-09-18T01:42:00.000Z'
 draft: false
 tags:
   - repository
@@ -22,7 +25,6 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/cover-configuring-your-repository-cicd.webp
 ---
-
 To publish with LightCMS, you need a Git repository that contains your Markdown content and a CI/CD workflow that builds and deploys the site when commits arrive. LightCMS handles content editing and Git commits; your build pipeline handles rendering and hosting.
 
 ## Repository structure LightCMS expects
@@ -134,11 +136,13 @@ jobs:
 
 Cloudflare Pages, Vercel, and Netlify can also build from repository commits. Typical build settings include:
 
+
 | Platform | Example build command | Example output directory |
-| :------- | :-------------------- | :----------------------- |
+| :-------- | :--------------------- | :------------------------ |
 | Hugo     | `hugo --minify`       | `public`                 |
 | Astro    | `npm run build`       | `dist`                   |
 | Zola     | `zola build`          | `public`                 |
+
 
 Managed platforms reduce CI configuration, but they add another service to your publishing path. GitHub Actions keeps the build definition in your repository, which can make audits and migrations easier.
 
