@@ -43,10 +43,10 @@ Decap CMS, formerly Netlify CMS, helped define the configuration driven Git base
 Choose based on how your editors actually work, not on feature count:
 
 - Writers want a visual document editor: evaluate LightCMS or TinaCMS.
-- Developers want schema and config control: evaluate Keystatic or Decap CMS itself.
+- Developers want schema and configuration control: evaluate Keystatic or Decap CMS itself.
 - Teams want minimal setup: evaluate Pages CMS or Sveltia CMS.
 - AI generated changes need an editorial review gate: evaluate GitCMS.
 
-Before migrating, confirm front matter compatibility, media paths, the authentication model, and how your build pipeline behaves. Most Git based CMS migrations are configuration changes, but field names and media handling often need remapping.
+Before migrating, confirm frontmatter compatibility, media paths, the authentication model, and how your build pipeline behaves. Most Git based CMS migrations are configuration changes, but field names and media handling often need remapping.
 
-For the wider market, see [Top Git based CMS Platforms](/comparison/top-git-cms/) or [Pages CMS alternatives](/comparison/pagescms/).
+For the wider market, see [Top git based cms Platforms](/comparison/top-git-cms/) or [Pages CMS alternatives](/comparison/pagescms/).
