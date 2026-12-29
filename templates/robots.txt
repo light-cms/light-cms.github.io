@@ -3,6 +3,7 @@ Allow: /
 
 Disallow: /search/
 Disallow: /*/search/
+Disallow: /tags/*
 
 Sitemap: https://blogs.lightcms.me/sitemap.xml
 Sitemap: https://www.lightcms.me/sitemap.xml
