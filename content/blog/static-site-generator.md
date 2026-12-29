@@ -65,6 +65,8 @@ Popular SSGs include Astro, Hugo, Zola, Eleventy, Jekyll, and SvelteKit in stati
 
 ![static site generator](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-4cbd75.webp)
 
-## Where a Git based CMS fits
+## Where a git based CMS fits
 
-An SSG handles rendering, and a Git based CMS handles authoring by giving editors a browser interface that commits Markdown to the repository. This keeps delivery static while making content editing accessible to people who are not developers. See [What Is LightCMS?](/blog/what-is-lightcms/) for an example.
+An SSG handles rendering, and a git based CMS handles authoring by giving editors a browser interface that commits Markdown to the repository. This keeps delivery static while making content editing accessible to people who are not developers. See [What Is LightCMS?](/blog/what-is-lightcms/) for an example.
+
+[Learn how to build a greener web with static site generators.](https://blogs.lightcms.me/blog/greener-web-static-sites/)
