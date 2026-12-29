@@ -1,7 +1,10 @@
 ---
-title: "LightCMS Content Editor"
-description: "Explore screenshots of the LightCMS content editor, including AI writing assistance, front matter fields, speech to text, and visual Markdown publishing."
-date: "2026-11-28T14:31:29Z"
+title: LightCMS Content Editor
+description: >-
+  Explore screenshots of the LightCMS content editor, including AI writing
+  assistance, front matter fields, speech to text, and visual Markdown
+  publishing.
+date: '2026-11-28T14:31:29Z'
 draft: false
 tags:
   - content
@@ -21,7 +24,6 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-1e364d.webp
 ---
-
 ![editor](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-a2435f.webp)
 
 ![ai copilot](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-34c9e6.webp)
