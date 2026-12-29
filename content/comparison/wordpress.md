@@ -45,13 +45,13 @@ With LightCMS, content lives as `.md` files and a build pipeline turns them into
 
 ## When WordPress is the right tool
 
-[WordPress](https://wordpress.com/) makes sense when the site changes frequently, or when you need user accounts, permission levels, or interactive features such as e-commerce, forums, or a community. Its plugin and theme ecosystem is hard to match for adding those capabilities without building everything from scratch. That flexibility comes with updates, security patches, and maintenance of the underlying site.
+WordPress is ideal for sites that require frequent updates, user accounts, varied permission levels, or interactive features such as e‑commerce, forums, or community platforms. Its extensive ecosystem of plugins and themes makes it easy to add functionality without building everything from scratch. This flexibility, however, brings responsibilities: regular updates, security patches, and ongoing maintenance of the underlying site are essential.
 
 ## When LightCMS is the simpler fit
 
-LightCMS fits when content changes less often and the site is mostly read rather than interacted with. A static site does not need a database or backend running on every visit, which removes a chunk of maintenance and security work. Your content stays version controlled in Git, so history, collaboration, review, and rollback are part of the normal workflow. LightCMS is also built to be simpler to launch, while WordPress setup and upkeep require more technical know how. One LightCMS instance can manage multiple blogs or websites.
+LightCMS works well for content that does not change frequently, and for sites people mostly read, rather than interact with. Because a static site doesn't need a database or backend for each visit, it reduces maintenance and improves security. We keep your content version controlled in Git, so history, collaboration, review, and rollback are standard practices. LightCMS launches more simply, whereas WordPress setup and upkeep demand more technical skill. You can manage multiple blogs or websites with a single LightCMS instance.
 
-The trade off is capability. LightCMS does not natively provide the dynamic features WordPress is known for, and a static workflow still needs a build and hosting pipeline. For a content focused publication, that pipeline is usually simple. For an application like a site with logins, transactions, or live data, WordPress remains the more direct choice.
+LightCMS exchanges some capability for simplicity, because it does not natively provide the dynamic features WordPress offers, and a static workflow still requires a build and hosting pipeline. That pipeline is usually simple for content focused publications, but WordPress remains the more direct choice for an application like a site with logins, transactions, or live data.
 
 ![static site greener option](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-22af59.webp)
 
