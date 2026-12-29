@@ -1,9 +1,8 @@
 ---
 title: 'LightCMS vs. WordPress: Static Site vs. database driven cms'
 description: >-
-  Compare LightCMS and WordPress: Markdown in Git built by a static site
-  generator versus a database and backend CMS with plugins, themes, and a server
-  runtime.
+  Compare LightCMS and WordPress git managed Markdown and static site generation
+  versus a database based CMS with plugins, themes, and a server runtime.
 date: '2026-10-16T12:20:00Z'
 draft: false
 tags:
