@@ -1,7 +1,10 @@
 ---
 title: Getting Started with LightCMS
-description: "Learn how to get started with LightCMS, connect your GitHub account and repository, configure front matter and assets, and verify your static site deploys."
-date: "2026-11-22T11:47:03Z"
+description: >-
+  Learn how to get started with LightCMS, connect your GitHub account and
+  repository, configure front matter and assets, and verify your static site
+  deploys.
+date: '2026-11-22T11:47:03Z'
 tags:
   - lightcms
   - git
@@ -18,30 +21,21 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/cover-getting-started-with-lightcms.webp
 ---
-
 [LightCMS](https://www.lightcms.me) is a Git based content management system (CMS) for static sites.
 
-Edit Markdown files and front matter directly in your browser. When you publish, LightCMS commits the changes to Git and your existing build and deployment pipeline handles the rest.
+Edit Markdown files with frontmatter schema directly from your browser. When you publish, LightCMS commits the changes to your Git repository and your existing build and deployment pipeline handles the rest.
 
 ## Prerequisites
 
-- A GitHub account.
-- A static site deployment pipeline such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.
-- LightCMS bot installed into the static site repo.
+- An active GitHub account.  
+- A static‑site deployment pipeline using a service such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.  
+- The LightCMS bot installed in your static‑site repository.
 
-## Setup steps
+## Setup Steps
 
-1. Sign up with your GitHub account at [LightCMS](https://www.lightcms.me).
-2. Give the [LightCMS](https://www.lightcms.me) bot access to the repository that holds your site content, or create one from a starter template.
-3. Create or edit a post, then save your changes.
-4. Publish the change, then check that your CI/CD pipeline builds and deploys the site.
+1. Sign up for LightCMS using your GitHub account at [LightCMS](https://www.lightcms.me).
+2. Grant the LightCMS bot access to the repository that stores your site’s content, or create a new repository from our templates.
+3. Create or edit a post and save your changes.
+4. Publish the post and confirm that your CI/CD pipeline successfully builds and deploys the site.
 
-## What to verify after setup
-
-| Check           | Expected result                                                                                  |
-| :-------------- | :----------------------------------------------------------------------------------------------- |
-| Content path    | LightCMS reads and writes the Markdown files to the path you have chosen                         |
-| Front matter    | Required fields match your SSG theme/templates                                                   |
-| Assets          | Images are converted to WebP and stored alongside your content in the repository.               |
-| Deploy pipeline | Commits trigger a build pipeline to rebuild the site.                                            |
-| Draft behavior  | Draft posts behave as expected in your SSG                                                       |
+[![YouTube video](https://img.youtube.com/vi/_AdABLuqEgs/maxresdefault.jpg "Lightcms guide")](https://www.youtube.com/watch?v=_AdABLuqEgs)
