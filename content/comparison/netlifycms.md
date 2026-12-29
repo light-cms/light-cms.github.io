@@ -34,7 +34,7 @@ Decap CMS, formerly Netlify CMS, helped define the configuration driven Git base
 | Pages CMS   | Simple editing through GitHub forms      | Hosted or self hosted                 |
 | TinaCMS     | Visual editing workflows on the page     | Hosted and/or self hosted options     |
 | Keystatic   | Typed content schemas stored locally     | Hosted by you or operated locally     |
-| Sveltia CMS | Lightweight browser based editing        | Static/admin UI deployment            |
+| Sveltia CMS | Lightweight browser-based editing        | Static/admin UI deployment            |
 | GitCMS      | AI assisted review workflows             | Product/service                       |
 
 
