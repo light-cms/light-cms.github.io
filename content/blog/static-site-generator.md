@@ -40,7 +40,7 @@ Assets and configuration
  CDN / static host
 ```
 
-A typical build pipeline does a few things:
+A typical static site generator does a few things:
 
 1. **Reads content:** Parses Markdown and frontmatter metadata such as title, date, tags, and draft status.
 2. **Applies templates:** Maps content to layouts for pages, lists, taxonomies, and feeds.
