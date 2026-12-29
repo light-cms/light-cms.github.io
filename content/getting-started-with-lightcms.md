@@ -28,8 +28,8 @@ Edit Markdown files with frontmatter schema directly from your browser. When you
 ## Prerequisites
 
 - An active GitHub account.  
-- A static‑site deployment pipeline using a service such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.  
-- The LightCMS bot installed in your static‑site repository.
+- A static site deployment pipeline using a service such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.  
+- The LightCMS bot installed in your static site repository.
 
 ## Setup Steps
 

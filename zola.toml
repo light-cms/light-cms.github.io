@@ -31,15 +31,13 @@ accent_color = "#81321c8a"
 accent_color_dark = "#e28b65"
 styles = ["css/style.css"]
 source_url = "https://github.com/light-cms/lightcms"
-site_url = "https://www.lightcms.me/"
+site_url = "https://www.lightcms.me"
 favicon = "favicon.png"
 og_image = "og-image.png"
 
 [extra.goatcounter]
 user = "lightcms-docs"
 
-# PostHog web analytics. The snippet in templates/partials/head.html is only
-# rendered when api_key is set, so a missing key never breaks the build.
 [extra.posthog]
 api_key = "phc_ycdiTXyyrog9G7MiS3GgxwybcLF2ZZddYzxKQfbanqkT"
 api_host = "https://us.i.posthog.com"
@@ -54,7 +52,7 @@ links = [
 	{ url = "@/about.md", name = "About" }
 ]
 show_theme_switcher = true
-#
+
 [extra.footer]
 links = [
 	{ url = "@/blog/_index.md", name = "Blog" },
@@ -81,7 +79,7 @@ title = "LightCMS - Git-basiertes CMS für statische Websites"
 
 description = "LightCMS ist ein Git-basiertes CMS für statische Websites."
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]
 
 
@@ -90,7 +88,7 @@ title = "LightCMS - CMS basado en Git para sitios estáticos"
 
 description = "LightCMS es un CMS basado en Git para sitios estáticos."
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]
 
 [languages.fr]
@@ -98,7 +96,7 @@ title = "LightCMS - CMS basé sur Git pour sites statiques"
 
 description = "LightCMS est un CMS basé sur Git pour les sites statiques."
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]
 
 [languages.pt-BR]
@@ -106,7 +104,7 @@ title = "LightCMS - CMS baseado em Git para sites estáticos"
 
 description = "O LightCMS é um CMS baseado em Git para sites estáticos."
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]
 
 [languages.ru]
@@ -114,7 +112,7 @@ title = "LightCMS - CMS на основе Git для статических са
 
 description = "LightCMS — это CMS на основе Git для статических сайтов."
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]
 
 [languages.zh-Hans]
@@ -122,5 +120,5 @@ title = "LightCMS - 基于 Git 的静态网站 CMS"
 
 description = "LightCMS 是一个基于 Git 的静态网站 CMS。"
 generate_feeds = true
-feed_filenames = ["atom.xml"]
+feed_filenames = ["atom.xml", "rss.xml"]
 taxonomies = [{ name = "tags" }]

@@ -14,3 +14,4 @@ content/**/*.fr.md
 content/**/*.pt-BR.md
 content/**/*.ru.md
 content/**/*.zh-Hans.md
+.commandcode/

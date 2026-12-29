@@ -65,7 +65,9 @@
 	--pf-border: var(--control-border);
 	--pf-border-focus: var(--clay);
 	--pf-hover: var(--paper-deep);
-	--pf-mark: var(--clay-soft);
+	--pf-skeleton: var(--paper-deep);
+	--pf-skeleton-shine: var(--paper-raised);
+	--pf-mark: var(--ink);
 	--pf-outline-focus: var(--focus-color);
 	--pf-font: var(--font-ui);
 	--pf-border-radius: 0.25rem;
@@ -511,6 +513,60 @@ hr::after {
 #site-nav .icon {
 	width: 1.05rem;
 	height: 1.05rem;
+}
+
+#site-nav #search {
+	display: flex;
+	align-items: center;
+}
+
+#site-nav #search pagefind-modal-trigger {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+}
+
+#site-nav #search pagefind-modal-trigger:is(*, #\#) .pf-trigger-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	border: 1px solid transparent;
+	border-radius: 50%;
+	background: transparent;
+	padding: 0;
+	width: 44px;
+	height: 44px;
+	color: var(--ink-muted);
+	line-height: 1;
+	transition:
+		background-color var(--transition),
+		border-color var(--transition),
+		color var(--transition);
+}
+
+#site-nav #search pagefind-modal-trigger:is(*, #\#) .pf-trigger-btn:hover {
+	border-color: var(--rule);
+	background: var(--paper-deep);
+	color: var(--ink);
+}
+
+#site-nav #search pagefind-modal-trigger:is(*, #\#) .pf-trigger-btn:active {
+	transform: translateY(1px);
+}
+
+#site-nav #search pagefind-modal-trigger:is(*, #\#) .pf-trigger-btn:focus-visible {
+	outline: 3px solid var(--focus-color);
+	outline-offset: 3px;
+	box-shadow: none;
+}
+
+#site-nav #search pagefind-modal-trigger:is(*, #\#) .pf-trigger-icon {
+	width: 1.05rem;
+	height: 1.05rem;
+	background: currentColor;
 }
 
 #site-nav .nav-dropdown > ul,
@@ -1383,6 +1439,32 @@ figcaption {
 	background: var(--clay-soft);
 	color: var(--ink);
 	padding: 0.02em 0.16em;
+}
+
+pagefind-modal:is(*, #\#):is(*, #\#) dialog.pf-modal {
+	border: 1px solid var(--rule);
+	background: var(--paper-raised);
+	color: var(--ink);
+}
+
+pagefind-modal:is(*, #\#):is(*, #\#) .pf-input:focus-visible {
+	outline: 3px solid var(--focus-color);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+pagefind-modal:is(*, #\#):is(*, #\#) .pf-result-link {
+	color: var(--ink);
+	font-family: var(--font-display);
+	font-weight: 650;
+}
+
+pagefind-modal:is(*, #\#):is(*, #\#) .pf-result-excerpt mark,
+pagefind-modal:is(*, #\#):is(*, #\#) .pf-heading-excerpt mark {
+	border-radius: 0.1rem;
+	background: var(--clay-soft);
+	padding: 0.02em 0.16em;
+	color: var(--ink);
 }
 
 /* Gallery */

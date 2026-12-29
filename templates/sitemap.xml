@@ -15,6 +15,7 @@
         {%- for e in entries -%}
             {%- if e.permalink in thin_tag_urls -%}{%- continue -%}{%- endif -%}
             {%- set path = e.permalink | replace(from="https://blogs.lightcms.me/", to="") -%}
+            {%- if path is matching(pat="(^|/)search/$") -%}{%- continue -%}{% endif %}
             {%- set segs = path | split(pat="/") -%}
             {%- set first = segs | first -%}
             {%- set is_lang = first in langs -%}
