@@ -45,7 +45,7 @@ With LightCMS, content lives as `.md` files and a build pipeline turns them into
 
 ## When WordPress is the right tool
 
-[WordPress](https://wordpress.com/) makes sense when the site changes frequently, or when you need user accounts, permission levels, or interactive features such as ecommerce, forums, or a community. Its plugin and theme ecosystem is hard to match for adding those capabilities without building everything from scratch. That flexibility comes with updates, security patches, and maintenance of the underlying site.
+[WordPress](https://wordpress.com/) makes sense when the site changes frequently, or when you need user accounts, permission levels, or interactive features such as e-commerce, forums, or a community. Its plugin and theme ecosystem is hard to match for adding those capabilities without building everything from scratch. That flexibility comes with updates, security patches, and maintenance of the underlying site.
 
 ## When LightCMS is the simpler fit
 
