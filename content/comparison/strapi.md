@@ -41,20 +41,20 @@ That one difference drives most of the others: runtime, cost, versioning, and ho
 | License         | Apache 2.0            | MIT/Enterprise editions          |
 
 
-## When Strapi makes more sense
+### When Strapi makes more sense
 
 Strapi is a good fit when content needs to act like application data. If you have relational content types, need APIs for multiple frontends, want custom backend logic, or need workflows based on user roles in an admin panel, a headless CMS backed by a database is the right fit.
 
 It's also useful when changes need to go live immediately, without waiting for a static build.
 
-## When LightCMS makes more sense
+### When LightCMS makes more sense
 
 LightCMS is a good fit when you’re publishing a site, not running a content platform. Articles, docs, changelogs, and marketing pages work well as Markdown files. You get Git history, static delivery, and no database to back up or patch.
 
 The writing experience is simpler too: open a document, write, publish. You don’t have to think about content types, API endpoints, or a CMS server.
 
-## Choosing between them
+### Choosing between them
 
 Pick Strapi if you need a content API and structured, relational content. Pick LightCMS if you want a simple publishing workflow for a static site. Strapi gives you flexibility, but you pay for it in operations. LightCMS gives you simplicity and portability, but it’s not the right tool when your content needs to be queried like data.
 
-If you’re building a blog or docs site, I’d start simple. You can always move to a headless CMS later if you truly need an API. Going the other way, pulling a database shaped content model back into files, is usually harder. See [LightCMS vs Payload CMS](/comparison/payload-cms/) or [Headless vs Git based CMS](/blog/headless-vs-git-based-cms/).
+If you’re creating a blog or documentation site, start with a simple setup. You can always transition to a headless CMS later if you need an API. Migrating a database‑schema‑driven content model back into flat files, however, is generally more complex. For a deeper comparison, see [LightCMS vs Payload CMS](/comparison/payload-cms/) and [Headless vs Git‑Based CMS](/blog/headless-vs-git-based-cms/).
