@@ -19,7 +19,7 @@ keywords:
   - static site publishing
   - lightcms tutorial
 image: >-
-  https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/cover-getting-started-with-lightcms.webp
+  https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/IMIs4HB1s7mcQ-1.webp
 ---
 [LightCMS](https://www.lightcms.me) is a Git based content management system (CMS) for static sites.
 
