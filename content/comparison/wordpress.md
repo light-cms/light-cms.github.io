@@ -21,7 +21,9 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-18ed8d.webp
 ---
-[WordPress](https://wordpress.com/) powers a huge share of the web because it can be almost any kind of site, from a blog to a store to a community. LightCMS does one narrower part of that job: it edits Markdown files in a Git repository and publishes them through a static site generator. That narrowness is the benefit, and also the limit.
+WordPress powers a large portion of the web because it can serve virtually any type of site—whether a blog, an online store, or a community hub.
+
+LightCMS, by contrast, focuses on a single, well defined task: editing Markdown files stored in a Git repository and publishing them via a static site generator. This focused approach is both its greatest strength and its inherent limitation.
 
 ![wordpress](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-18ed8d.webp)
 
@@ -34,9 +36,9 @@ With LightCMS, content lives as `.md` files and a build pipeline turns them into
 | ------------------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | Content storage    | Markdown files versioned with Git                                            | SQL database and PHP backend                                                        |
 | Rendering          | HTML built ahead of time by a static site generator                          | Pages rendered at runtime by the server                                             |
-| Runtime            | The CMS only edits files; it is not involved in serving the site             | A running server, database, and backend                                             |
+| Runtime            | The CMS only edits files; it is not involved in serving the site.            | A running server, database, and backend                                             |
 | Extensibility      | Build tools, external services, and themes                                   | Plugins and themes                                                                  |
-| Versioning         | Every post is version controlled in Git                                      | Revisions and history depend on WordPress and its plugins                           |
+| Versioning         | Every post is version controlled in Git.                                     | Revisions and history depend on WordPress and its plugins.                          |
 | Best for           | Blogs, documentation, and marketing sites where content changes infrequently | Sites with admin workflows, frequent data changes, or interactive features          |
 | Payload and energy | Small static payloads, lower bandwidth per visit                             | Often larger page weight and runtime overhead, though caching and optimization help |
 
