@@ -1,7 +1,10 @@
 ---
-title: "LightCMS vs. WordPress: Static Site vs. Database CMS"
-description: "Compare LightCMS and WordPress: Markdown in Git built by a static site generator versus a database and backend CMS with plugins, themes, and a server runtime."
-date: "2026-10-16T12:20:00Z"
+title: 'LightCMS vs. WordPress: Static Site vs. database driven cms'
+description: >-
+  Compare LightCMS and WordPress: Markdown in Git built by a static site
+  generator versus a database and backend CMS with plugins, themes, and a server
+  runtime.
+date: '2026-10-16T12:20:00Z'
 draft: false
 tags:
   - lightcms
@@ -19,7 +22,6 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-18ed8d.webp
 ---
-
 [WordPress](https://wordpress.com/) powers a huge share of the web because it can be almost any kind of site, from a blog to a store to a community. LightCMS does one narrower part of that job: it edits Markdown files in a Git repository and publishes them through a static site generator. That narrowness is the benefit, and also the limit.
 
 ![wordpress](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-18ed8d.webp)
@@ -27,6 +29,7 @@ image: >-
 With LightCMS, content lives as `.md` files and a build pipeline turns them into plain HTML. There is no running application or database serving each visit. If you need a website that behaves like an application, [WordPress](https://wordpress.com/) has real advantages. If you need a publication that loads quickly and stays simple to maintain, the static route is easier to live with, though hosting cost and upkeep vary with how each site is set up.
 
 ## How they differ
+
 
 |                    | LightCMS                                                                     | WordPress                                                                           |
 | ------------------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
@@ -37,6 +40,7 @@ With LightCMS, content lives as `.md` files and a build pipeline turns them into
 | Versioning         | Every post is version controlled in Git                                      | Revisions and history depend on WordPress and its plugins                           |
 | Best for           | Blogs, documentation, and marketing sites where content changes infrequently | Sites with admin workflows, frequent data changes, or interactive features          |
 | Payload and energy | Small static payloads, lower bandwidth per visit                             | Often larger page weight and runtime overhead, though caching and optimization help |
+
 
 ## When WordPress is the right tool
 
