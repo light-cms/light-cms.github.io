@@ -1,7 +1,9 @@
 ---
-title: "LightCMS vs Strapi: Git Files vs a Headless CMS API"
-description: "Compare LightCMS and Strapi: Markdown in Git for static sites versus an open source headless CMS with a database, REST and GraphQL APIs, and content types."
-date: "2026-10-16T12:00:00Z"
+title: 'LightCMS vs Strapi: git controlled files vs an api based headless cms'
+description: >-
+  Compare LightCMS and Strapi: Markdown in Git for static sites versus an open
+  source headless CMS with a database, REST and GraphQL APIs, and content types.
+date: '2026-10-16T12:00:00Z'
 draft: false
 tags:
   - lightcms
@@ -19,7 +21,6 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-2fad97.webp
 ---
-
 Strapi and LightCMS are both open source and available to host yourself, but they store content in very different places. Strapi is a headless CMS: content goes into a database and comes out through REST or GraphQL APIs. LightCMS is an editor for Git repositories: content goes into Markdown files and gets built into a static site.
 
 ![strapi](https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/image-2fad97.webp)
@@ -27,6 +28,7 @@ Strapi and LightCMS are both open source and available to host yourself, but the
 That one difference drives most of the others: runtime, cost, versioning, and how much infrastructure you need to keep healthy.
 
 ## Side by side
+
 
 |                 | LightCMS              | Strapi                           |
 | --------------- | --------------------- | -------------------------------- |
@@ -37,6 +39,7 @@ That one difference drives most of the others: runtime, cost, versioning, and ho
 | Versioning      | Git history           | Draft/publish and revisions      |
 | Best for        | Static publications   | Apps needing content APIs        |
 | License         | Apache 2.0            | MIT/Enterprise editions          |
+
 
 ## When Strapi makes more sense
 
