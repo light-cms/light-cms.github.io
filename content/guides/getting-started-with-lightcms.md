@@ -21,21 +21,23 @@ keywords:
 image: >-
   https://raw.githack.com/light-cms/light-cms.github.io/main/static/images/IMIs4HB1s7mcQ-1.webp
 ---
-[LightCMS](https://www.lightcms.me) is a Git based content management system (CMS) for static sites.
+[LightCMS](https://www.lightcms.me) is a Git-based content management system (CMS) for static sites.
 
-Edit Markdown files with frontmatter schema directly from your browser. When you publish, LightCMS commits the changes to your Git repository and your existing build and deployment pipeline handles the rest.
+Edit Markdown files and front matter directly from your browser. When you publish, LightCMS commits the changes to your Git repository, and your existing build and deployment pipeline handles the rest.
 
 ## Prerequisites
 
-- An active GitHub account.  
-- A static site deployment pipeline using a service such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.  
+- An active GitHub account.
+- A static site deployment pipeline using a service such as GitHub Actions, Cloudflare Pages, Netlify, or Vercel.
 - The LightCMS bot installed in your static site repository.
 
 ## Setup Steps
 
-1. Sign up for LightCMS using your GitHub account at [LightCMS](https://www.lightcms.me).
-2. Grant the LightCMS bot access to the repository that stores your site’s content, or create a new repository from our templates.
+1. Sign up for LightCMS using your GitHub account at [lightcms.me](https://www.lightcms.me).
+2. Grant the LightCMS bot access to the repository that stores your site’s content, or create a new repository from a template.
 3. Create or edit a post and save your changes.
 4. Publish the post and confirm that your CI/CD pipeline successfully builds and deploys the site.
 
-[![YouTube video](https://img.youtube.com/vi/_AdABLuqEgs/maxresdefault.jpg "Lightcms guide")](https://www.youtube.com/watch?v=_AdABLuqEgs)
+## Video walkthrough
+
+[![LightCMS getting started video walkthrough](https://img.youtube.com/vi/_AdABLuqEgs/maxresdefault.jpg "LightCMS getting started guide")](https://www.youtube.com/watch?v=_AdABLuqEgs)

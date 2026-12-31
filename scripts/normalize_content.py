@@ -23,7 +23,7 @@ BOOL_WORDS = {
     "true": "true",
 }
 
-FIELDS_TO_SYNC = ("draft", "date", "updated", "template", "page_template")
+FIELDS_TO_SYNC = ("draft", "date", "updated", "template", "page_template", "sort_by")
 BLOCK_FIELDS_TO_SYNC = ("taxonomies",)
 LEGACY_BLOCK_FIELDS_TO_DROP = ("tags",)
 
